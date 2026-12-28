@@ -1,0 +1,13 @@
+{
+"_note": "mix = mélange de voix Kokoro, demi = décalage en demi-tons, vitesse = débit",
+"narrateur": {"en": {"mix": {"af_heart": 1}, "demi": 0, "vitesse": 0.92}},
+"Pepper": {"en": {"mix": {"af_sky": 0.5, "am_puck": 0.5}, "demi": 4, "vitesse": 0.95}},
+"Olive": {"en": {"mix": {"bf_emma": 1}, "demi": 2.5, "vitesse": 0.92}},
+"Zuzu": {"en": {"mix": {"af_nova": 1}, "demi": 6, "vitesse": 1.05}},
+"Biscuit": {"en": {"mix": {"am_puck": 1}, "demi": 6, "vitesse": 1.0}},
+"Mamie Prune": {"en": {"mix": {"bf_isabella": 1}, "demi": -2.5, "vitesse": 0.86}},
+"Flint": {"en": {"mix": {"bm_george": 1}, "demi": -3, "vitesse": 0.88}},
+"petit": {"en": {"mix": {"af_sky": 1}, "demi": 7, "vitesse": 0.95}},
+"grand": {"en": {"mix": {"am_michael": 1}, "demi": -1.5, "vitesse": 0.92}},
+"dame": {"en": {"mix": {"af_bella": 1}, "demi": 0, "vitesse": 0.93}}
+}

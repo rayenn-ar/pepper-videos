@@ -1,0 +1,90 @@
+{
+ "langue": "en",
+ "segments": [
+  {
+   "qui": "narrateur",
+   "texte": "Look closely at these footprints.",
+   "pause": 0.5
+  },
+  {
+   "qui": "narrateur",
+   "texte": "They go up…",
+   "pause": 0.55
+  },
+  {
+   "qui": "narrateur",
+   "texte": "but none of them come back down.",
+   "pause": 0.9
+  },
+  {
+   "qui": "narrateur",
+   "texte": "Pepper calls Olive and Zuzu.",
+   "pause": 0.45
+  },
+  {
+   "qui": "narrateur",
+   "texte": "Three is braver than one.",
+   "pause": 0.9
+  },
+  {
+   "qui": "narrateur",
+   "texte": "The shadow is gone.",
+   "pause": 0.9
+  },
+  {
+   "qui": "narrateur",
+   "texte": "On the stairs, there are wet footprints.",
+   "pause": 0.7
+  },
+  {
+   "qui": "narrateur",
+   "texte": "Olive puts her foot next to one.",
+   "pause": 0.5
+  },
+  {
+   "qui": "narrateur",
+   "texte": "Too big!",
+   "pause": 0.8
+  },
+  {
+   "qui": "narrateur",
+   "texte": "Pepper tries his.",
+   "pause": 0.8
+  },
+  {
+   "qui": "narrateur",
+   "texte": "The same shape.",
+   "pause": 0.5
+  },
+  {
+   "qui": "narrateur",
+   "texte": "Only bigger.",
+   "pause": 1.0
+  },
+  {
+   "qui": "narrateur",
+   "texte": "Halfway up, a candle is still warm.",
+   "pause": 1.1
+  },
+  {
+   "qui": "narrateur",
+   "texte": "Then a voice, high above, hums a song.",
+   "pause": 2.6
+  },
+  {
+   "qui": "narrateur",
+   "texte": "Pepper stops.",
+   "pause": 0.8
+  },
+  {
+   "qui": "narrateur",
+   "texte": "That song…",
+   "pause": 0.8
+  },
+  {
+   "qui": "narrateur",
+   "texte": "Grandma Plum sings it to him every night.",
+   "pause": 3.0
+  }
+ ]
+}
