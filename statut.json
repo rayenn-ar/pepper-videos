@@ -1,0 +1,13 @@
+{
+ "a_faire": {
+  "histoire": 1,
+  "partie": 2
+ },
+ "parties": {
+  "001-1": {
+   "etat": "prete",
+   "youtube": null
+  }
+ },
+ "_etats": "prete | controlee | privee | publiee"
+}
