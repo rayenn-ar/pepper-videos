@@ -1,13 +1,19 @@
 {
  "a_faire": {
   "histoire": 1,
-  "partie": 2
+  "partie": 3
  },
  "parties": {
   "001-1": {
    "etat": "privee",
    "youtube": "YKPj4S00M-o"
+  },
+  "001-2": {
+   "etat": "controlee",
+   "youtube": null,
+   "branche": "envoi-001-2"
   }
  },
- "_etats": "prete | controlee | privee | publiee"
+ "dernier_envoi": "2026-12-28",
+ "_etats": "a_revoir | controlee (attend l'envoi) | privee | publiee"
 }
