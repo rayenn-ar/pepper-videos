@@ -1,19 +1,22 @@
 {
  "a_faire": {
   "histoire": 1,
-  "partie": 3
+  "partie": 1
  },
  "parties": {
   "001-1": {
-   "etat": "privee",
-   "youtube": "YKPj4S00M-o"
+   "etat": "clips_a_lancer",
+   "youtube": null,
+   "ancienne_version_3D": "YKPj4S00M-o (privee)",
+   "pilote": "https://assets.vidiq.com/compositions/dada6b7e-9c38-4c8a-a4e2-b05bdc233cee/ucjwl00bpfg839httct7folp.mp4"
   },
   "001-2": {
-   "etat": "controlee",
+   "etat": "a_faire",
    "youtube": null,
-   "branche": "envoi-2"
+   "ancienne_version_3D": "branche envoi-2, a ne pas envoyer"
   }
  },
  "dernier_envoi": "2026-12-28",
- "_etats": "a_revoir | controlee (attend l'envoi) | privee | publiee"
+ "_etats": "a_faire | clips_a_lancer | clips_recus | a_valider | publiee",
+ "format": "30 s par Short, 5 clips IA (METHODE.md)"
 }
