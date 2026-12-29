@@ -1,0 +1,76 @@
+{
+ "_quoi": "Ce que l'agent 4 rend à l'agent 5. Durées indicatives : l'agent 6 les cale sur la voix.",
+ "format": "9:16",
+ "faites_avec": "scenes/001-3.html, secondes 0.6 4.6 8.4 11 13.6 19 22 25 27.6 29.5",
+ "plans": [
+  {
+   "n": 1,
+   "image": "1.jpg",
+   "duree": 3.8,
+   "mouvement": "clip",
+   "prompt": "Inside a stone lighthouse tower at night. The plush kitten with one folded ear and a red knitted scarf holds the lid of an old green wooden box full of envelopes. He looks down at the envelopes, then slowly lifts his big amber eyes, amazed. His folded ear stays folded. The box and the envelopes do not move and their drawings do not change. Soft warm lantern light flickers. Very slow camera push-in. One continuous shot, 3D animated feature film look, no text, nobody speaks.",
+   "attention": "les dessins des enveloppes ne doivent pas changer ; s'ils fondent, le moteur fait le plan (0 à 3,8 s). Le dessin de devant est vers 74 % de la hauteur : sous-titre plus haut ou plus bas"
+  },
+  {
+   "n": 2,
+   "image": "2.jpg",
+   "duree": 2.8,
+   "mouvement": "clip",
+   "prompt": "Inside a stone tower at night. The little round yellow bird with a blue crest stands behind an old green wooden box hidden in a hole in the stone step. She slowly flaps her small wings once, leans forward and looks into the box, curious and happy. The box, the envelopes and the stones do not move. Soft warm lantern light flickers. Very slow camera push-in. One continuous shot, 3D animated feature film look, no text, nobody speaks.",
+   "attention": "couper dès que la boîte ou la pierre change"
+  },
+  {
+   "n": 3,
+   "image": "3.jpg",
+   "duree": 3.6,
+   "mouvement": "nous",
+   "attention": "le même dessin partout : travelling le long des marches, déjà écrit dans la scène (6,6 à 10,2 s)"
+  },
+  {
+   "n": 4,
+   "image": "4.jpg",
+   "duree": 2.4,
+   "mouvement": "clip",
+   "prompt": "Inside a stone tower at night. The plush kitten with one folded ear and a red knitted scarf holds an envelope with a crayon drawing of a little house. He stays still, and his big amber eyes open wider with joyful surprise. His folded ear stays folded. The envelope does not move and its drawing does not change. Soft warm light moves gently on his face. Very slow camera push-in. One continuous shot, 3D animated feature film look, no text, nobody speaks.",
+   "attention": "le dessin et l'oreille pliée ne bougent pas"
+  },
+  {
+   "n": 5,
+   "image": "5.jpg",
+   "duree": 4.4,
+   "mouvement": "clip",
+   "prompt": "Inside a stone tower at night. The small green turtle with round golden glasses holds a folded sheet of paper with both hands and reads it in silence; only her eyes move slowly along the page. The plush kitten with one folded ear and the little yellow bird on his head look at the paper and barely move. The lantern on the step flickers. The back of the paper stays blank. Very slow camera push-in. One continuous shot, 3D animated feature film look, no text, nobody speaks.",
+   "attention": "trois personnages à garder identiques ; aucune écriture ne doit apparaître au dos de la feuille"
+  },
+  {
+   "n": 6,
+   "image": "6.jpg",
+   "duree": 4.2,
+   "mouvement": "nous",
+   "attention": "la feuille dans les pattes de Pepper, vue de ses yeux : lent zoom avant (17 à 21,2 s). Lignes illisibles exprès ; le bas de l'image est libre pour le sous-titre"
+  },
+  {
+   "n": 7,
+   "image": "7.jpg",
+   "duree": 2.6,
+   "mouvement": "clip",
+   "prompt": "Close shot inside a stone tower at night. The plush kitten with one folded ear holds his red knitted scarf tight against his chest with both paws. He slowly presses it closer and tilts his head a little, tender and worried. His big amber eyes stay wide open and shine. His folded ear stays folded. Soft warm light moves gently on his face. Very slow camera push-in. One continuous shot, 3D animated feature film look, no text, nobody speaks.",
+   "attention": "yeux ouverts jusqu'au bout, bouche triste, pas de sourire"
+  },
+  {
+   "n": 8,
+   "image": "8.jpg",
+   "duree": 3.4,
+   "mouvement": "nous",
+   "attention": "la petite ombre à l'oreille pliée tremble à peine, Pepper de dos ne bouge pas (23,8 à 27,2 s)"
+  },
+  {
+   "n": 9,
+   "image": "9.jpg",
+   "image_fin": "9_fin.jpg",
+   "duree": 2.8,
+   "mouvement": "nous",
+   "attention": "tout s'éteint d'un coup : lanterne et lumière d'en haut, de 28,25 à 28,40 s dans la scène ; il reste la lune et les yeux. Caler l'extinction sur la voix"
+  }
+ ]
+}

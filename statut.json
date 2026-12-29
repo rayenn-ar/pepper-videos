@@ -29,8 +29,11 @@
    ]
   },
   "001-3": {
-   "etat": "a_faire",
-   "youtube": null
+   "etat": "images_pretes",
+   "youtube": null,
+   "trace": [
+    "2026-12-29 agent 4 : images_pretes"
+   ]
   }
  },
  "dernier_envoi": "2026-12-28",
