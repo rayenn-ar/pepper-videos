@@ -1,9 +1,8 @@
 # qualite/
 
-Ce que l'agent 3 lit et écrit. Fiche : `agents/03-qualite.md`.
+Ce que l'agent 3 écrit dans le dépôt. Fiche : `agents/03-qualite.md`.
 
-- `a_examiner.json` : laissé par l'agent 2. Une entrée par histoire, identifiant seul, jamais le texte.
-- `avis.json` : les verdicts. Une entrée par histoire ou par partie.
+- `avis.json` : les verdicts sur les **vidéos**, une entrée par vidéo.
 - `lecons.md` : ce que les chiffres ont confirmé, le plus récent en haut.
 
-Le dépôt est public. Le texte des histoires reste dans la feuille privée.
+Les verdicts sur les **histoires** sont dans la feuille privée, colonne `Avis qualité`, parce qu'ils citent le texte et que ce dépôt est public.

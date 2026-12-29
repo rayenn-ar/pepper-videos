@@ -34,9 +34,9 @@
    "nom": "MiniMax H3 par vidIQ",
    "modele": "MiniMax H3 (service, pas les poids ouverts)",
    "licence_modele": "Service vidIQ",
-   "commercial": "non confirmé",
+   "commercial": "oui",
    "endroit": "connecteur vidIQ",
-   "conditions_endroit": "Conditions de l'offre gratuite non trouvées.",
+   "conditions_endroit": "Conditions vidIQ, section 14, en vigueur le 19/10/2026 : usage personnel ou commercial permis pour ce que l'on crée, même sans abonnement en cours, sous réserve des conditions du fournisseur du modèle (non précisées).",
    "quota": "20 crédits gratuits par jour à prendre avec vidiq_daily_credits_claim (minuit UTC). Un clip de 5 s en 480p coûte 15 crédits ; l'agent Search Stories en utilise 10 par jour.",
    "clips_par_jour": 1,
    "carte_bancaire": false,
@@ -50,10 +50,16 @@
    "etat": "valide",
    "rang": 5,
    "sources": [
-    "vidiq_generation_models_list, 29/12/2026"
+    "vidiq_generation_models_list, 29/12/2026",
+    "https://vidiq.com/terms/"
    ],
    "verifie_le": "2026-12-29",
-   "notes": "C'est l'outil du pilote validé par Rayen. Claude le lance et récupère le fichier seul : à garder pour réparer le clip raté du jour."
+   "notes": "C'est l'outil du pilote validé par Rayen. Claude le lance et récupère le fichier seul : à garder pour réparer le clip raté du jour.",
+   "jours_sans": [
+    0,
+    2,
+    5
+   ]
   },
   {
    "id": "wan22-rapide-hf",
@@ -64,7 +70,7 @@
    "endroit": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster",
    "conditions_endroit": "Conditions Hugging Face (version lue : 15/09/2022) : elles ne parlent ni de l'usage commercial des vidéos, ni des robots, ni des comptes multiples. Usage par un agent prévu : chaque Space publie une page agents.md pour l'appeler avec une clé. Tunisie : accès confirmé le 29/12/2026 depuis le Chrome de Rayen.",
    "quota": "Compte gratuit : 5 minutes de carte graphique par jour, retour 24 h après la première utilisation. Ce quota est COMMUN à tous les Spaces ZeroGPU (rangs 1 à 5) : ne pas additionner les clips. Réservation calculée depuis le code, en 480x832 : 5 s = 51 s de carte à 4 pas, 71 s à 6 pas ; 4 s = 39 s à 4 pas.",
-   "clips_par_jour": 4,
+   "clips_par_jour": 2,
    "carte_bancaire": false,
    "image_depart": true,
    "image_fin": false,
@@ -85,7 +91,7 @@
     "https://huggingface.co/lightx2v/Wan2.2-Lightning"
    ],
    "verifie_le": "2026-12-29",
-   "notes": "Quota mesuré le 29/12/2026 sans compte : il restait 28 s après 2 clips de 3,5 s, et plus rien avant 24 h. Sans compte, compter 2 clips par jour. Essayé le 29/12/2026 depuis le Chrome de Rayen, SANS compte : 2 clips de 3,5 s à 6 pas, environ 50 s d'attente chacun, 480x832. Essai 1 (B_debut, lumière, patte, surprise) : bon, visage et oreille pliée gardés. Essai 2 (E_debut, écharpe) : un voile gris couvre les yeux pendant environ 0,6 s. Leçon : éviter « il baisse les yeux » et « il cligne » en gros plan ; un geste simple et une expression marchent mieux. Vu en ligne (Running on Zero) le 29/12/2026 ; interface pas encore affichée à ce moment. Code lu dans une copie du 25/12. Estimation : 4 clips de 5 s à 6 pas (réglage par défaut), 5 à 4 pas ; en clips de 4 s, 5 à 6 pas ou 7 à 4 pas. Un Short de 30 s découpé en 7 plans de 4 s tient donc tout juste en un jour, sans essai raté. Qualité sur Pepper : pas encore testée. L'image 1080x1920 est très légèrement rognée en haut et en bas. Appel sans clé : la page agents.md dit qu'il échoue. En local, Wan 14B demande au moins 80 Go de mémoire de carte en version complète.",
+   "notes": "29/12/2026 : ramené de 4 à 2 clips par jour, mesure faite SANS compte. Remettre 4 quand le compte Hugging Face existe. Quota mesuré le 29/12/2026 sans compte : il restait 28 s après 2 clips de 3,5 s, et plus rien avant 24 h. Sans compte, compter 2 clips par jour. Essayé le 29/12/2026 depuis le Chrome de Rayen, SANS compte : 2 clips de 3,5 s à 6 pas, environ 50 s d'attente chacun, 480x832. Essai 1 (B_debut, lumière, patte, surprise) : bon, visage et oreille pliée gardés. Essai 2 (E_debut, écharpe) : un voile gris couvre les yeux pendant environ 0,6 s. Leçon : éviter « il baisse les yeux » et « il cligne » en gros plan ; un geste simple et une expression marchent mieux. Vu en ligne (Running on Zero) le 29/12/2026 ; interface pas encore affichée à ce moment. Code lu dans une copie du 25/12. Estimation : 4 clips de 5 s à 6 pas (réglage par défaut), 5 à 4 pas ; en clips de 4 s, 5 à 6 pas ou 7 à 4 pas. Un Short de 30 s découpé en 7 plans de 4 s tient donc tout juste en un jour, sans essai raté. Qualité sur Pepper : pas encore testée. L'image 1080x1920 est très légèrement rognée en haut et en bas. Appel sans clé : la page agents.md dit qu'il échoue. En local, Wan 14B demande au moins 80 Go de mémoire de carte en version complète.",
    "groupe": "hf-zerogpu",
    "cout_clip": 71
   },

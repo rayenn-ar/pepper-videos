@@ -8,6 +8,11 @@ python3 scripts/outil_du_jour.py 5
 ```
 Il répond avec quoi faire les 5 clips, du meilleur au dernier secours, en tenant compte de ce qui a déjà été consommé aujourd'hui et du quota commun aux Spaces Hugging Face. Suivre cet ordre : ne pas choisir soi-même.
 
+Crédits vidIQ : 20 gratuits par jour. Lundi, mercredi et samedi, l'éclaireur (agent 2) en prend jusqu'à 10, il n'en reste pas 15 pour un clip : le script saute MiniMax ces jours-là. Les autres jours, ils sont pour un clip.
+
+## Combien de clips par semaine
+Six Shorts et une vidéo longue : 6 x 5 + 12 = 42 clips. Sans compte Hugging Face, un jour normal en donne 7 (Flow 5, Wan 2), 8 les jours où MiniMax est libre : de 49 à 53 par semaine. C'est juste, avec peu d'essais ratés permis.
+
 ## Après chaque clip réussi
 ```
 python3 scripts/outil_du_jour.py --note ID 1
@@ -26,7 +31,7 @@ Le message d'erreur est une mesure (« 150s requested vs. 28s left ») : le reco
 ## Quand la liste ne suffit pas
 Le script écrit lui-même la décision, et elle s'applique telle quelle :
 
-- **PLAN B** — regrouper le Short en moins de plans mais plus longs, tant que chaque plan tient dans la durée maximale d'un outil disponible, et jamais moins de 4 plans pour 30 secondes. Prévenir l'agent qualité : un Short à 4 plans se juge autrement qu'à 7.
+- **PLAN B** — regrouper le Short en moins de plans mais plus longs, tant que chaque clip tient dans la durée maximale de **son** outil et que l'ensemble remplit les 30 secondes, jamais moins de 4 plans. Prévenir l'agent qualité : un Short à 4 plans se juge autrement qu'à 7.
 - **PLAN C** — reporter à demain et noter quel quota a manqué. On ne baisse pas la qualité pour tenir un rythme : une journée sans Short coûte moins cher qu'un Short raté.
 
 ## Ce qui remonte à l'agent 1

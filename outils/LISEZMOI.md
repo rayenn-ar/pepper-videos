@@ -15,6 +15,7 @@
 - `etat` : `a_tester`, `teste`, `valide`, `en_panne`, `ecarte`.
 - `rang` : ordre d'essai, 1 = premier.
 - `sources` : adresses lues. `verifie_le` : date.
+- `jours_sans` : jours où un autre agent prend ce crédit (0 = lundi).
 - `notes`.
 
 ## Choix du jour

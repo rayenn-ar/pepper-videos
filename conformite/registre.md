@@ -1,0 +1,30 @@
+# Registre de conformité
+
+Tenu par l'agent 10. Une ligne = un fait, l'adresse lue, la date.
+
+## Outils et matières
+| Quoi | Usage commercial | Où c'est écrit | Lu le |
+| --- | --- | --- | --- |
+| MiniMax H3 par vidIQ | **Oui**, usage personnel ou commercial, même sans abonnement en cours, sous réserve des conditions du fournisseur du modèle (non précisées) | Conditions vidIQ, section 14, en vigueur le 19/10/2026 : https://vidiq.com/terms/ | 29/12/2026 |
+| Google Flow (Veo 3.1 Lite) | Non confirmé : Google ne revendique pas le contenu, mais l'usage commercial de l'offre gratuite n'est pas écrit clairement | à trouver | 29/12/2026 |
+| Wan 2.2 (poids ouverts) | Oui, Apache 2.0 | voir `outils/outils.json` | 29/12/2026 |
+| MiniMax H3 et HunyuanVideo en poids ouverts | **STOP** : territoire limité, Europe exclue | voir `outils/outils.json` | 29/12/2026 |
+| Voix Kokoro | Oui, Apache 2.0 | skill `pepper-shorts` | 28/12/2026 |
+| Police Baloo 2 | Oui, SIL Open Font License 1.1 | `polices/OFL-Baloo2.txt` | 29/12/2026 |
+
+## Vidéos d'autres chaînes : STOP
+- YouTube refuse la monétisation d'une chaîne qui compile des vidéos courtes d'autres réseaux ou reprend du contenu téléchargé sans le transformer vraiment. La règle vaut **même avec l'accord de l'auteur** et elle touche **toute la chaîne** : https://support.google.com/youtube/answer/1311392 (lu le 29/12/2026).
+- En plus, sans l'accord de l'auteur : trois avertissements pour droits d'auteur, et la chaîne peut être fermée, sans pouvoir en créer une autre : https://support.google.com/youtube/answer/2814000 (lu le 29/12/2026).
+- Ce qui est permis : regarder, compter, comprendre, puis écrire la nôtre.
+
+## Ce que YouTube demande à une chaîne comme la nôtre
+- Une série avec les mêmes personnages est permise si chaque vidéo a sa propre histoire. L'IA est permise si elle sert une vision à nous. Refusé : mêmes situations avec la même fin, modèle répété, diaporama d'images avec peu ou pas de récit (même page).
+- Contenu pour enfants : une chaîne surtout faite de vidéos de faible qualité peut sortir du programme partenaire. Exemples de faible qualité : histoire confuse, titre trompeur, comportement négatif encouragé (même page).
+- « Made for kids » coupe : commentaires, écrans de fin et fiches, notifications, publicité personnalisée, enregistrement dans une playlist par le spectateur : https://support.google.com/youtube/answer/9632097 (lu le 29/12/2026).
+
+## Contes utilisés
+Le nom du conte, l'auteur, l'année et le lien sont dans la feuille privée, onglet `Histoires longues` : les écrire ici révélerait une histoire à venir.
+
+| Histoire | Publié avant 1929 | Vérifié le |
+| --- | --- | --- |
+| L-001 | Oui, 1898, auteur mort en 1904 | 29/12/2026 |

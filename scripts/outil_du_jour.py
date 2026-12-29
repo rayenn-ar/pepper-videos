@@ -34,7 +34,8 @@ def main(a):
     besoin = int(a[0]) if a else 5
     # un outil validé passe toujours avant un outil seulement essayé ; les autres ne servent pas pour la chaîne
     ordre = {'valide': 0, 'teste': 1}
-    choix = sorted((o for o in outils.values() if o['etat'] in ordre and o['id'] not in jour['panne']),
+    choix = sorted((o for o in outils.values() if o['etat'] in ordre and o['id'] not in jour['panne']
+                    and datetime.date.fromisoformat(JOUR).weekday() not in o.get('jours_sans', [])),   # crédit déjà pris par un autre agent ces jours-là
                    key=lambda o: (ordre[o['etat']], 99 if o.get('rang') is None else o['rang']))
     reste = besoin
     pris = []
@@ -66,19 +67,17 @@ def main(a):
 
 
 def plan_de_secours(pris, duree=30.):
-    """Que faire quand la liste du jour ne couvre pas les clips demandes.
-    Regle ecrite dans outils/PROTOCOLE.md : on regroupe en plans plus longs tant que
-    chaque plan tient dans la duree maximale d'un outil disponible, et jamais moins
-    de 4 plans pour 30 s. Sinon on reporte : on ne baisse pas la qualite."""
-    dispo = sum(n for _, n in pris)
-    if dispo <= 0:
-        return 'PLAN C : aucun clip possible aujourd\'hui. Reporter. Ne rien fabriquer a moitie.'
-    long_max = max((o.get('duree_max_s') or 0) for o, _ in pris)
-    if dispo >= 4 and long_max and duree / dispo <= long_max:
-        return (f'PLAN B : faire le Short en {dispo} plans de {duree / dispo:.1f} s '
-                f'(un outil disponible va jusqu\'a {long_max:g} s). Prevenir l\'agent qualite : moins de plans.')
-    return (f'PLAN C : {dispo} clip(s) seulement, pas assez pour un Short tenable. Reporter a demain '
-            f'et noter dans outils/journal.md quel quota a manque.')
+    """Que faire quand la liste du jour ne couvre pas les clips demandés (règle de outils/PROTOCOLE.md).
+    Plan B : au moins 4 clips, et leurs durées maximales, outil par outil, suffisent à remplir la vidéo. Sinon plan C : reporter."""
+    L = sorted((min(o.get('duree_max_s') or 0, 8.) for o, n in pris for _ in range(n)), reverse=True)
+    if not L:
+        return "PLAN C : aucun clip possible aujourd'hui. Reporter. Ne rien fabriquer à moitié."
+    if len(L) >= 4 and sum(L) >= duree:
+        k = duree / sum(L)
+        return ('PLAN B : faire le Short en ' + str(len(L)) + ' plans de ' + ', '.join(f'{x * k:.1f}' for x in L)
+                + " s, les plus longs avec les outils qui le permettent. Prévenir l'agent qualité : moins de plans.")
+    return (f'PLAN C : {len(L)} clip(s), {sum(L):.0f} s au plus pour {duree:.0f} s. Reporter à demain '
+            'et noter dans outils/journal.md quel quota a manqué.')
 
 
 if __name__ == '__main__':

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""monter.py montage.json DOSSIER_CLIPS sortie.mp4 : monte un Short 1080x1920, 30 images/s.
-montage.json : {"son": "x.mp3", "plans": [...], "textes": [[debut, fin, "phrase avec *mot fort*"], ...]}
+"""monter.py montage.json DOSSIER_CLIPS sortie.mp4 : monte un Short 1080x1920 ou une vidéo longue 1920x1080, 30 images/s.
+montage.json : {"son": "x.mp3", "format": "16:9", "plans": [...], "textes": [[debut, fin, "phrase avec *mot fort*"], ...]}
+« format » : absent ou "9:16" pour un Short, "16:9" pour une vidéo longue (sous-titres plus petits, tout en bas).
 Un plan : {"duree": s, "src": "clip3.mp4", "de": s, "a": s, "zoom": 1.0, "x": 0.5, "y": 0.5, "secours": "image.jpg", "zoom_fin": 1.08, "couleur": "eq=..."}
   - la portion [de, a] du clip est étirée ou accélérée pour durer exactement « duree » ;
   - « zoom » recadre autour de (x, y) ; « zoom_fin » ajoute un lent travelling ;
@@ -22,7 +23,7 @@ def plan(p, i, clips, base, tmp):
     n = round(p['duree'] * F)
     src = os.path.join(clips, p.get('src') or '-')
     reel = os.path.exists(src)
-    cle = hashlib.md5((json.dumps(p, sort_keys=True) + str(reel) + (str(os.path.getsize(src)) if reel else '')).encode()).hexdigest()[:10]
+    cle = hashlib.md5((json.dumps(p, sort_keys=True) + f'{W}x{H}' + str(reel) + (str(os.path.getsize(src)) if reel else '')).encode()).hexdigest()[:10]
     out = f"{tmp}/{i:02d}_{cle}.mp4"
     if os.path.exists(out):
         return out, reel
@@ -54,12 +55,14 @@ def ass(T, police):
          + re.sub(r'\*(.+?)\*', r'{\\c&H3FD0FF&}\1{\\c&HFFFFFF&}', x) for a, b, x in T]
     return (f"[Script Info]\nPlayResX: {W}\nPlayResY: {H}\nWrapStyle: 0\n\n[V4+ Styles]\n"
             "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\n"
-            f"Style: P,{police},92,&HFFFFFF,&HFFFFFF,&H2A1408,&H80000000,1,0,0,0,100,100,0,0,1,7,3,2,110,150,520,1\n\n[Events]\n"
+            f"Style: P,{police},{'74' if W > H else '92'},&HFFFFFF,&HFFFFFF,&H2A1408,&H80000000,0,0,0,0,100,100,0,0,1,{'5,2,2,260,260,64' if W > H else '7,3,2,110,150,520'},1\n\n[Events]\n"
             "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n" + '\n'.join(L) + '\n')
 
 
 def main(cfg, clips, sortie):
+    global W, H
     C, base = json.load(open(cfg, encoding='utf8')), os.path.dirname(os.path.abspath(cfg))
+    W, H = (1920, 1080) if C.get('format') == '16:9' else (1080, 1920)
     tmp = os.path.join(os.path.dirname(os.path.abspath(sortie)), '_plans')
     os.makedirs(tmp, exist_ok=True)
     fs, t = [], 0
@@ -69,11 +72,11 @@ def main(cfg, clips, sortie):
         print(f"{t:5.2f} -> {t + p['duree']:5.2f}  {'clip ' if reel else 'IMAGE'}  {p.get('src') if reel else p['secours']}  {p.get('note', '')}")
         t += p['duree']
     open(tmp + '/liste.txt', 'w').write(''.join(f"file '{f}'\n" for f in fs))
-    open(tmp + '/textes.ass', 'w', encoding='utf8').write(ass(C['textes'], C.get('police', 'Baloo 2')))
+    open(tmp + '/textes.ass', 'w', encoding='utf8').write(ass(C['textes'], C.get('police', 'Baloo 2 ExtraBold')))
     pol = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'polices')
     run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', tmp + '/liste.txt', '-i', os.path.join(base, C['son']),
          '-map', '0:v', '-map', '1:a', '-vf', f"ass={tmp}/textes.ass:fontsdir={pol}", '-c:v', 'libx264', '-crf', '18', '-preset', 'medium',
-         '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-t', str(round(t, 2)), '-movflags', '+faststart', sortie])
+         *(['-maxrate', '2100k', '-bufsize', '4200k'] if W > H else []), '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-t', str(round(t, 2)), '-movflags', '+faststart', sortie])
     print(f"{sortie} : {t:.2f} s")
 
 

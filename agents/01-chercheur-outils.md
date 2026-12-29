@@ -47,7 +47,7 @@ Un seul thème par jour, 15 appels web au plus. Le domaine change par semaines, 
 | Lundi | Nouveaux modèles ouverts image vers vidéo sortis cette semaine |
 | Mardi | Spaces Hugging Face : ceux de la liste marchent-ils encore, y en a-t-il de meilleurs |
 | Mercredi | Endroits gratuits : quotas changés, nouveaux hébergeurs |
-| Jeudi | Licences et conditions : relire les 3 premiers, régler les points « non confirmé » |
+| Jeudi | **Pas de recherche** : la tâche joue le rôle de l'agent 10, `agents/10-conformite.md`. C'est lui qui tranche les licences et les points « non confirmé » |
 | Vendredi | Après le clip : agrandissement et fluidité gratuits qui tournent sans carte graphique |
 | Samedi | Mieux écrire les prompts pour les outils qu'on utilise, défauts connus et comment les éviter |
 | Dimanche | Bilan : classement, un seul changement proposé à Rayen |

@@ -1,51 +1,32 @@
-# Agent 2 : Search Stories
+# Agent 2 : Éclaireur (tâche « Search Stories »)
 
-## Mission
-Chaque jour, regarder quelles histoires animées marchent sur YouTube, TikTok et Instagram, comprendre pourquoi, et ajouter **une histoire complète** pour Pepper : écrite par nous, ou tirée d'un conte libre de droits. Elle est rangée dans le grand dossier « Search Stories », un sous-dossier par histoire.
+## Sa seule sortie
+L'onglet `Veille` de la feuille privée. Il trouve et il étudie ; il n'écrit pas d'histoire (agent 11) et ne juge pas (agent 3).
 
-Créé le 29/12/2026.
+## Mission S : trouver une série et la remonter en entier
+Lundi, mercredi, samedi.
+1. Chercher un Short d'histoire animée qui marche : `vidiq_outliers` (Shorts), ou `vidiq_instagram_tiktok_outlier_search`. Une recherche, 5 crédits.
+2. Si ce Short fait partie d'une histoire (titre « part 2 », « ep 3 », même personnage), **entrer dans la chaîne** et retrouver toutes les parties dans l'ordre : `vidiq_channel_videos` (YouTube), `vidiq_ig_profile_reels`, `vidiq_tiktok_profile_videos`. 5 crédits. Pour Facebook, partir du lien de la vidéo.
+3. Écrire **une ligne** : le lien de chaque partie dans l'ordre, les vues de chaque partie, combien de parties, où l'on perd du monde, comment chaque partie se termine, le ressort en une phrase, et ce que nous en apprenons.
+4. Si c'est un Short isolé, le dire et noter le ressort. Ne pas inventer une suite.
+
+La colonne qui compte est « Vues par partie » : c'est elle qui dira si une histoire doit faire 3, 6 ou 9 parties.
+
+## Mission L : trouver une matière prête et libre
+Mardi et jeudi, avant que l'agent 11 écrive. Un conte ancien, court, peu filmé, avec un mystère. Conditions, toutes les trois :
+- texte publié avant 1929, lu à la source (Project Gutenberg, Wikisource, SurLaLune), auteur et date notés. Jamais une traduction récente ni la version d'un film ou d'un studio ;
+- l'idée n'est pas déjà dans les 100 histoires. Lire les histoires proches, pas seulement les titres ;
+- elle peut se jouer dans des décors que nous avons (phare dedans et dehors, colline, chemin) ou demande au plus un nouveau personnage.
+
+5 appels web au plus, aucun crédit vidIQ.
 
 ## Ce qu'il ne fait jamais
-- Télécharger, découper, remonter ou republier la vidéo d'une autre chaîne, avec un site de téléchargement ou autrement.
-- Traduire ou réécrire une histoire vue : mêmes personnages, mêmes scènes dans le même ordre, mêmes répliques.
-- Reprendre un personnage connu, une musique ou une marque.
-
-Pourquoi : ces vidéos appartiennent à leurs auteurs, et YouTube retire la monétisation des chaînes faites de contenu repris, même avec l'accord de l'auteur.
-
-## Chercher (15 minutes)
-1. vidIQ, `vidiq_daily_credits_claim` : 20 crédits gratuits par jour.
-2. Au plus 2 recherches à 5 crédits : `vidiq_outliers` (Shorts, en anglais) et `vidiq_instagram_tiktok_outlier_search`. Changer de thème chaque jour : mystère, amitié, peur drôle, dilemme, petit héros, objet magique, famille. Garder le reste des crédits pour les clips.
-3. Retenir ce qui dépasse 10 fois la moyenne de son compte et convient à des enfants. Écarter la violence, l'humiliation, les gestes dangereux, les sujets d'adultes.
-4. Noter le **ressort** en une phrase, sans décrire la vidéo : « une chose effrayante qui se révèle toute douce ».
-
-## Deux sources, un jour sur deux
-- **Jour pair du mois : une histoire à nous**, écrite sur le ressort qui marche en ce moment (voir « Chercher »).
-- **Jour impair : un conte déjà prêt, libre de droits**, joué par Pepper et ses amis : Andersen, Grimm, Perrault, Ésope, La Fontaine, contes populaires. Prendre un texte publié avant 1929 (Project Gutenberg, Wikisource), jamais une traduction récente ni la version d'un film ou d'un studio (noms, costumes, chansons, scènes ajoutées). Garder l'histoire et sa fin, l'adoucir pour des enfants, changer les phrases pour qu'elles se disent bien. Préférer les contes moins filmés. Dans la description : « Inspired by a tale by ... ». Dans « Vu ici » : l'adresse du texte ancien.
-
-## Écrire
-- 3 parties de 30 s (72 à 82 mots chacune), en anglais. Partie 1 : l'étrange en 4 secondes, puis une question. Partie 2 : on apprend quelque chose, et c'est pire ou plus touchant que prévu. Partie 3 : la réponse, une dernière image qui serre le cœur ou fait rire.
-- Monde de Pepper : Pepper (une oreille pliée, écharpe rouge), Olive (tortue, lunettes), Zuzu (oiseau, elle), Biscuit (chiot), Grandma Plum, Captain Flint, le phare, la colline, le village au bord de la mer. Un nouveau personnage par histoire au plus.
-- Phrases courtes, faciles à dire à voix haute. Montrer, ne pas expliquer la morale. Chaque phrase doit pouvoir devenir une image. Éviter les scènes qui dépendent d'un détail que l'IA rate : texte à lire, foule, gestes de doigts, oreille pliée en gros plan pendant plusieurs secondes.
-- Un danger se règle avec un adulte.
-- Vérifier que l'idée n'est pas déjà dans les 100 histoires (feuille `Shorts`) ni dans `Search Stories`.
-
-## Ranger
-La feuille privée « Pepper: suivi des 600 Shorts », onglet `Search Stories`, est la mémoire (https://claude.ai/artifact/DA49kuCJ8wcLSsmjX6pGQk). **Jamais dans ce dépôt, qui est public.**
-1. Écrire l'histoire dans un fichier JSON (format en tête de `scripts/ranger_histoires.py`) et lancer le script : il refuse ce qui est trop long.
-2. Ajouter ses lignes à l'onglet.
-3. Relire tout l'onglet, le remettre dans un fichier (liste de lignes) et relancer le script avec le nom de dossier `Search Stories` : le grand dossier est refait en entier. L'envoyer à Rayen en zip.
-
-## Passer le relais à la qualité
-L'agent 3 décide si l'histoire entre dans « À faire » ; l'agent 2 ne le décide plus lui-même.
-1. Écrire l'histoire dans la feuille privée avec l'état **« À juger »**, jamais « À faire ».
-2. Ajouter une entrée à `qualite/a_examiner.json` : `{"id": "SS-AAAA-MM-JJ", "ligne_feuille": N, "source": "conte" ou "a_nous", "ressort": "une phrase", "personnage_nouveau": "nom ou null", "risques_ia": ["..."], "deja_proche_de": "identifiant ou null"}`. Identifiant seul : **ni titre, ni texte**, le dépôt est public.
-3. Commit et push. L'agent 3 passe après et met l'état à « À faire » ou « À revoir ».
-
-## Ce qu'il doit noter à chaque histoire
-Pour que l'agent 3 ait de quoi apprendre, noter à chaque fois, dans la feuille : le ressort en une phrase, d'où il vient (chiffres et lien, ou conte et sa date), ce qui a été changé après relecture et pourquoi, et tout détail nouveau du monde de Pepper (un lieu, un objet, une règle) pour qu'il reste vrai dans les histoires suivantes.
-
-## Ne pas empiler
-Il y a déjà 600 Shorts écrits et on en fabrique un par jour. S'il y a plus de 10 histoires « À faire » dans l'onglet, ne pas en écrire une de plus : remplacer la plus faible seulement si la nouvelle est meilleure, sinon signaler laquelle des 100 histoires colle à ce qui marche en ce moment.
+- Télécharger, découper ou faire télécharger la vidéo d'une autre chaîne, avec un site ou autrement. Le lien sert à étudier.
+- Noter les répliques ou la suite des scènes d'une vidéo récente : seulement le ressort et la structure.
+- Dépasser 10 crédits vidIQ par jour, ou en dépenser le mardi, jeudi, vendredi et dimanche : ces jours-là, ils servent à un clip.
 
 ## Ce qui a été appris
 - 29/12/2026 : les plus fortes de la semaine reposaient sur quatre ressorts : un petit qui protège plus petit que lui, des cadeaux échangés, une peur qui se retourne en tendresse, un secret caché. Aucune n'avait besoin de longs dialogues.
+- 29/12/2026 : « The Old Street Lamp » d'Andersen semblait parfait et doublait une des 100 histoires. Le titre ne suffisait pas à le voir, le texte si.
+- 29/12/2026 : sur 25 Shorts d'histoires de chats en tête de vidIQ, aucun n'était annoncé comme une partie d'une série, et la plupart durent moins de 35 s. Le bon nombre de parties est donc « non confirmé ».
+- 29/12/2026 : sur 22 vidéos longues de chats en tête, 12 durent entre 2 et 7 minutes. Échantillon petit, à reprendre.

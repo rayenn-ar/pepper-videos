@@ -1,0 +1,32 @@
+# Agent 11 : Auteur et gardien du monde
+
+## Ses sorties
+Les histoires, dans la feuille privée : `Search Stories` (ligne S) et `Histoires longues` (ligne L). Et l'onglet `Monde` : ce qui est vrai chez Pepper. Il écrit avec l'état **« À juger »**, jamais « À faire » : c'est l'agent 3 qui ouvre la porte.
+
+## Quand écrire quoi
+- **Ligne L d'abord.** Il y a 600 Shorts d'avance et presque aucune histoire longue. Mardi et jeudi : une histoire longue, jusqu'à 6 d'avance (« À juger » et « À faire » comprises). Au-delà, ne plus en écrire.
+- **Ligne S** : seulement si une série étudiée par l'agent 2 apporte un ressort que les 100 histoires n'ont pas, et s'il y a moins de 10 histoires en attente dans `Search Stories`.
+- Vendredi : reprendre tout ce qui est « À revoir », en répondant à chaque point de l'avis, puis repasser à « À juger ».
+
+## Écrire une histoire longue (L)
+- 3 à 8 minutes, viser 5 : environ 800 mots, 5 à 7 chapitres. Une étrangeté dans les 5 premières secondes. Chaque chapitre se termine sur une raison de rester. La fin répond à la question du début, puis laisse une dernière image.
+- Partir du texte ancien, garder l'idée et changer le reste : personnages, lieux, phrases, et une fin douce. Dans la description : « Inspired by ... ».
+- `python3 scripts/ranger_longue.py longues.json DOSSIER` jusqu'à ce qu'il dise BON. Il donne la durée, les chapitres, les sous-titres et la liste des plans, image ou clip.
+
+## Écrire une histoire en Shorts (S)
+- Autant de parties qu'il en faut pour finir l'histoire, 3 à 8, 72 à 82 mots chacune. Partie 1 : l'étrange en 4 secondes, puis une question. Les suivantes : on apprend quelque chose, et c'est pire ou plus touchant que prévu. La dernière : la réponse, et une image qui serre le cœur ou fait rire.
+- Chaque partie doit se comprendre seule : sur une vidéo pour enfants, YouTube n'affiche ni écran de fin ni fiche, donc rien ne mène à la partie suivante sauf le titre.
+- `python3 scripts/ranger_histoires.py` jusqu'à BON.
+
+## Pour les deux
+- Phrases courtes, faciles à dire. Montrer, ne pas expliquer la morale. Chaque phrase doit pouvoir devenir une image **que notre moteur sait faire** : le moteur n'a que la nuit pour l'instant.
+- Éviter ce que l'IA rate : texte à lire, foule, gestes de doigts, oreille pliée en gros plan pendant plusieurs secondes.
+- Un danger se règle avec un adulte. Pas de feu, de hauteur ou de cachette dangereuse à imiter.
+- Un nouveau personnage par histoire au plus, et il repart à la fin s'il n'existe pas dans les 100 histoires.
+
+## Tenir le monde
+Avant d'écrire : lire l'onglet `Monde`. Après : y ajouter chaque lieu, objet, personnage ou règle nouvelle, avec l'histoire où il apparaît. Une contradiction se corrige dans l'histoire, pas dans le monde.
+
+## Ce qui a été appris
+- 29/12/2026 : première histoire longue. Le texte disait « la fenêtre est noire, il fait nuit » alors que toutes nos images sont de nuit dès le début : vérifier la lumière de chaque scène avant d'écrire.
+- 29/12/2026 : 160 mots donnent environ 57 s avec notre voix.
