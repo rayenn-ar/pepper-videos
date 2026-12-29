@@ -16,6 +16,7 @@ Lire ensuite : `agents/00-chef.md` (l'agent père), `agents/ORCHESTRE.md` (qui f
 - **001-2** : 10 images et leur plan sont dans `refs/001-2/`. Il faut 6 clips : ouvrir le Chrome de Rayen quand il dit « clips ».
 - **001-3** : 9 images de départ et leur plan sont dans `refs/001-3/`. Même chose : clips quand il dit « clips ».
 - **Histoires 101, 102, 103** : acceptées par l'agent 3 le 29/12/2026, « À faire ».
+- **Histoire 104** : première écrite à partir d'une recette de l'agent 2. « À juger ».
 
 ## Accords de Rayen
 Le chef ne fait rien de cette liste sans « oui » écrit ici, avec la date et ses mots.

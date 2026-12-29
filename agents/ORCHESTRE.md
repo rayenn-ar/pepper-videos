@@ -16,7 +16,7 @@ L'**agent père** est le chef d'orchestre (agent 0) : il donne le travail, véri
 | --- | --- | --- | --- | --- |
 | 0 | **Chef d'orchestre** | l'état de tout | `orchestre/`, un message à Rayen | fabriquer, juger |
 | 1 | Chercheur d'outils | `outils/journal.md` | `outils/outils.json` | un clip pour la chaîne |
-| 2 | Éclaireur | YouTube, TikTok, Instagram, Facebook, contes anciens | feuille, onglet `Veille`, et le dossier `4 - Idees trouvees` | écrire une histoire, télécharger une vidéo |
+| 2 | Éclaireur et analyste | YouTube, TikTok, Instagram, Facebook, contes anciens | feuille, onglet `Veille` (l'analyse et la recette), et le dossier `4 - Idees trouvees` | écrire une histoire, télécharger une vidéo |
 | 11 | Auteur et gardien du monde | `Veille`, `Monde` | feuille, onglets `Search Stories`, `Histoires longues` et `Monde` | dire que son histoire est bonne |
 | 3 | Responsable qualité | histoires « À juger », vidéos `a_juger`, `Chiffres` | colonne `Avis qualité`, `qualite/` | corriger |
 | 10 | Conformité | `outils.json`, sources des contes | `conformite/registre.md` | juger le goût |
@@ -28,7 +28,7 @@ L'**agent père** est le chef d'orchestre (agent 0) : il donne le travail, véri
 | 9 | Performance | Windsor | feuille, onglet `Chiffres` | en tirer une règle (c'est le 3) |
 
 ## Le relais, étape par étape
-**L'histoire, dans la feuille.** 2 écrit une ligne dans `Veille` → 11 écrit l'histoire, « À juger » → 3 : « À faire », « À revoir » (retour au 11) ou « Refusé ». Pour une histoire longue acceptée, le 3 la fait entrer en fabrication : `relais.py nouveau L-NNN`.
+**L'histoire, dans la feuille.** 2 regarde la vidéo et écrit sa recette dans `Veille` → 11 en fait une histoire de Pepper, « À juger » → 3 : « À faire », « À revoir » (retour au 11) ou « Refusé ». Pour une histoire longue acceptée, le 3 la fait entrer en fabrication : `relais.py nouveau L-NNN`.
 
 **La vidéo, dans `statut.json`.**
 | État | À qui le tour | La pièce qu'il laisse | Le script vérifie |

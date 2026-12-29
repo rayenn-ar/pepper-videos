@@ -16,7 +16,7 @@ Dans une conversation avec Rayen, le chef est Claude. Le matin, c'est la tâche 
 ## La partition
 | Voix | Qui suit qui | S'arrête quand |
 | --- | --- | --- |
-| Histoires | 2 trouve → 11 écrit → 3 juge → si « À revoir », 11 corrige → 3 rejuge | l'histoire est « À faire » ou « Refusé », ou après 2 corrections |
+| Histoires | 2 trouve et démonte → 11 écrit → 3 juge → si « À revoir », 11 corrige → 3 rejuge | l'histoire est « À faire » ou « Refusé », ou après 2 corrections |
 | Vidéos | 4 images → 5 clips → 6 montage → 3 juge → si `a_revoir`, 6 corrige → 3 rejuge → 7 emballe → 8 envoie en privé | c'est à Rayen (Chrome, écouter, « ey »), ou après 3 corrections |
 | Outils | 1 cherche ; le jeudi 10 vérifie les droits à la place | une fois par jour |
 | Chiffres, le samedi | 9 lit les chiffres → 3 en tire une leçon → la leçon va dans la fiche de 11 et 2 | une fois par semaine, et seulement s'il y a une vidéo publique |

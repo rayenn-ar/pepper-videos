@@ -21,6 +21,13 @@ C'est la priorité sur toute histoire nouvelle. Répondre à chaque point de la 
 - Chaque partie doit se comprendre seule : sur une vidéo pour enfants, YouTube n'affiche ni écran de fin ni fiche, donc rien ne mène à la partie suivante sauf le titre.
 - `python3 scripts/ranger_histoires.py` jusqu'à BON.
 
+## Écrire à partir d'une recette
+L'agent 2 laisse une recette dans `Veille`. En faire une histoire de Pepper :
+- Reprendre la construction : quand arrive le problème, quand tout se retourne, comment ça finit. Changer **tout le reste** : l'objet, le lieu, qui fait quoi, la suite des scènes, la chute. Une idée qui ne marche qu'avec les personnages de l'autre vidéo n'est pas une recette, la laisser.
+- Ne pas ouvrir la vidéo d'origine : la recette suffit, et c'est ce qui évite de copier sans le vouloir.
+- Le lien d'origine va dans « Vu ici », le numéro de notre histoire dans « Servi pour ».
+- Dans « Ce qui se passe », viser un plan toutes les 2 à 3 secondes et une émotion par plan.
+
 ## Pour les deux
 - Phrases courtes, faciles à dire. Montrer, ne pas expliquer la morale. Chaque phrase doit pouvoir devenir une image **que notre moteur sait faire** : la liste est dans `moteur/LISEZMOI.md`.
 - Éviter ce que l'IA rate : texte à lire, foule, gestes de doigts, oreille pliée en gros plan pendant plusieurs secondes.
