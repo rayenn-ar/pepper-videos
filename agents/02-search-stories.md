@@ -1,7 +1,7 @@
 # Agent 2 : Search Stories
 
 ## Mission
-Chaque jour, regarder quelles histoires animées marchent sur YouTube, TikTok et Instagram, comprendre pourquoi, et écrire **une histoire complète et originale** pour Pepper sur le même ressort. Elle est rangée dans le grand dossier « Search Stories », un sous-dossier par histoire.
+Chaque jour, regarder quelles histoires animées marchent sur YouTube, TikTok et Instagram, comprendre pourquoi, et ajouter **une histoire complète** pour Pepper : écrite par nous, ou tirée d'un conte libre de droits. Elle est rangée dans le grand dossier « Search Stories », un sous-dossier par histoire.
 
 Demandé par Rayen le 29/12/2026. Il voulait au départ récupérer les vidéos des autres chaînes ; ce n'est pas ce que fait cet agent.
 
@@ -17,6 +17,10 @@ Pourquoi : ces vidéos appartiennent à leurs auteurs, et YouTube retire la mon�
 2. Au plus 2 recherches à 5 crédits : `vidiq_outliers` (Shorts, en anglais) et `vidiq_instagram_tiktok_outlier_search`. Changer de thème chaque jour : mystère, amitié, peur drôle, dilemme, petit héros, objet magique, famille. Garder le reste des crédits pour les clips.
 3. Retenir ce qui dépasse 10 fois la moyenne de son compte et convient à des enfants. Écarter la violence, l'humiliation, les gestes dangereux, les sujets d'adultes.
 4. Noter le **ressort** en une phrase, sans décrire la vidéo : « une chose effrayante qui se révèle toute douce ».
+
+## Deux sources, un jour sur deux
+- **Jour pair du mois : une histoire à nous**, écrite sur le ressort qui marche en ce moment (voir « Chercher »).
+- **Jour impair : un conte déjà prêt, libre de droits**, joué par Pepper et ses amis : Andersen, Grimm, Perrault, Ésope, La Fontaine, contes populaires. Prendre un texte publié avant 1929 (Project Gutenberg, Wikisource), jamais une traduction récente ni la version d'un film ou d'un studio (noms, costumes, chansons, scènes ajoutées). Garder l'histoire et sa fin, l'adoucir pour des enfants, changer les phrases pour qu'elles se disent bien. Préférer les contes moins filmés. Dans la description : « Inspired by a tale by ... ». Dans « Vu ici » : l'adresse du texte ancien.
 
 ## Écrire
 - 3 parties de 30 s (72 à 82 mots chacune), en anglais. Partie 1 : l'étrange en 4 secondes, puis une question. Partie 2 : on apprend quelque chose, et c'est pire ou plus touchant que prévu. Partie 3 : la réponse, une dernière image qui serre le cœur ou fait rire.
