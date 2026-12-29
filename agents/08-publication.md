@@ -21,4 +21,4 @@ Il n'envoie rien, même en privé, tant que `SUITE.md` (« Accords de Rayen ») 
 Compte **@peppermysteryhill** (« Pepper's Mystery Hill »), transformé en compte Creator le 29/12/2026. Il s'ouvre dans la deuxième fenêtre Chrome de Rayen, celle de Pepper ; ne jamais toucher aux autres profils du même compte Meta.
 - Rien ne part tant que Rayen n'a pas relié ce compte dans Windsor (`get_connectors` doit montrer `instagram`).
 - Instagram n'a pas de mode privé : une vidéo y va seulement quand elle est déjà publique sur YouTube, et que le « ey » de Rayen dit aussi Instagram pour cette vidéo.
-- Les 49 anciennes publications sont à lui : ni archiver ni supprimer sans son oui.
+- Les 49 anciennes publications : il les archive depuis son téléphone, le site web ne sait que supprimer. Ne jamais supprimer.

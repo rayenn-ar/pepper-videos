@@ -21,7 +21,7 @@ Lire ensuite : `agents/00-chef.md` (l'agent père), `agents/ORCHESTRE.md` (qui f
 ## Accords de Rayen
 Le chef ne fait rien de cette liste sans « oui » écrit ici, avec la date et ses mots.
 - Envoyer une vidéo jugée bonne sur YouTube **en privé** : oui, « ey », le 29/12/2026.
-- Allumer « Pepper : chef d'orchestre » tous les jours à 10:12 et éteindre les quatre anciennes tâches : oui, « ey », le 29/12/2026.
+- Allumer « Pepper : chef d'orchestre » tous les jours à 10:12 et éteindre les quatre anciennes tâches : oui, « ey », le 29/12/2026. Fait le jour même ; premier passage le 30/12/2026.
 - Lancer les clips dans son Chrome sans qu'il dise « clips » : pas encore.
 - Rendre une vidéo publique : jamais en général, seulement un « ey » par vidéo (`relais.py ey`).
 
@@ -32,5 +32,5 @@ Texte accepté par l'agent 3 le 29/12/2026, 5 min 20 ; `a_faire`, au tour de l'a
 1. Short 001-1 : regarder, écouter, « ey » ou ce qui ne va pas.
 2. Vidéo longue : style validé le 29/12/2026. Fabriquer les 5 autres chapitres : le texte est accepté.
 3. Hugging Face : 5 clips Wan par jour au moins, par son Chrome. Le connecteur Hugging Face de Claude lit le site mais ne lance pas de clip.
-4. Instagram : @peppermysteryhill est prêt (photo, nom, bio, compte Creator). Reste à le relier dans Windsor, et à dire quoi faire des 49 anciennes publications. TikTok : pas commencé.
+4. Instagram : @peppermysteryhill est prêt (photo, nom, bio, compte Creator). Reste à le relier dans Windsor. Les 49 anciennes publications : Rayen a dit « ey » pour l'archive le 29/12/2026, mais le site web d'Instagram n'offre que « Supprimer » ; il les archive lui-même depuis son téléphone. Ne jamais prendre « Supprimer » à la place. TikTok : pas commencé.
 5. Google Flow : usage commercial de l'offre gratuite « non confirmé » (agent 10, jeudi).
