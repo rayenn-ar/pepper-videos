@@ -40,7 +40,7 @@ FICHIERS = {
         (WAN, "split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors", "loras"),
         (WAN, "split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors", "loras"),
         (WAN, "split_files/vae/wan_2.1_vae.safetensors", "vae"),
-        ("city96/umt5-xxl-encoder-gguf", "umt5-xxl-encoder-Q5_K_M.gguf", "text_encoders"),
+        (WAN, "split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors", "text_encoders"),
         ("Comfy-Org/Frame-Interpolation", "frame_interpolation/rife_v4.26.safetensors", "frame_interpolation"),
     ],
 }
@@ -210,7 +210,7 @@ def clips(plan):
     if not travaux:
         return print("Tous les clips sont déjà faits.")
     with torch.inference_mode():
-        clip = g.CLIPLoaderGGUF().load_clip("umt5-xxl-encoder-Q5_K_M.gguf", "wan")[0]
+        clip = nodes.CLIPLoader().load_clip("umt5_xxl_fp8_e4m3fn_scaled.safetensors", "wan")[0]
         non = nodes.CLIPTextEncode().encode(clip, REFUS)[0]
         textes = {c["nom"]: nodes.CLIPTextEncode().encode(clip, c["texte"])[0] for c in travaux}
         del clip
