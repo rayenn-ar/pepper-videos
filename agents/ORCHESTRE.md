@@ -36,7 +36,7 @@ L'orchestrateur est Claude, dans la conversation avec Rayen. Les agents ne se pa
 | `images_pretes` | 5 Clips, **avec le Chrome de Rayen** | `clips/ID/clips.json` : fichier et secondes à garder | chaque plan a son clip |
 | `clips_prets` | 6 Montage | `scenes/ID…montage.json`, son compris | tous les fichiers là, 30 s exactement |
 | `a_juger` | 3 Qualité | une ligne dans `qualite/avis.json` avec la version | l'avis porte sur cette version, sans BLOQUANT |
-| `a_revoir` | 6, ou 5 si un clip est fautif | la correction | retour à `a_juger` |
+| `a_revoir` | 6 ; il rend au 5 un clip fautif, au 4 une image de départ fautive | la correction | l'avis dit quoi corriger ; retour à `a_juger` |
 | `jugee_bonne` | 7 Emballage | `emballage/ID.json` | titre, numéro de partie, description |
 | `emballee` | 8 Publication | la vidéo sur YouTube, en privé | la partie d'avant est partie, une par jour |
 | `privee` | **Rayen regarde, écoute, dit « ey »**, puis 8 | public | le « ey » est noté pour cette vidéo |

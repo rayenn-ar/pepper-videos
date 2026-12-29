@@ -35,13 +35,20 @@ Pour une histoire **en Shorts** : chaque partie se comprend-elle seule ?
 Verdict dans la feuille, sur toutes les lignes de l'histoire : « À faire », « À revoir » (avec la liste de ce qui bloque) ou « Refusé » (avec pourquoi). Seul un bon verdict ouvre la fabrication.
 
 ## Moment 2 — Juger une vidéo avant qu'elle parte
-`python3 scripts/relais.py --agent 3` donne les vidéos `a_juger`. Refaire le mp4 : `python3 scripts/monter.py scenes/ID-30s.montage.json clips/ID /tmp/v/ID.mp4` (environ 2 minutes ; `scenes/L-NNN.montage.json` pour une longue). Le regarder en entier : une image toutes les 0,5 s, et image par image aux changements de plan. Comparer avec `scenes/NNN-P-30s.voix.json` : la voix dit-elle une chose que l'image ne montre pas ?
+`python3 scripts/relais.py --agent 3` donne les vidéos `a_juger`. Refaire le mp4 : `python3 scripts/monter.py scenes/ID-30s.montage.json clips/ID /tmp/v/ID.mp4` (environ 2 minutes ; `scenes/L-NNN.montage.json` pour une longue). Puis `python3 scripts/planches.py /tmp/v/ID.mp4 /tmp/v/planches scenes/ID-30s.montage.json` : une planche toutes les 0,5 s, une planche image par image pour chaque changement de plan, et chaque plan à côté de son image de départ. Les regarder toutes. Un doute : `planches.py /tmp/v/ID.mp4 DOSSIER --de 21 --a 24` montre toutes les images entre deux secondes. Comparer avec `scenes/NNN-P-30s.voix.json` (une ligne par phrase : texte, seconde de début, seconde de fin) : la voix dit-elle une chose que l'image ne montre pas ?
 
-Défauts déjà payés cher, à chercher en premier : décor recopié d'une image de référence (porte déjà ouverte au mauvais moment) ; oreille pliée perdue après une seconde ; un voile gris sur les yeux en gros plan ; un objet qui apparaît d'un coup ; un personnage qui change de marche entre deux plans ; un visage coupé ; **un Pepper qui change d'un plan à l'autre** (poil, couleur, yeux, écharpe) : comparer chaque clip à son image de départ.
+Défauts déjà payés cher, à chercher en premier : décor recopié d'une image de référence (porte déjà ouverte au mauvais moment) ; oreille pliée perdue après une seconde ; un voile gris sur les yeux en gros plan ; un objet qui apparaît d'un coup ; un personnage qui change de marche entre deux plans ; un visage coupé ; **un Pepper qui change d'un plan à l'autre** (poil, couleur, yeux, écharpe) : comparer chaque clip à son image de départ, **et regarder l'image de départ elle-même**, elle peut déjà être fautive ; l'oreille pliée qui se redresse **de dos** ; un personnage inventé par l'IA dans le décor (un chat doré dans la porte).
 
-Rendre une liste **BLOQUANT / GÊNANT / MINEUR**, sans rien corriger. Il ne sait pas juger le son : écrire « son non vérifié, à écouter par Rayen ».
+**Le vrai Pepper** : chaton en peluche gris bleu, yeux ambre, écharpe rouge tricotée. L'oreille pliée est à **droite** de l'image quand il est de face (`refs/001-1/G_debut.jpg`), à **gauche** quand il est de dos (`refs/001-1/F_debut.jpg`).
 
-L'avis s'ajoute à la fin de `qualite/avis.json` : `{"id": "001-1", "date": "2026-12-29", "version": "…", "verdict": "bon", "bloquant": [], "genant": [], "mineur": [], "son": "non vérifié"}`. `version` vient de `relais.py version ID` : un avis sur une ancienne version ne compte pas. Chaque défaut donne la seconde et le numéro du plan. Puis `relais.py passer ID jugee_bonne --agent 3`, ou `a_revoir`. Une histoire longue acceptée : `relais.py nouveau L-NNN`.
+Rendre une liste, sans rien corriger :
+- **BLOQUANT** : l'enfant ne comprend plus l'histoire, Pepper n'est plus Pepper, un défaut se voit en petit sur un téléphone, ou une règle de la chaîne est cassée. Un seul suffit pour `a_revoir`.
+- **GÊNANT** : on le remarque mais l'histoire tient. Quatre ou plus : `a_revoir`. Sauf si deux corrections de suite n'y ont rien changé : le dire, et laisser passer.
+- **MINEUR** : il faut chercher pour le voir. Ne refuse jamais.
+
+Il ne sait pas juger le son : écrire « son non vérifié, à écouter par Rayen ».
+
+L'avis s'ajoute à la fin de `qualite/avis.json`, un par passage, sans effacer les anciens : `{"id": "001-1", "date": "2026-12-29", "version": "…", "verdict": "bon" ou "a_revoir", "bloquant": [], "genant": [], "mineur": [], "son": "non vérifié"}`. `version` vient de `relais.py version ID` : un avis sur une ancienne version ne compte pas. Chaque défaut est une phrase qui commence par les secondes et le numéro du plan **dans le montage** (`scenes/ID-30s.montage.json`, le premier est 1), puis le fichier, puis entre crochets l'agent à qui le rendre : [4] l'image de départ, [5] le clip, [6] le montage. Exemple : « 21,1-23,7 s, plan 7, clip5.mp4 [5] : … ». Puis `relais.py passer ID jugee_bonne --agent 3`, ou `a_revoir`. Avant de commencer `git pull`, à la fin commit et push sur main. Une histoire longue acceptée : `relais.py nouveau L-NNN`.
 
 Vidéo longue : pas de plan fixe de plus de 9 secondes, au moins deux plans animés par chapitre, jamais une suite d'images sans récit.
 

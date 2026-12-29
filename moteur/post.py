@@ -1,7 +1,7 @@
 """s t1 t2… : planche st.jpg des images s_<t>.jpg ; sinon : post.py sortie.mp4 nb_images (flux JPEG sur stdin)"""
 import cv2,numpy as np,sys,struct,subprocess,os
 W,H=1080,1920
-post=lambda f:f
+post=lambda f:f if f.shape[0]==H else cv2.resize(f,(W,H),interpolation=cv2.INTER_LANCZOS4)
 if __name__=='__main__':
     if sys.argv[1]=='s':
         ims=[cv2.resize(post(cv2.imread(f's_{t}.jpg')),(432,768),interpolation=cv2.INTER_AREA) for t in sys.argv[2:]]

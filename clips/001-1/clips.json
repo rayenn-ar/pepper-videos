@@ -26,7 +26,7 @@
    "outil": "google-flow",
    "garder": [
     0.0,
-    1.8
+    1.25
    ],
    "note": "après 1,8 s la porte s'ouvre et Pepper change"
   },
@@ -44,30 +44,42 @@
    "plan": 5,
    "fichier": "clip7.mp4",
    "outil": "wan22-rapide-hf",
-   "garder": [
-    0.0,
-    2.55
-   ],
-   "note": "après 2,6 s le visage se déforme"
+   "note": "refusé le 29/12/2026 : la laine se lit comme un bout d'écharpe et se tord"
   },
   {
    "plan": 6,
    "fichier": "clip5.mp4",
    "outil": "google-flow",
-   "garder": [
-    0.0,
-    2.9
-   ],
-   "note": "ensuite un chat noir sans oreille pliée"
+   "note": "refusé le 29/12/2026 : un chat doré à deux oreilles droites dans la porte, l'oreille de Pepper se redresse"
   },
   {
    "plan": 7,
    "fichier": "clip8.mp4",
    "outil": "wan22-rapide-hf",
    "garder": [
-    0.0,
-    1.9
+    0.95,
+    2.6
    ]
+  },
+  {
+   "plan": 5,
+   "fichier": "moteur_laine.mp4",
+   "outil": "moteur",
+   "garder": [
+    0,
+    4.2
+   ],
+   "note": "scenes/001-1-laine.html"
+  },
+  {
+   "plan": 6,
+   "fichier": "moteur_porte2.mp4",
+   "outil": "moteur",
+   "garder": [
+    0,
+    2.6
+   ],
+   "note": "scenes/001-1-porte.html ; aussi moteur_porte1 (porte fermée), 3 (ombre) et 4 (oreille)"
   }
  ]
 }

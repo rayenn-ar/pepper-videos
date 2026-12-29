@@ -8,7 +8,9 @@
    "de": 0.0,
    "a": 4.2,
    "secours": "../refs/001-1/A_debut.jpg",
-   "note": "phare éteint jusqu'à « it woke up » (scripts/plan_phare.py)"
+   "note": "phare éteint jusqu'à « it woke up » (scripts/plan_phare.py)",
+   "zoom_fin": 1.07,
+   "y": 0.35
   },
   {
    "duree": 4.3,
@@ -21,26 +23,20 @@
    "note": "la lumière trouve Pepper"
   },
   {
-   "duree": 2.5,
+   "duree": 1.25,
    "src": "clip3.mp4",
    "de": 0.0,
-   "a": 1.8,
+   "a": 1.25,
    "secours": "../refs/001-1/C_debut.jpg",
-   "zoom_fin": 1.05,
-   "y": 0.6,
-   "note": "il court ; couper avant que la porte s'ouvre"
+   "note": "il court, à vitesse réelle ; coupé avant la porte"
   },
   {
-   "duree": 1.7,
-   "src": "clip5.mp4",
+   "duree": 2.95,
+   "src": "moteur_porte1.mp4",
    "de": 0.0,
-   "a": 0.8,
-   "zoom": 1.25,
-   "x": 0.45,
-   "y": 0.45,
-   "secours": "../refs/001-1/F_debut.jpg",
-   "zoom_fin": 1.04,
-   "note": "porte fermée, plus près"
+   "a": 2.95,
+   "secours": "../refs/001-1/M1_porte_fermee.jpg",
+   "note": "porte fermée, il pousse deux fois (scenes/001-1-porte.html, 0 à 2,95 s)"
   },
   {
    "duree": 4.2,
@@ -56,49 +52,44 @@
   },
   {
    "duree": 4.2,
-   "src": "clip7.mp4",
+   "src": "moteur_laine.mp4",
    "de": 0.0,
-   "a": 2.55,
-   "secours": "../refs/001-1/E_debut.jpg",
-   "note": "laine et écharpe ; couper à 2,55 s, le visage se déforme après",
-   "zoom_fin": 1.08,
-   "y": 0.4
+   "a": 4.2,
+   "secours": "../refs/001-1/M2_laine.jpg",
+   "note": "la laine à gauche, son écharpe à droite (scenes/001-1-laine.html)"
   },
   {
    "duree": 2.6,
-   "src": "clip5.mp4",
-   "de": 0.7,
-   "a": 2.9,
-   "secours": "../refs/001-1/F_debut.jpg",
-   "zoom_fin": 1.05,
-   "y": 0.45,
-   "note": "la porte s'ouvre ; couper avant le chat noir"
+   "src": "moteur_porte2.mp4",
+   "de": 0.0,
+   "a": 2.6,
+   "secours": "../refs/001-1/M3_porte_ouvre.jpg",
+   "note": "la porte s'ouvre toute seule (scenes/001-1-porte.html, 4 à 6,6 s)"
   },
   {
    "duree": 2.2,
-   "secours": "../refs/001-1/F_fin.jpg",
-   "zoom_fin": 1.07,
-   "x": 0.55,
-   "y": 0.35,
-   "note": "l'ombre, notre image : une oreille pliée"
+   "src": "moteur_porte3.mp4",
+   "de": 0.0,
+   "a": 2.2,
+   "secours": "../refs/001-1/M4_ombre.jpg",
+   "note": "l'ombre entre dans la lumière (7 à 9,2 s)"
   },
   {
    "duree": 1.9,
-   "secours": "../refs/001-1/F_fin.jpg",
-   "zoom": 1.7,
-   "zoom_fin": 1.08,
-   "x": 0.72,
-   "y": 0.18,
-   "note": "plus près de l'oreille pliée"
+   "src": "moteur_porte4.mp4",
+   "de": 0.0,
+   "a": 1.9,
+   "secours": "../refs/001-1/M5_oreille.jpg",
+   "note": "son oreille pliée frémit (9,4 à 11,3 s)"
   },
   {
    "duree": 2.2,
    "src": "clip8.mp4",
-   "de": 0.0,
-   "a": 1.9,
+   "de": 0.95,
+   "a": 2.6,
    "secours": "../refs/001-1/G_debut.jpg",
    "y": 0.3,
-   "note": "Pepper et son oreille pliée"
+   "note": "Pepper surpris, oreille pliée visible ; avant 0,95 s il cligne mal"
   }
  ],
  "textes": [

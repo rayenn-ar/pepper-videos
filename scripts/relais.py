@@ -17,10 +17,10 @@ ETATS = {
     'a_faire':           (4, "une image de départ par plan et refs/ID/plan.json", ['images_pretes'], 'À faire', ''),
     'images_pretes':     (5, "un clip par plan et clips/ID/clips.json", ['clips_prets', 'a_faire'], 'Clips à lancer', 'son Chrome ouvert'),
     'clips_prets':       (6, "voix, son, montage dans scenes/", ['a_juger', 'images_pretes'], 'Clips reçus', ''),
-    'a_juger':           (3, "regarder la vidéo entière et écrire dans qualite/avis.json", ['jugee_bonne', 'a_revoir'], 'À valider', ''),
-    'a_revoir':          (6, "corriger le montage, ou rendre le plan fautif au 5", ['a_juger', 'images_pretes'], 'À valider', ''),
-    'jugee_bonne':       (7, "titre, description et vignette dans emballage/", ['emballee'], 'À valider', ''),
-    'emballee':          (8, "envoyer sur YouTube en privé", ['privee'], 'À valider', ''),
+    'a_juger':           (3, "regarder la vidéo entière et écrire dans qualite/avis.json", ['jugee_bonne', 'a_revoir'], 'Clips reçus', ''),
+    'a_revoir':          (6, "corriger le montage, ou rendre le plan fautif au 5 (clip) ou au 4 (image de départ)", ['a_juger', 'images_pretes', 'a_faire'], 'Clips reçus', ''),
+    'jugee_bonne':       (7, "titre, description et vignette dans emballage/", ['emballee'], 'Clips reçus', ''),
+    'emballee':          (8, "envoyer sur YouTube en privé", ['privee'], 'Clips reçus', ''),
     'privee':            (8, "attendre le « ey » de Rayen, puis rendre public", ['publiee', 'a_revoir'], 'À valider', 'regarder, écouter, dire « ey »'),
     'publiee':           (9, "lire les chiffres le vendredi", [], 'Publié', ''),
 }
@@ -56,7 +56,7 @@ def version(i):
     n, M = montage(i)
     if not M:
         return None
-    h = hashlib.md5(open(f(n), 'rb').read())
+    h = hashlib.md5(open(f(n), 'rb').read() + open(f('scripts/monter.py'), 'rb').read())   # le même montage rendu autrement est une autre vidéo
     base = os.path.dirname(f(n))
     noms = [os.path.join(base, M['son'])] + [f('clips', i, p['src']) if p.get('src') else os.path.join(base, p['secours']) for p in M['plans']]
     for p in noms:
@@ -107,6 +107,10 @@ def manque(S, i, but):
         t = sum(p['duree'] for p in M['plans'])
         if not i.startswith('L-') and abs(t - 30) > .05:
             P.append(f'30 s exactement (le montage en fait {t:.2f})')
+    if but == 'a_revoir' and d.get('etat') == 'a_juger':
+        A = [a for a in lire('qualite/avis.json', []) if a['id'] == i and a.get('version') == version(i)]
+        if not A or A[-1].get('verdict') != 'a_revoir' or not (A[-1].get('bloquant') or A[-1].get('genant')):
+            P.append(f"un avis « a_revoir » sur la version {version(i)}, avec ce qu'il faut corriger")
     if but in ('jugee_bonne', 'privee'):
         A = [a for a in lire('qualite/avis.json', []) if a['id'] == i]
         if not A:
@@ -157,6 +161,10 @@ def montre(S, seul=None):
         if seul and n != seul:
             continue
         note = ''
+        if e == 'a_revoir':
+            A = [a for a in lire('qualite/avis.json', []) if a['id'] == i]
+            if A:
+                note = f"  (avis du {A[-1]['date']} : {len(A[-1].get('bloquant', []))} BLOQUANT, {len(A[-1].get('genant', []))} GÊNANT)"
         if e == 'emballee' and S.get('dernier_envoi') == JOUR:
             note = "  (une vidéo est déjà partie aujourd'hui : demain)"
         b = avant(S, i)

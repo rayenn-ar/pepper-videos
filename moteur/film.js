@@ -17,10 +17,10 @@ export function film(r,S,cam,W,H,ss=1.25){
    vec3 fogm(vec3 c,vec3 p){vec3 wp=(cw*vec4(p,1.)).xyz;float d=length(p);float hh=exp(-max(0.,wp.y-fy)*.55);float f=1.-exp(-d*fogd*hh*(.8+.35*sin(wp.x*.35+uT*.25)*sin(wp.z*.3-uT*.18)));return mix(c,fogc,d>150.?0.:f);}
    void main(){vec3 p=pos(v);float z=-p.z,c0=coc(z);vec3 s=vec3(0.);float ws=0.,g=ign(gl_FragCoord.xy)*6.283;float R=.0125;
      float o=(z<60.&&ao>0.)?mix(1.,occ(v,p),ao*(1.-c0*.6)):1.;
-     vec3 b=min(texture2D(C,v).rgb,vec3(9.))*mix(vec3(.10,.10,.20),vec3(1.),o);s=fogm(b,p);ws=1.;
+     vec3 b=min(texture2D(C,v).rgb,vec3(9.))*mix(vec3(.10,.10,.20),vec3(1.),o);s=fogm(b,p);ws=1.;vec3 net=s;
      float mx=c0;for(int i=0;i<6;i++){float t=float(i)*1.047;mx=max(mx,coc(-pos(v+vec2(cos(t)*px.x/px.y,sin(t))*R*.7).z)*.999);}
-     if(mx>.05)for(int i=1;i<26;i++){float k=sqrt(float(i)/26.),t=g*.35+float(i)*2.39996;vec2 u=v+vec2(cos(t)*px.x/px.y,sin(t))*k*R*mx;vec3 q=pos(u);float zz=-q.z,cc=coc(zz);float wt=(zz>z-.05?min(cc,c0+ (zz>z?0.:1.)):cc);wt=smoothstep(k*mx-.12,k*mx+.05,wt)+.0001;vec3 cl=min(texture2D(C,u).rgb,vec3(9.));wt*=1.+dot(cl,vec3(.25));s+=fogm(cl,q)*wt;ws+=wt;}
-     gl_FragColor=vec4(s/ws,1.);}`,U);
+     if(mx>.015)for(int i=1;i<26;i++){float k=sqrt(float(i)/26.),t=g*.35+float(i)*2.39996;vec2 u=v+vec2(cos(t)*px.x/px.y,sin(t))*k*R*mx;vec3 q=pos(u);float zz=-q.z,cc=coc(zz);float wt=(zz>z-.05?min(cc,c0+ (zz>z?0.:1.)):cc);wt=smoothstep(k*mx-.12,k*mx+.05,wt)+.0001;vec3 cl=min(texture2D(C,u).rgb,vec3(9.));wt*=1.+dot(cl,vec3(.25));s+=fogm(cl,q)*wt;ws+=wt;}
+     gl_FragColor=vec4(mix(net,s/ws,smoothstep(.02,.30,mx)),1.);}`,U);
   const dn=M(`uniform sampler2D C;uniform vec2 px;uniform float th;void main(){vec3 s=vec3(0.);for(int i=-1;i<2;i++)for(int j=-1;j<2;j++)s+=texture2D(C,v+vec2(i,j)*px).rgb*(i==0?2.:1.)*(j==0?2.:1.);s/=16.;float l=max(s.r,max(s.g,s.b));s*=smoothstep(th,th+.7,l);gl_FragColor=vec4(s,1.);}`,{C:{value:null},px:{value:new T.Vector2()},th:{value:1}});
   const bl=M(`uniform sampler2D C;uniform vec2 d;void main(){vec3 s=vec3(0.);float w=0.;for(int i=-6;i<7;i++){float k=exp(-float(i*i)/14.);s+=texture2D(C,v+d*float(i)).rgb*k;w+=k;}gl_FragColor=vec4(s/w,1.);}`,{C:{value:null},d:{value:new T.Vector2()}});
   const G=M(`uniform sampler2D C,b0,b1,b2,b3;uniform float ex,uT;
