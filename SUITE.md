@@ -2,6 +2,8 @@
 
 Lire ensuite : `agents/00-chef.md` (l'agent père), `agents/ORCHESTRE.md` (qui fait quoi), `METHODE.md`, `statut.json`. Répondre en tunisien, lettres latines, court.
 
+**Plan en attente du « ey » de Rayen : `PLAN.md`.**
+
 ## Règles
 - Deux lignes : histoires en Shorts de 30 s, et vidéos longues 16:9. En anglais.
 - Rien ne devient public sans le « ey » du propriétaire pour cette vidéo précise.
