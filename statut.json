@@ -1,24 +1,16 @@
 {
- "a_faire": {
-  "histoire": 1,
-  "partie": 1
- },
  "parties": {
   "001-1": {
-   "etat": "a_valider",
+   "etat": "a_juger",
    "youtube": null,
    "ancienne_version_3D": "YKPj4S00M-o (privee)",
    "refaire_le_mp4": "python3 scripts/monter.py scenes/001-1-30s.montage.json clips/001-1 sortie.mp4 (environ 2 minutes)",
-   "clips": {
-    "1": "Wan 2.2, bon ; 1b = lampe eteinte jusqu'a 2,7 s (scripts/plan_phare.py)",
-    "2": "Wan 2.2, bon",
-    "3": "Flow, garder 0-1,8 s : apres, la porte s'ouvre et Pepper change",
-    "5": "Flow, garder 0-2,9 s",
-    "6": "laine sous la porte, fait avec nos images (scripts/plan_laine.py)",
-    "7": "Wan 2.2, garder 0-2,55 s",
-    "8": "Wan 2.2, bon jusqu'a 1,9 s"
-   },
-   "a_verifier": "son a ecouter par Rayen ; avis de l'agent 3"
+   "clips": "clips/001-1/clips.json",
+   "trace": [
+    "2026-12-29 agent 4 : images_pretes",
+    "2026-12-29 agent 5 : clips_prets",
+    "2026-12-29 agent 6 : a_juger"
+   ]
   },
   "001-2": {
    "etat": "a_faire",
@@ -27,12 +19,7 @@
   }
  },
  "dernier_envoi": "2026-12-28",
- "_etats": "a_faire | clips_a_lancer | clips_recus | a_valider | publiee",
+ "_etats": "voir scripts/relais.py : une vidéo ne change d’état que par « relais.py passer »",
  "format": "30 s par Short, 5 clips IA (METHODE.md)",
- "longues": {
-  "L-001": {
-   "etat": "a_juger",
-   "youtube": null
-  }
- }
+ "longues": {}
 }

@@ -1,6 +1,8 @@
 # Agent 4 : Images de départ
 
-**Sa seule sortie** : `refs/` (`refs/NNN-P/` pour un Short, `refs/L-NNN/` pour une vidéo longue). Il n'anime rien et ne monte rien.
+**Sa seule sortie** : `refs/ID/` : une image par plan, et `plan.json` pour l'agent 5. Il n'anime rien et ne monte rien.
+
+Commencer par `python3 scripts/relais.py --agent 4`, finir par `relais.py passer ID images_pretes --agent 4`. Modèle : `refs/001-1/plan.json`. Pour chaque plan : `n`, `image`, `image_fin` s'il y en a une, `duree`, `mouvement` (`clip` = l'IA anime ; `nous` = image avec travelling ou petit script), `prompt`.
 
 - Reçoit une histoire « À faire » et sa liste de plans (`plan.txt`). Rend une image par plan, faite par notre moteur 3D (`moteur/`), donc gratuite et sans quota.
 - Short : 1080x1920. Vidéo longue : la même scène avec `W=1920,H=1080` ; les cadrages sont à refaire, pas à étirer. Essayé le 29/12/2026 : 8 images en moins de 2 minutes.
@@ -8,3 +10,8 @@
 - Le visage de Pepper se voit au moins un plan sur trois. L'oreille pliée est à droite de l'image quand il est de face.
 - Un personnage qui n'est pas encore sculpté (voir l'onglet `Monde`) se sculpte d'abord, dans `sculpt.py`, avant la première image.
 - Dépôt public : n'y pousser les images d'une histoire que lorsqu'on la fabrique.
+
+## Écrire les prompts
+- 7 plans pour 30 s, calés sur les phrases de la voix. Un prompt décrit une seule action, simple et lente. Ne rien demander « après deux secondes » : l'IA le fait tout de suite.
+- Un objet qui doit sortir d'un endroit précis, une porte qui doit rester fermée, un détail qui compte pour l'histoire : `mouvement: nous`, avec une image de début et une image de fin.
+- Gros plan : pas de forte lumière sur le visage, pas d'yeux baissés, pas de clignement demandé.

@@ -1,6 +1,8 @@
 # Agent 6 : Voix, son et montage
 
-**Sa seule sortie** : le mp4, avec ses réglages dans `scenes/`. Il ne juge pas le résultat.
+**Sa seule sortie** : les réglages du montage dans `scenes/` et le son dans `sons/` ; le mp4 se refait à partir d'eux en 2 minutes. Il ne juge pas le résultat.
+
+Commencer par `python3 scripts/relais.py --agent 6`. Prendre dans `clips/ID/clips.json` les secondes à garder, pas plus. Finir par `relais.py passer ID a_juger --agent 6`. Une vidéo `a_revoir` : corriger seulement ce que dit l'avis, et la rendre au 3 ; si c'est un clip qui est fautif, `passer ID images_pretes --agent 6` pour que le 5 le refasse.
 
 1. Voix : `voix.py plan` (relire qui parle), puis `voix.py wav`, ou `voix30.py` pour un Short. `temps.json` donne la place de chaque phrase : les plans se calent dessus, jamais l'inverse.
 2. Son : `son.py`, un bruitage par action visible, musique synthétisée ici.

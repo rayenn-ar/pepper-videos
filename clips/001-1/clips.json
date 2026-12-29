@@ -1,0 +1,73 @@
+{
+ "_quoi": "Ce que l'agent 5 rend à l'agent 6 : pour chaque plan, le fichier et la partie à garder (secondes). « garder » absent = essai raté.",
+ "clips": [
+  {
+   "plan": 1,
+   "fichier": "clip1.mp4",
+   "outil": "wan22-rapide-hf",
+   "garder": [
+    0.0,
+    2.7
+   ],
+   "note": "lampe allumée trop tôt (0,4 s) : clip1b.mp4 la garde éteinte, scripts/plan_phare.py"
+  },
+  {
+   "plan": 2,
+   "fichier": "clip2.mp4",
+   "outil": "wan22-rapide-hf",
+   "garder": [
+    0.0,
+    4.5
+   ]
+  },
+  {
+   "plan": 3,
+   "fichier": "clip3.mp4",
+   "outil": "google-flow",
+   "garder": [
+    0.0,
+    1.8
+   ],
+   "note": "après 1,8 s la porte s'ouvre et Pepper change"
+  },
+  {
+   "plan": 4,
+   "fichier": "clip6.mp4",
+   "outil": "nos images",
+   "garder": [
+    0.0,
+    4.6
+   ],
+   "note": "laine sous la porte, scripts/plan_laine.py"
+  },
+  {
+   "plan": 5,
+   "fichier": "clip7.mp4",
+   "outil": "wan22-rapide-hf",
+   "garder": [
+    0.0,
+    2.55
+   ],
+   "note": "après 2,6 s le visage se déforme"
+  },
+  {
+   "plan": 6,
+   "fichier": "clip5.mp4",
+   "outil": "google-flow",
+   "garder": [
+    0.0,
+    2.9
+   ],
+   "note": "ensuite un chat noir sans oreille pliée"
+  },
+  {
+   "plan": 7,
+   "fichier": "clip8.mp4",
+   "outil": "wan22-rapide-hf",
+   "garder": [
+    0.0,
+    1.9
+   ]
+  }
+ ]
+}

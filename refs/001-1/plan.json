@@ -1,0 +1,56 @@
+{
+ "_quoi": "Ce que l'agent 4 rend à l'agent 5 : une image par plan, le mouvement demandé, la durée utile.",
+ "format": "9:16",
+ "plans": [
+  {
+   "n": 1,
+   "image": "A_debut.jpg",
+   "duree": 4.2,
+   "mouvement": "clip",
+   "prompt": "The old lighthouse is dark, then its lamp switches on and a wide beam sweeps the misty sky. The kitten, seen from behind, looks up."
+  },
+  {
+   "n": 2,
+   "image": "B_debut.jpg",
+   "duree": 4.3,
+   "mouvement": "clip",
+   "prompt": "A warm beam of light stops on the kitten. He shades his eyes with one paw, lowers it, his eyes grow wide."
+  },
+  {
+   "n": 3,
+   "image": "C_debut.jpg",
+   "duree": 4.2,
+   "mouvement": "clip",
+   "prompt": "Seen from behind, the kitten runs up the path and pushes the closed door. The door stays closed."
+  },
+  {
+   "n": 4,
+   "image": "D_debut.jpg",
+   "image_fin": "D_fin.jpg",
+   "duree": 4.2,
+   "mouvement": "nous"
+  },
+  {
+   "n": 5,
+   "image": "E_debut.jpg",
+   "duree": 4.2,
+   "mouvement": "clip",
+   "prompt": "The kitten holds a piece of red wool next to his own scarf. The same wool. He gasps."
+  },
+  {
+   "n": 6,
+   "image": "F_debut.jpg",
+   "image_fin": "F_fin.jpg",
+   "duree": 2.6,
+   "mouvement": "clip",
+   "prompt": "The old door slowly opens by itself, golden light pours out. The kitten does not move."
+  },
+  {
+   "n": 7,
+   "image": "G_debut.jpg",
+   "duree": 2.2,
+   "mouvement": "clip",
+   "prompt": "The kitten stares in wonder, his folded ear twitches."
+  }
+ ]
+}

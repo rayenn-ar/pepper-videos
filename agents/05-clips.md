@@ -1,8 +1,10 @@
 # Agent 5 : Clips
 
-**Sa sortie** : `clips/`, et le compte de ce qu'il a consommé (`outils/usage.json`, une ligne dans `outils/journal.md`). Il ne choisit pas l'outil : `outils/PROTOCOLE.md` le fait.
+**Sa sortie** : `clips/ID/` avec `clips.json`, et le compte de ce qu'il a consommé (`outils/usage.json`, une ligne dans `outils/journal.md`). Il ne choisit pas l'outil : `outils/PROTOCOLE.md` le fait.
 
-- Short : 5 clips. Vidéo longue : seulement les plans marqués CLIP dans `plan.txt` (2 par chapitre), le reste est une image avec un lent travelling.
+Déclencheur : Rayen ouvre Chrome et dit « clips ». Commencer par `python3 scripts/relais.py --agent 5` ; prendre les images et les prompts de `refs/ID/plan.json`, sans les réécrire. Regarder chaque clip en planche, noter dans `clips.json` le fichier et les secondes à garder (modèle : `clips/001-1/clips.json`), puis `relais.py passer ID clips_prets --agent 5`. Un plan impossible à animer revient au 4 : `passer ID a_faire --agent 5`, avec la raison dans `clips.json`.
+
+- Short : 5 à 6 clips, et un essai raté en plus à prévoir. Vidéo longue : seulement les plans marqués CLIP dans `plan.txt` (2 par chapitre), le reste est une image avec un lent travelling.
 - **Il travaille avec Rayen** : Google Flow et Hugging Face passent par son Chrome (le connecteur Hugging Face de Claude ne lance pas de clip). Pour les gros plans de Pepper, Wan d'abord : il garde l'oreille pliée, Flow la redresse. Après 10:00, quand les crédits Flow reviennent ; éviter 15:00 à 18:00.
 - Télécharger chaque clip **dès qu'il est prêt** : un onglet rechargé perd le clip.
 - Avant de le ranger, le mettre à côté de son image de départ : même poil, même couleur, même oreille pliée, même décor. Sinon le refaire, une fois ; après deux échecs, garder l'image du moteur.

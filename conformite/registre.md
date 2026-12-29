@@ -6,7 +6,7 @@ Tenu par l'agent 10. Une ligne = un fait, l'adresse lue, la date.
 | Quoi | Usage commercial | Où c'est écrit | Lu le |
 | --- | --- | --- | --- |
 | MiniMax H3 par vidIQ | **Oui**, usage personnel ou commercial, même sans abonnement en cours, sous réserve des conditions du fournisseur du modèle (non précisées) | Conditions vidIQ, section 14, en vigueur le 19/10/2026 : https://vidiq.com/terms/ | 29/12/2026 |
-| Google Flow (Veo 3.1 Lite) | Non confirmé : Google ne revendique pas le contenu, mais l'usage commercial de l'offre gratuite n'est pas écrit clairement | à trouver | 29/12/2026 |
+| Google Flow (Veo 3.1 Lite) | **Pas d'interdiction trouvée.** Google écrit qu'il ne revendique pas la propriété du contenu créé ; l'aide de Flow renvoie aux conditions générales pour l'usage commercial, et ces conditions n'ont aucune phrase qui l'interdit. Mais aucune phrase ne l'autorise noir sur blanc non plus. Marque invisible SynthID dans chaque clip : ne pas chercher à l'enlever | https://support.google.com/flow/answer/16353333 et https://policies.google.com/terms (en vigueur le 30/07/2026) | 29/12/2026 |
 | Wan 2.2 (poids ouverts) | Oui, Apache 2.0 | voir `outils/outils.json` | 29/12/2026 |
 | MiniMax H3 et HunyuanVideo en poids ouverts | **STOP** : territoire limité, Europe exclue | voir `outils/outils.json` | 29/12/2026 |
 | Voix Kokoro | Oui, Apache 2.0 | skill `pepper-shorts` | 28/12/2026 |
