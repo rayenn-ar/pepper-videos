@@ -1,6 +1,6 @@
 # Reprendre le travail ici (29/12/2026, fin d'après-midi)
 
-Lire ensuite : `agents/ORCHESTRE.md` (qui fait quoi), `METHODE.md`, `statut.json`. Répondre en tunisien, lettres latines, court.
+Lire ensuite : `agents/00-chef.md` (l'agent père), `agents/ORCHESTRE.md` (qui fait quoi), `METHODE.md`, `statut.json`. Répondre en tunisien, lettres latines, court.
 
 ## Règles
 - Deux lignes : histoires en Shorts de 30 s, et vidéos longues 16:9. En anglais.
@@ -15,14 +15,18 @@ Lire ensuite : `agents/ORCHESTRE.md` (qui fait quoi), `METHODE.md`, `statut.json
 - **001-1** : jugée bonne par l'agent 3 au 4e passage, emballée. Prête à partir en privé dès que Rayen l'accepte. Le son reste à écouter par lui. Surtout faite par le moteur : l'IA n'y anime plus que la lampe et la lumière sur Pepper (5,8 s). Rayen doit dire si ce rendu lui plaît autant que celui des clips.
 - **001-2** : 10 images et leur plan sont dans `refs/001-2/`. Il faut 6 clips : ouvrir le Chrome de Rayen quand il dit « clips ».
 - **001-3** : images à faire (agent 4).
-- **Envois en privé sur YouTube** : question posée à Rayen, pas encore de réponse. Ne rien envoyer avant.
-- **Tâche « Pepper : atelier » (09:52)** : écrite, éteinte. À allumer seulement avec son accord.
+
+## Accords de Rayen
+Le chef ne fait rien de cette liste sans « oui » écrit ici, avec la date et ses mots.
+- Envoyer une vidéo jugée bonne sur YouTube **en privé** : pas encore.
+- Lancer les clips dans son Chrome sans qu'il dise « clips » : pas encore.
+- Rendre une vidéo publique : jamais en général, seulement un « ey » par vidéo (`relais.py ey`).
 
 ## Vidéo longue L-001
 Texte écrit, 5 min 20, état « À juger ». Un chapitre monté en essai, avec les images du moteur. Fabrication dans `yt_shorts/1 - Histoires longues`.
 
 ## Reste à régler avec Rayen
-1. Short 001-1 : écouter le son ; accepter ou non les envois en privé ; allumer ou non l'atelier.
+1. Short 001-1 : écouter le son ; donner ou non les deux accords ci-dessus.
 2. Vidéo longue : style validé le 29/12/2026. Fabriquer les 5 autres chapitres après l'avis de l'agent 3 sur L-001.
 3. Hugging Face : 5 clips Wan par jour au moins, par son Chrome. Le connecteur Hugging Face de Claude lit le site mais ne lance pas de clip.
 4. TikTok et Instagram à relier dans Windsor.

@@ -5,6 +5,8 @@ relais.py version ID                : l'empreinte de la vidéo telle qu'elle est
 relais.py passer ID ETAT --agent N  : l'agent N passe la vidéo à l'état suivant. Refuse si ce n'est pas son tour ou si la pièce manque.
 relais.py ey ID "ses mots"          : note le oui de Rayen pour cette vidéo précise. Sans lui, rien ne devient public.
 relais.py nouveau ID [ETAT]         : ajoute une vidéo (001-3, 101-1, L-002).
+relais.py equipe                    : les 11 agents, leur dernier travail rendu et ce qui les bloque (pour le chef, agent 0).
+relais.py rendu N "ce qu'il a livré" [--bloque "pourquoi"] : le chef note ce qu'un agent a rendu.
 Une histoire vit dans la feuille privée (À juger, À revoir, À faire, Refusé). Une vidéo vit ici, dans statut.json, à partir du moment où son histoire est « À faire ».
 Tout agent de fabrication commence par ce script et finit par « passer »."""
 import sys, os, json, re, glob, hashlib, datetime
@@ -197,6 +199,27 @@ def main(a):
         return montre(S, n)
     if a[0] == 'version':
         print(version(a[1]) or 'pas de montage')
+        return 0
+    if a[0] == 'equipe':
+        E = lire('orchestre/equipe.json', {})
+        for k in sorted(NOMS):
+            e = E.get(str(k))
+            if not e:
+                print(f"{k:3} {NOMS[k]:12} jamais")
+                continue
+            j = (datetime.date.fromisoformat(JOUR) - datetime.date.fromisoformat(e['date'])).days
+            quand = "aujourd'hui" if j == 0 else 'hier' if j == 1 else f'il y a {j} jours'
+            print(f"{k:3} {NOMS[k]:12} {quand:15} {e['livre']}" + (f"   !! BLOQUÉ : {e['bloque']}" if e.get('bloque') else ''))
+        return 0
+    if a[0] == 'rendu':
+        if not a[1].isdigit() or int(a[1]) not in NOMS or len(a) < 3:
+            sys.exit(__doc__)
+        E = lire('orchestre/equipe.json', {})
+        q = a.index('--bloque') if '--bloque' in a else None
+        E[str(int(a[1]))] = {'date': JOUR, 'livre': ' '.join(a[2:q] if q else a[2:]), **({'bloque': ' '.join(a[q + 1:])} if q else {})}
+        os.makedirs(f('orchestre'), exist_ok=True)
+        ecrire('orchestre/equipe.json', dict(sorted(E.items(), key=lambda x: int(x[0]))))
+        print(f"{NOMS[int(a[1])]} : noté")
         return 0
     if a[0] == 'nouveau':
         i, e = a[1], (a[2] if len(a) > 2 else 'a_faire')

@@ -35,7 +35,7 @@ Le script écrit lui-même la décision, et elle s'applique telle quelle :
 - **PLAN C** — reporter à demain et noter quel quota a manqué. On ne baisse pas la qualité pour tenir un rythme : une journée sans Short coûte moins cher qu'un Short raté.
 
 ## Ce qui remonte à l'agent 1
-À la fin de la journée, une ligne dans `outils/journal.md` : quel outil a servi, combien de clips, lequel a lâché et avec quel message. L'agent 1 part de là le soir à 20:36 pour corriger les quotas et le classement.
+À la fin de la journée, une ligne dans `outils/journal.md` : quel outil a servi, combien de clips, lequel a lâché et avec quel message. L'agent 1 part de là à son passage suivant pour corriger les quotas et le classement.
 
 ## Ce qui n'est jamais fait
 Créer un deuxième compte pour doubler un quota, changer d'adresse IP, passer par un miroir, ou relancer un Space en boucle pour grappiller du temps de carte.

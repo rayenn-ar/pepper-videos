@@ -4,18 +4,19 @@ Deux lignes, qui ne se mélangent pas :
 - **Ligne S, histoires en Shorts** : une histoire complète découpée en parties de 30 s, 9:16. Il y en a déjà 100 (6 parties chacune), plus celles de l'onglet `Search Stories`. Le nombre de parties est libre : ce qu'il faut pour que l'histoire soit finie.
 - **Ligne L, vidéos longues** : une histoire complète en une seule vidéo, 16:9, 3 à 8 minutes. Une autre histoire, pas un collage des Shorts.
 
-L'orchestrateur est Claude, dans la conversation avec Rayen. Les agents ne se parlent pas : chacun laisse une pièce au suivant, dans la feuille privée ou dans ce dépôt, et un script vérifie la pièce.
+L'**agent père** est le chef d'orchestre (agent 0) : il donne le travail, vérifie la pièce et appelle le suivant. Les autres ne se parlent pas : chacun laisse sa pièce dans la feuille privée ou dans ce dépôt, et un script la vérifie.
 
 ## Trois règles
 1. **Un agent possède une sortie.** Personne d'autre ne l'écrit. Il ne juge jamais la sienne.
 2. **Une seule vérité par chose.** Une histoire : son état dans la feuille privée. Une vidéo : son état dans `statut.json`, qui ne change que par `scripts/relais.py`.
 3. **On commence par `python3 scripts/relais.py --agent N`, on finit par `relais.py passer ID ETAT --agent N`.** Le script dit à qui le tour, et refuse si ce n'est pas le bon agent, si la pièce manque, ou si l'avis porte sur une ancienne version.
 
-## Les 11 rôles
+## Le chef et les 11 rôles
 | N° | Rôle | Reçoit | Sa sortie, à lui seul | Il ne fait jamais |
 | --- | --- | --- | --- | --- |
+| 0 | **Chef d'orchestre** | l'état de tout | `orchestre/`, un message à Rayen | fabriquer, juger |
 | 1 | Chercheur d'outils | `outils/journal.md` | `outils/outils.json` | un clip pour la chaîne |
-| 2 | Éclaireur | le web, vidIQ | feuille, onglet `Veille` | écrire une histoire, télécharger une vidéo |
+| 2 | Éclaireur | YouTube, TikTok, Instagram, Facebook, contes anciens | feuille, onglet `Veille`, et le dossier `4 - Idees trouvees` | écrire une histoire, télécharger une vidéo |
 | 11 | Auteur et gardien du monde | `Veille`, `Monde` | feuille, onglets `Search Stories`, `Histoires longues` et `Monde` | dire que son histoire est bonne |
 | 3 | Responsable qualité | histoires « À juger », vidéos `a_juger`, `Chiffres` | colonne `Avis qualité`, `qualite/` | corriger |
 | 10 | Conformité | `outils.json`, sources des contes | `conformite/registre.md` | juger le goût |
@@ -44,19 +45,12 @@ L'orchestrateur est Claude, dans la conversation avec Rayen. Les agents ne se pa
 
 À côté : 1 fournit les outils au 5 ; 10 peut bloquer un outil, une source ou un envoi à tout moment.
 
-## Les rendez-vous (heure de Tunis)
-| Quand | Tâche | Rôles |
-| --- | --- | --- |
-| Tous les jours, 08:40 | Histoires | 2 puis 11, programme ci-dessous |
-| Tous les jours, 09:17 | Qualité | 3 : histoires, puis vidéos. Le samedi en plus : les leçons |
-| Tous les jours, 09:52 | Atelier | 6, 7, 8, puis 4 : tout ce qui ne demande pas Rayen. **Éteinte jusqu'à son accord** |
-| Après 10:00, avec Rayen | Clips | 5 : il ouvre Chrome et dit « clips », environ 15 minutes |
-| Tous les jours, 20:36 | Outils | 1. Le jeudi : 10, conformité |
-| Vendredi, 19:11 | Chiffres | 9 |
+## Quand : un seul départ, puis chacun appelle le suivant
+Le **chef d'orchestre** (agent 0, `agents/00-chef.md`) lance les agents l'un après l'autre, sans horaire entre eux : dès qu'une pièce est rendue, le suivant part. Ceux qui ne s'attendent pas jouent en même temps.
 
-L'ordre du matin compte : l'histoire est écrite, puis jugée, puis l'atelier prend ce qui vient d'être accepté.
-
-Programme de 08:40 : lundi, mercredi, samedi = une série en Shorts étudiée en entier (`Veille`). Mardi, jeudi = une histoire longue écrite. Vendredi = corriger tout ce qui est « À revoir ». Dimanche = les deux dossiers refaits et envoyés, bilan.
+- Un seul départ par jour : la tâche « Pepper : chef d'orchestre », à 10:12. À 10:00 les crédits de Google Flow reviennent.
+- Ou quand Rayen dit « ebda » : le chef repart de là où l'orchestre s'est arrêté.
+- Quand Rayen dit « clips » : le 5 avec son Chrome, et le chef enchaîne aussitôt 6, 3 et 7.
 
 ## Ce que Rayen fait, et rien d'autre
 1. Ouvrir Chrome et dire « clips » : 15 minutes par jour.
@@ -64,7 +58,7 @@ Programme de 08:40 : lundi, mercredi, samedi = une série en Shorts étudiée en
 
 ## Les numéros et l'ordre
 001 à 100 : les cent premières histoires en Shorts, dans l'ordre. À partir de 101 : l'onglet `Search Stories`. L-001 et suivantes : les longues. Une partie s'écrit 001-2.
-Garder deux Shorts d'avance avec leurs images prêtes, pas plus. Si Rayen n'a pas ouvert Chrome de la journée, l'atelier ne fabrique pas de clip à sa place : il lui rappelle ce qui attend. Jours 1 à 6 : les parties d'une histoire. Jour 7 : une vidéo longue si elle est prête, sinon la partie suivante.
+Garder deux Shorts d'avance avec leurs images prêtes, pas plus. Si Rayen n'a pas ouvert Chrome, le chef ne fabrique pas de clip à sa place : il lui rappelle ce qui attend. Jours 1 à 6 : les parties d'une histoire. Jour 7 : une vidéo longue si elle est prête, sinon la partie suivante.
 
 ## Règles pour tous
 - Rien ne devient public sans le « ey » de Rayen pour cette vidéo précise.

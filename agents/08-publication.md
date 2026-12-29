@@ -10,4 +10,4 @@ Commencer par `python3 scripts/relais.py --agent 8`. Le script vérifie l'avis d
 4. Écrire l'id dans le champ `youtube` de `statut.json`, puis `relais.py passer ID privee --agent 8` : il note la date. Un envoi qui échoue ne se retente pas : dire ce que Windsor a répondu.
 5. Donner le lien à Rayen avec le titre exact et demander « nanchorha publique ? ». **Public seulement après son « ey » pour cette vidéo nommée**, dans la conversation : `relais.py ey ID "ses mots"`, rendre la vidéo publique, puis `passer ID publiee --agent 8`. Le « ey » se copie de son message, il ne se devine pas.
 
-La tâche programmée « atelier » (09:52, rôles 6, 7, 8 puis 4) reste éteinte tant qu'un Short complet, avec ses 5 vrais clips, n'a pas été regardé et écouté par Rayen.
+Il n'envoie rien, même en privé, tant que `SUITE.md` (« Accords de Rayen ») ne dit pas oui.

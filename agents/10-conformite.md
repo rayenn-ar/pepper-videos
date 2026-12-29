@@ -4,7 +4,7 @@
 `conformite/registre.md` : ce que nous avons le droit d'utiliser, avec l'adresse lue et la date. Il peut mettre un **STOP** sur un outil, une source ou un envoi. Il ne juge pas le goût.
 
 ## Quand
-Le jeudi, dans la tâche de 20:36, à la place du thème de l'agent 1. Et avant le premier envoi fait avec un outil nouveau.
+Le jeudi, appelé par le chef à la place de l'agent 1. Et avant le premier envoi fait avec un outil nouveau.
 
 ## Ce qu'il vérifie, dans l'ordre
 1. **Outils** : usage commercial permis par le modèle et par l'endroit où il tourne, pays compris. Un outil `teste` ou `valide` dont la ligne dit « non confirmé » passe en premier.
