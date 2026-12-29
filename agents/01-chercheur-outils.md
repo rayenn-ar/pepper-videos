@@ -37,14 +37,35 @@ L'agent ne fabrique pas les Shorts et ne publie rien. Il rend une liste fiable. 
 1. `outils/outils.json` : une fiche par outil, champs décrits dans `outils/LISEZMOI.md`.
 2. Un résumé court : le classement, les 3 outils à essayer d'abord, ce que Rayen doit faire pour chacun (une seule fois), ce qui reste non confirmé, ce qui est écarté et pourquoi.
 
-## Quand le relancer
-- Le crédit d'un outil validé tombe, ou un outil ne répond plus.
-- Un nouveau modèle important sort.
-- Sinon une fois par mois : revérifier les quotas et les licences des outils validés, essayer au plus deux nouveautés.
-Il part toujours de `outils.json` : il corrige et complète, il ne recommence pas à zéro. Un outil passe à `valide` seulement après un vrai clip fait avec une image de Pepper et accepté par Rayen.
+## Quand il travaille
+Tous les jours, sur demande de Rayen (29/12/2026), et aussi quand le crédit d'un outil validé tombe ou qu'un outil ne répond plus. Il part toujours de `outils.json` : il corrige et complète, il ne recommence pas à zéro.
+
+Un seul thème par jour, 15 appels web au plus. Le domaine change par semaines, pas par heures : mieux vaut un thème bien vérifié que tout survolé.
+
+| Jour | Thème |
+| --- | --- |
+| Lundi | Nouveaux modèles ouverts image vers vidéo sortis cette semaine |
+| Mardi | Spaces Hugging Face : ceux de la liste marchent-ils encore, y en a-t-il de meilleurs |
+| Mercredi | Endroits gratuits : quotas changés, nouveaux hébergeurs |
+| Jeudi | Licences et conditions : relire les 3 premiers, régler les points « non confirmé » |
+| Vendredi | Après le clip : agrandissement et fluidité gratuits qui tournent sans carte graphique |
+| Samedi | Mieux écrire les prompts pour les outils qu'on utilise, défauts connus et comment les éviter |
+| Dimanche | Bilan : classement, un seul changement proposé à Rayen |
+
+## Essais automatiques
+L'orchestrateur essaie ce que l'agent propose, sans attendre Rayen, dans ces limites :
+- 2 clips d'essai par jour au plus, avec les images de `refs/001-1/` et le même prompt pour comparer deux outils.
+- Seulement avec du gratuit. **Jamais** les crédits OpenArt ou vidIQ, ni les crédits Google Flow de Rayen, ni le quota Hugging Face prévu pour les clips du jour.
+- Dans l'ordre : connecteur Hugging Face s'il est relié (image donnée par son adresse `https://raw.githubusercontent.com/rayenn-ar/pepper-videos/main/refs/...`), sinon le Chrome de Rayen s'il est ouvert. Sinon, écrire « en attente d'essai » et passer au jour suivant.
+- Quota fini, compte demandé, vérification « humain » ou paiement : s'arrêter et le noter. Ne pas chercher à passer autrement.
+- Juger sur 16 images réparties : visage, oreille pliée, yeux, écharpe, décor, mouvement. Un clip bon fait passer l'outil à `teste`. `valide` seulement après le « ey » de Rayen.
+
+## Journal
+Une ligne par jour dans `outils/journal.md`, la plus récente en haut : date, ce qui a été cherché, ce qui a été essayé, résultat. Garder 60 lignes. Si rien n'a changé, l'écrire et s'arrêter là.
 
 ## Ce qui a été appris
 - 29/12/2026 : `outil_du_jour.py` compte ensemble les outils du même `groupe` (un seul quota Hugging Face). Donner `groupe` et `cout_clip` à chaque fiche concernée.
 - 29/12/2026 : lire la licence jusqu'au territoire. MiniMax H3 et HunyuanVideo en poids ouverts interdisent de montrer les vidéos en Europe, or c'est notre public.
 - 29/12/2026 : les Spaces s'ouvrent directement sur `https://PROPRIETAIRE-ESPACE.hf.space`, où l'orchestrateur peut envoyer l'image, écrire le prompt et lancer depuis Chrome. Le fichier obtenu doit être téléchargé par Rayen : la machine de Claude n'atteint pas ce site.
 - 29/12/2026 : juger un clip sur 16 images réparties, pas sur l'aperçu : le défaut des yeux ne se voyait qu'au milieu.
+- 29/12/2026 : un message d'erreur de quota est une mesure (« 150s requested vs. 28s left »). Le noter dans la fiche à la place de l'estimation.

@@ -57,7 +57,7 @@
     "https://huggingface.co/lightx2v/Wan2.2-Lightning"
    ],
    "verifie_le": "2026-12-29",
-   "notes": "Essayé le 29/12/2026 depuis le Chrome de Rayen, SANS compte : 2 clips de 3,5 s à 6 pas, environ 50 s d'attente chacun, 480x832. Essai 1 (B_debut, lumière, patte, surprise) : bon, visage et oreille pliée gardés. Essai 2 (E_debut, écharpe) : un voile gris couvre les yeux pendant environ 0,6 s. Leçon : éviter « il baisse les yeux » et « il cligne » en gros plan ; un geste simple et une expression marchent mieux. Combien de clips passent sans compte : inconnu au-delà de 2. Vu en ligne (Running on Zero) le 29/12/2026 ; interface pas encore affichée à ce moment. Code lu dans une copie du 25/12. Estimation : 4 clips de 5 s à 6 pas (réglage par défaut), 5 à 4 pas ; en clips de 4 s, 5 à 6 pas ou 7 à 4 pas. Un Short de 30 s découpé en 7 plans de 4 s tient donc tout juste en un jour, sans essai raté. Qualité sur Pepper : pas encore testée. L'image 1080x1920 est très légèrement rognée en haut et en bas. Appel sans clé : la page agents.md dit qu'il échoue. En local, Wan 14B demande au moins 80 Go de mémoire de carte en version complète.",
+   "notes": "Quota mesuré le 29/12/2026 sans compte : il restait 28 s après 2 clips de 3,5 s, et plus rien avant 24 h. Sans compte, compter 2 clips par jour. Essayé le 29/12/2026 depuis le Chrome de Rayen, SANS compte : 2 clips de 3,5 s à 6 pas, environ 50 s d'attente chacun, 480x832. Essai 1 (B_debut, lumière, patte, surprise) : bon, visage et oreille pliée gardés. Essai 2 (E_debut, écharpe) : un voile gris couvre les yeux pendant environ 0,6 s. Leçon : éviter « il baisse les yeux » et « il cligne » en gros plan ; un geste simple et une expression marchent mieux. Vu en ligne (Running on Zero) le 29/12/2026 ; interface pas encore affichée à ce moment. Code lu dans une copie du 25/12. Estimation : 4 clips de 5 s à 6 pas (réglage par défaut), 5 à 4 pas ; en clips de 4 s, 5 à 6 pas ou 7 à 4 pas. Un Short de 30 s découpé en 7 plans de 4 s tient donc tout juste en un jour, sans essai raté. Qualité sur Pepper : pas encore testée. L'image 1080x1920 est très légèrement rognée en haut et en bas. Appel sans clé : la page agents.md dit qu'il échoue. En local, Wan 14B demande au moins 80 Go de mémoire de carte en version complète.",
    "groupe": "hf-zerogpu",
    "cout_clip": 71
   },
@@ -134,8 +134,8 @@
    "commercial": "non confirmé",
    "endroit": "https://huggingface.co/spaces/linoyts/LTX-2-3-First-Last-Frame",
    "conditions_endroit": "Conditions Hugging Face (version lue : 15/09/2022) : elles ne parlent ni de l'usage commercial des vidéos, ni des robots, ni des comptes multiples. Usage par un agent prévu : chaque Space publie une page agents.md pour l'appeler avec une clé. Tunisie : aucun pays nommé, seulement le respect des sanctions américaines ; accès réel non confirmé.",
-   "quota": "Compte gratuit : 5 minutes de carte graphique par jour, retour 24 h après la première utilisation. Ce quota est COMMUN à tous les Spaces ZeroGPU (rangs 1 à 5) : ne pas additionner les clips. Réservation fixe de 75 s par clip, quelle que soit la durée (taille de carte non indiquée ; si elle compte double, diviser par deux).",
-   "clips_par_jour": 4,
+   "quota": "Compte gratuit : 300 secondes de carte par jour, communes à tous les Spaces. Mesuré le 29/12/2026 : ce Space demande 150 s pour un clip de 3 s, donc 2 clips par jour au plus, et cela vide le quota.",
+   "clips_par_jour": 2,
    "carte_bancaire": false,
    "image_depart": true,
    "image_fin": true,
@@ -154,9 +154,9 @@
     "https://huggingface.co/terms-of-service"
    ],
    "verifie_le": "2026-12-29",
-   "notes": "Vu « Running on Zero » dans la liste le 29/12/2026 ; page non ouverte. Code lu dans une copie du 24/11. Attention : son format « 9:16 » est en réalité du 2:3. Faire rendre l'image de départ en 2:3 par le moteur 3D, puis rogner la vidéo au centre. Dernière image facultative. Un clip de 10 s peut dépasser les 75 s réservées : non confirmé.",
+   "notes": "Essayé le 29/12/2026 avec F_debut et F_fin (la porte qui s'ouvre), sans compte : refusé, « 150s requested vs. 28s left ». À refaire avec un compte. LICENSE-2 n'a pas pu être lue (page en erreur). Vu « Running on Zero » dans la liste le 29/12/2026 ; page non ouverte. Code lu dans une copie du 24/11. Attention : son format « 9:16 » est en réalité du 2:3. Faire rendre l'image de départ en 2:3 par le moteur 3D, puis rogner la vidéo au centre. Dernière image facultative. Un clip de 10 s peut dépasser les 75 s réservées : non confirmé.",
    "groupe": "hf-zerogpu",
-   "cout_clip": 75
+   "cout_clip": 150
   },
   {
    "id": "wan22-wamu-hf",
