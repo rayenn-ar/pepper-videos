@@ -15,7 +15,7 @@ Claude écrit et juge. Les scripts et Colab fabriquent. Aucun nouvel agent Claud
 - 30 min = 6 chapitres de 5 min. Un chapitre par session, puis assemblage.
 
 ## Ordre
-1. Carnet complet : voix (Kokoro à essayer), image animée, sous-titres, montage, contrôle, reprise après coupure.
+1. Carnet complet (essayer d'abord `kajisho5/ffmpeg-skill` pour sous-titres et montage, voir `outils/skills-github.md`) : voix (Kokoro à essayer), image animée, sous-titres, montage, contrôle, reprise après coupure.
 2. Preuve : refaire le Short 001-1 d'un seul clic.
 3. L-001 (5 min 20, texte accepté) comme premier chapitre.
 4. Première histoire de 30 min : 6 chapitres.

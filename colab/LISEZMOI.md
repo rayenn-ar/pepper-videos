@@ -27,6 +27,22 @@ Un fichier JSON, modèle : `colab/essais/trois_plans.json`.
 - Éviter Pepper de dos : la queue sort mal.
 - Regarder toutes les images avant de lancer les clips : une image coûte 20 s, un clip 7 min.
 
+## Écrire le mouvement (guide Wan 2.2 et nos essais)
+Texte d'un clip = **un geste + un mouvement de caméra + ce qui reste fixe**. Ne pas redécrire Pepper ni le décor : l'image les donne.
+- Geste : départ, chemin, arrivée, vitesse (« slowly », « snappy »), poids (« bouncy, weighty »). Un seul par clip.
+- Caméra, un seul verbe : `slow dolly-in`, `pull back`, `pan`, `tilt`, `orbit`, `static`.
+- Fixe : « the lighthouse stays still », « his face stays visible ».
+- Le texte ne contredit jamais l'image de début ni celle de fin.
+- Vie du décor en petit : lanterne, brume, herbe, écharpe.
+- Deux clips qui se suivent sans coupe : la dernière image du premier est la première du second.
+
+## Monter
+- Varier : plan large, moyen, gros plan. Jamais deux fois le même cadrage de suite.
+- Couper **pendant** le geste, pas après. Coupe franche d'abord ; fondu seulement pour un changement de temps ou de lieu.
+- Garder le sens de la marche d'un plan à l'autre.
+- Bruitage sur le geste, pas à côté ; musique plus basse sous la voix.
+- Le plan complet s'écrit et se vérifie avant de lancer la carte, puis le script l'exécute sans Claude.
+
 ## Limites
 - La carte gratuite n'est pas garantie et sa limite n'est pas publiée. Refus = `python3 scripts/outil_du_jour.py --panne wan22-colab`, et on passe à l'outil suivant. Jamais un deuxième compte.
 - Quand il saute, son oreille pliée se soulève un instant, puis retombe (plan 1 de l'essai).

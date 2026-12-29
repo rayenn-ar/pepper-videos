@@ -9,4 +9,14 @@ Lus en partie, **rien n'est installé**. Les idées utiles sont réécrites dans
 | digitalsamba/claude-code-video-toolkit | MIT (annoncée) | Montage ; utilise des cartes louées, donc payant |
 | HKUDS/ViMax | MIT (annoncée) | Idée vers vidéo ; demande des clés API |
 
+## Animation et montage
+| Dépôt | Licence (lue) | Pour nous |
+| --- | --- | --- |
+| square-zero-labs/video-prompting-skill | Apache 2.0 | Guide Wan 2.2 : repris dans `colab/LISEZMOI.md` ; a aussi LTX-2.5 |
+| zysilm/ai-video-producer-skill | MIT | Presque notre chaîne (Wan 2.1, Qwen Image Edit) : plan complet puis exécution par script, repris |
+| kajisho5/ffmpeg-skill | MIT | Sous-titres animés, coupes, contrôle, sans clé. **Premier à essayer** pour l'étape 1 de `PLAN.md` |
+| kurbaitaev/ghost-editor | MIT | Pour une personne filmée qui parle, pas pour nous. Sa mesure : le coût vient surtout du contexte relu, donc une conversation neuve par vidéo |
+| browser-use/video-use | MIT | Écarté : demande une clé ElevenLabs |
+| calesthio/OpenMontage | AGPL 3.0 | Très complet, trop lourd à lire à chaque fois. Ne pas copier son code dans notre dépôt |
+
 Avant d'installer un skill : le lire en entier, scripts compris, puis le « ey » de Rayen.
