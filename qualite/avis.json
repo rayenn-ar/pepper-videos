@@ -68,5 +68,28 @@
    "28,1-30,0 s, plan 11, moteur_fin.mp4 [6] : les poils de la patte traversent l'écharpe ; à 29,27 s un croissant gris sous les yeux pendant le clignement."
   ],
   "son": "non vérifié, à écouter par Rayen ; seul le calage de 1,95 s a été mesuré"
+ },
+ {
+  "id": "001-1",
+  "date": "2026-12-29",
+  "version": "7cddb8ee00",
+  "verdict": "bon",
+  "bloquant": [],
+  "genant": [
+   "12,7-16,9 s, plan 6, clip6.mp4 [6] : ancien, jamais repris, noté MINEUR à tort aux trois premiers passages : avec la définition actuelle il se voit en petit sans chercher. La laine sort raide comme une planche, s'arrête de 13,5 à 13,9 s puis repart, et plus rien ne bouge après 15,3 s : c'est le plan le plus immobile de la vidéo. À gauche, une bande de ciel et d'herbe entre la porte et le mur, alors que la porte est fermée."
+  ],
+  "mineur": [
+   "2,70 s, coupe des plans 1 et 2, moteur_debut.mp4 et clip1b.mp4 [6] : bien réduit. Pepper rapetisse encore d'un coup et sa queue blanche apparaît, mais il reste au même endroit et la lampe s'allume une image plus tard : l'œil est en haut.",
+   "2,7-3,3 s, plan 2, clip1b.mp4 [5] : Pepper, flou et de dos, a deux petites oreilles droites.",
+   "4,53 s, plan 3, clip2.mp4 [5] : toujours là. Une image fantôme, deux visages superposés ; ensuite le bout de l'écharpe perd ses mailles.",
+   "8,5-9,75 s, plan 4, moteur_course.mp4 [6] : le haut des jambes sort du dos comme une boule à chaque pas. Dans la course, on lit bien des jambes.",
+   "11,6-12,7 s, plan 5, moteur_porte1.mp4 [6] : une fente claire et rouge à droite, entre la porte et l'arche.",
+   "16,9-21,1 s, plan 7, moteur_laine.mp4 [6] : toujours là. Les poils de la patte traversent la laine.",
+   "21,53-21,60 s, plan 8, moteur_porte2.mp4 [6] : toujours là. Le haut de la porte passe d'un coup devant la pierre de l'arche.",
+   "22,9-25,9 s, plans 8 et 9, moteur_porte2.mp4 et moteur_porte3.mp4 [6] : toujours là. Un liseré rouge du mur entre l'arche et la lumière.",
+   "28,1-30,0 s, plan 11, moteur_fin.mp4 [6] : toujours là. Les poils de la patte traversent l'écharpe ; à 29,27 s un croissant gris sous les yeux pendant le clignement.",
+   "5,6 s, plan 3, et 28,9 s, plan 11, scenes/001-1-30s.sons.json [6] : l'étincelle et le dernier boum n'accompagnent aucun geste visible (les yeux s'ouvrent vers 6,1 s ; le boum tombe sur les derniers mots). Lus comme de la musique, donc pas comptés comme décalés. Tous les autres bruitages sont à moins de 0,3 s d'un geste visible."
+  ],
+  "son": "non vérifié, à écouter par Rayen"
  }
 ]
