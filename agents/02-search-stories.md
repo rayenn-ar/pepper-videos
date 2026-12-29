@@ -86,3 +86,5 @@ C'est la seule matière que l'on a le droit de reprendre telle quelle : l'histoi
 
 ## Contes pour l'auteur (Rayen, 29/12/2026)
 Une fois par semaine, proposer à l'agent 11 cinq contes anciens connus, courts ou longs : titre, recueil, siècle, lien vers une page qui le prouve, pourquoi un enfant resterait, ce qu'il faut adoucir. Vérifier que le texte est libre de droits. Il apporte la source, il n'écrit pas.
+
+Demande du 29/12/2026, 23:42 : chercher aussi les grands contes **arabes** célèbres (Mille et Une Nuits, Hayy ibn Yaqzan, Kalila wa Dimna…) qui donnent une histoire **longue**, 30 min à 1 h ou plus. Même vérification de la source.
