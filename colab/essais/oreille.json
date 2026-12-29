@@ -1,0 +1,46 @@
+{
+ "images": [
+  {
+   "nom": "modele_a",
+   "references": [
+    "https://raw.githubusercontent.com/rayenn-ar/pepper-videos/main/refs/001-1/G_debut.jpg"
+   ],
+   "graine": 7,
+   "texte": "Redraw the reference image as a frame of an animated feature film. Keep exactly the same pose, the same framing, the same face, the same two ears, the same scarf. Only the finish changes: real soft fur, richer light, finer background."
+  },
+  {
+   "nom": "modele_b",
+   "references": [
+    "https://raw.githubusercontent.com/rayenn-ar/pepper-videos/main/refs/001-1/G_debut.jpg"
+   ],
+   "graine": 21,
+   "texte": "Redraw the reference image as a frame of an animated feature film. Keep exactly the same pose, the same framing, the same face, the same two ears, the same scarf. Only the finish changes: real soft fur, richer light, finer background."
+  },
+  {
+   "nom": "scene_direct",
+   "references": [
+    "https://raw.githubusercontent.com/rayenn-ar/pepper-videos/main/refs/001-1/G_debut.jpg"
+   ],
+   "graine": 7,
+   "texte": "Move the kitten of the reference image into a new scene: he stands at the foot of an old white lighthouse at night, on wet cobblestones, a warm lantern on the stone wall beside him, cold moonlight behind, a calm sea and light mist far away. Full body, facing the viewer, curious look."
+  },
+  {
+   "nom": "scene_modele",
+   "references": [
+    "modele_a"
+   ],
+   "graine": 7,
+   "texte": "Move the kitten of the reference image into a new scene: he stands at the foot of an old white lighthouse at night, on wet cobblestones, a warm lantern on the stone wall beside him, cold moonlight behind, a calm sea and light mist far away. Full body, facing the viewer, curious look."
+  },
+  {
+   "nom": "scene_deux",
+   "references": [
+    "modele_a",
+    "https://raw.githubusercontent.com/rayenn-ar/pepper-videos/main/refs/001-1/G_debut.jpg"
+   ],
+   "graine": 21,
+   "texte": "Move the kitten of the reference images into a new scene: he stands at the foot of an old white lighthouse at night, on wet cobblestones, a warm lantern on the stone wall beside him, cold moonlight behind, a calm sea and light mist far away. Full body, body turned a little to the left, face to the viewer, curious look."
+  }
+ ],
+ "clips": []
+}

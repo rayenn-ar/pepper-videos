@@ -48,8 +48,10 @@ FICHIERS = {
 # Toujours ajouté aux images : c'est ce qui garde le même Pepper et le même style partout.
 PEPPER = (
     "The kitten is exactly the same character as in the reference image: a small blue-grey plush "
-    "kitten with three dark stripes on the forehead, big amber eyes, white muzzle and white paws, a red "
-    "knitted scarf. The ear on the right side of the picture is folded down, the other ear stands upright. "
+    "kitten with three dark stripes on the forehead, big round amber eyes, white muzzle and white paws, a red "
+    "knitted scarf. His two ears are different, exactly as in the reference: the ear on the left side of the "
+    "picture stands up in a point with a pink inside; the ear on the right side of the picture is a floppy ear, "
+    "bent over in the middle like a puppy's ear, its tip hanging down beside his head, no pink inside visible. "
 )
 STYLE = (
     "Finish of a big-studio 3D animated feature film: soft detailed fur with visible strands, subsurface "
