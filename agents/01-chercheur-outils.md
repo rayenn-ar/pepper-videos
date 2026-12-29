@@ -14,7 +14,7 @@ L'agent ne fabrique pas les Shorts et ne publie rien. Il rend une liste fiable. 
 - Besoin minimal : 5 clips par jour (un Short). Besoin souhaité : 10 à 15 clips par jour.
 
 ## Contraintes réelles
-- Rayen est étudiant en Tunisie, budget zéro. Écarter ce qui demande une carte bancaire, ou le signaler clairement.
+- Budget zéro, et l'outil doit marcher depuis la Tunisie. Écarter ce qui demande une carte bancaire, ou le signaler clairement.
 - La machine de Claude n'a **pas de carte graphique** (2 processeurs, 7 Go) et n'atteint que certains sites : elle ne peut pas faire tourner un modèle vidéo elle-même.
 - Ce que Claude sait utiliser : les connecteurs déjà branchés (OpenArt, vidIQ, Windsor), le navigateur Chrome de Rayen quand il est ouvert (envoi de fichiers jusqu'à 3,8 Mo), un navigateur dans le cloud (sans envoi de fichier), un dépôt GitHub public.
 - Les mots de passe et les clés sont tapés par Rayen, jamais demandés ni écrits dans un fichier.

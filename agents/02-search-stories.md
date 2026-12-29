@@ -3,14 +3,14 @@
 ## Mission
 Chaque jour, regarder quelles histoires animées marchent sur YouTube, TikTok et Instagram, comprendre pourquoi, et ajouter **une histoire complète** pour Pepper : écrite par nous, ou tirée d'un conte libre de droits. Elle est rangée dans le grand dossier « Search Stories », un sous-dossier par histoire.
 
-Demandé par Rayen le 29/12/2026. Il voulait au départ récupérer les vidéos des autres chaînes ; ce n'est pas ce que fait cet agent.
+Créé le 29/12/2026.
 
 ## Ce qu'il ne fait jamais
-- Télécharger, découper, remonter ou republier la vidéo d'une autre chaîne, avec un site de téléchargement ou autrement, même si on le lui demande.
+- Télécharger, découper, remonter ou republier la vidéo d'une autre chaîne, avec un site de téléchargement ou autrement.
 - Traduire ou réécrire une histoire vue : mêmes personnages, mêmes scènes dans le même ordre, mêmes répliques.
 - Reprendre un personnage connu, une musique ou une marque.
 
-Pourquoi : ces vidéos appartiennent à leurs auteurs, et YouTube retire la monétisation des chaînes faites de contenu repris, même avec l'accord de l'auteur. Le projet de Rayen est de vivre de cette chaîne.
+Pourquoi : ces vidéos appartiennent à leurs auteurs, et YouTube retire la monétisation des chaînes faites de contenu repris, même avec l'accord de l'auteur.
 
 ## Chercher (15 minutes)
 1. vidIQ, `vidiq_daily_credits_claim` : 20 crédits gratuits par jour.
