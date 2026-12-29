@@ -30,6 +30,32 @@
    "notes": "Claude le pilote dans le Chrome de Rayen (demandé par Rayen le 29/12/2026) : clic droit sur l'image, « Animer », puis écrire « Make 1 video with Veo 3.1 - Lite, 8 seconds, vertical 9:16. Use the attached image as the exact FIRST FRAME » et le prompt. Environ 60 s par clip, 720x1280. La première image est respectée. Défauts vus : l'oreille pliée se redresse après 1 s ; la porte « fermée » s'est ouverte au milieu du clip 3 ; l'ombre du clip 5 a deux oreilles droites. À essayer : donner aussi la dernière image, et ne jamais écrire « pushes the door » si elle doit rester fermée. Omni a fait le clip 1 (16:9, 4 s), très beau mais il redessine Pepper. Le fichier doit être téléchargé par Rayen."
   },
   {
+   "id": "vidiq-h3",
+   "nom": "MiniMax H3 par vidIQ",
+   "modele": "MiniMax H3 (service, pas les poids ouverts)",
+   "licence_modele": "Service vidIQ",
+   "commercial": "non confirmé",
+   "endroit": "connecteur vidIQ",
+   "conditions_endroit": "Conditions de l'offre gratuite non trouvées.",
+   "quota": "20 crédits gratuits par jour à prendre avec vidiq_daily_credits_claim (minuit UTC). Un clip de 5 s en 480p coûte 15 crédits ; l'agent Search Stories en utilise 10 par jour.",
+   "clips_par_jour": 1,
+   "carte_bancaire": false,
+   "image_depart": true,
+   "image_fin": true,
+   "duree_max_s": 15,
+   "resolution": "480p",
+   "vertical": true,
+   "qui_lance": "claude",
+   "a_faire_une_fois": "Rien.",
+   "etat": "valide",
+   "rang": 5,
+   "sources": [
+    "vidiq_generation_models_list, 29/12/2026"
+   ],
+   "verifie_le": "2026-12-29",
+   "notes": "C'est l'outil du pilote validé par Rayen. Claude le lance et récupère le fichier seul : à garder pour réparer le clip raté du jour."
+  },
+  {
    "id": "wan22-rapide-hf",
    "nom": "Wan 2.2 14B Fast sur Hugging Face",
    "modele": "Wan2.2-I2V-A14B (poids officiels) + LoRA lightx2v 4 à 8 pas",
