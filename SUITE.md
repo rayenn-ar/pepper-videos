@@ -30,6 +30,12 @@ Le chef ne fait rien de cette liste sans « oui » écrit ici, avec la date et s
 ## Vidéo longue L-001
 Texte accepté par l'agent 3 le 29/12/2026, 5 min 20 ; `a_faire`, au tour de l'agent 4. Un chapitre monté en essai, avec les images du moteur. Fabrication dans `yt_shorts/1 - Histoires longues`.
 
+## Ordre de fabrication (Rayen, 29/12/2026, 23:46)
+1. Finir 101 et 102, puis 103 et 104.
+2. Ensuite les 100 histoires, **dans l'ordre, en commençant par 1 et 2**, avec leur `VERSION LONGUE`. Leurs clips et images se refont tous d'après le nouveau texte ; les anciens ne servent plus.
+3. Contes arabes longs : écrits au complet d'abord (paroles, détails, scénario), fabriqués après.
+4. Personnages variés : chaque histoire a les siens, choisis pour ce qu'ils expriment. Pepper et ses amis restent dans les 100 histoires qui parlent d'eux ; ailleurs ils ne sont pas obligatoires. Chaque nouveau personnage a sa fiche (allure, couleurs, un détail unique, caractère) avant la première image.
+
 ## Reste à régler avec Rayen
 0. **Nouveau style accepté** (Rayen, 29/12/2026 : « andi fiik confiance », « ena 3atiik l permission totale ») : fabriquer dans son Colab et ranger sur son PC sans redemander. Restent soumis à son « ey » par vidéo : rendre public. Restent interdits : payer, créer un compte, supprimer ses publications. Les textes et plans d'histoires non publiées ne vont pas dans ce dépôt : les mettre directement dans la cellule Colab.
 1. Dire « clips », Chrome ouvert, après 10:00 : clips de 001-2 puis de 001-3.
