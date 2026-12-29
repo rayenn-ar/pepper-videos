@@ -19,18 +19,20 @@
   {
    "nom": "p2_debut",
    "references": [
-    "scene_modele"
+    "modele_a"
    ],
    "graine": 5,
-   "texte": "New shot of the same place at night: the same kitten seen from behind, full body, at the bottom of a narrow cobblestone path that climbs to the wooden door of the white lighthouse. The door is closed, warm light under it. He is about to run."
+   "refaire": true,
+   "texte": "New shot of the same place at night: the same kitten runs along the wet cobblestone quay from left to right, seen from the side, full body, one foot in the air, arms swinging, red scarf flying behind him, fluffy striped tail raised, joyful determined face. The white lighthouse and the moon far behind him, warm lanterns along the quay, puddles with reflections. Dynamic low camera angle."
   },
   {
-   "nom": "p2_fin",
+   "nom": "p2_debut_b",
    "references": [
-    "p2_debut"
+    "scene_modele"
    ],
-   "graine": 5,
-   "texte": "Same place, same camera, same light. The kitten has run up the path: he is now small, standing in front of the closed wooden door, still seen from behind, one paw on the door."
+   "graine": 23,
+   "refaire": true,
+   "texte": "New shot of the same place at night: the same kitten runs along the wet cobblestone quay from left to right, seen from the side, full body, one foot in the air, arms swinging, red scarf flying behind him, fluffy striped tail raised, joyful determined face. The white lighthouse and the moon far behind him, warm lanterns along the quay, puddles with reflections. Dynamic low camera angle."
   },
   {
    "nom": "p3_debut",
@@ -45,8 +47,9 @@
    "references": [
     "p3_debut"
    ],
-   "graine": 9,
-   "texte": "Same close-up, same camera, same light, same two ears. Only the face changed: a big delighted smile, mouth open, eyebrows up, eyes shining."
+   "graine": 12,
+   "texte": "Same close-up, same camera, same light, same two ears. Only the face changed: a big delighted smile, mouth open with only a small pink tongue visible, no teeth at all, eyebrows up, eyes shining.",
+   "refaire": true
   }
  ],
  "clips": [
@@ -60,9 +63,8 @@
   {
    "nom": "p2",
    "debut": "p2_debut",
-   "fin": "p2_fin",
    "secondes": 3,
-   "texte": "3D animated film. Seen from behind, the kitten runs up the wet cobblestone path to the lighthouse door on his two back legs, arms swinging, scarf flying behind him, tail bouncing, small splashes under his feet. He stops at the closed door and puts one paw on it. The door stays closed. Camera follows gently."
+   "texte": "3D animated film. The kitten runs fast along the wet stone quay on his two back legs, arms swinging, scarf flying behind him, tail bouncing, small splashes under his feet in the puddles. The camera tracks sideways with him, lanterns and the lighthouse slide past in the background. Joyful, bouncy, weighty character animation. His floppy ear flaps but stays folded."
   },
   {
    "nom": "p3",

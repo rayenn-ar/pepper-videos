@@ -52,6 +52,7 @@ PEPPER = (
     "knitted scarf. His two ears are different, exactly as in the reference: the ear on the left side of the "
     "picture stands up in a point with a pink inside; the ear on the right side of the picture is a floppy ear, "
     "bent over in the middle like a puppy's ear, its tip hanging down beside his head, no pink inside visible. "
+    "One single fluffy striped tail. If his mouth is open, only a small pink tongue shows, no teeth, no fangs. "
 )
 STYLE = (
     "Finish of a big-studio 3D animated feature film: soft detailed fur with visible strands, subsurface "
