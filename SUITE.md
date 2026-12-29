@@ -20,6 +20,7 @@ Texte écrit, 5 min 20, état « À juger ». Un chapitre monté en essai, avec 
 
 ## Reste à régler avec Rayen
 1. Son avis sur l'essai de vidéo longue (style, voix, sous-titres).
-2. Compte Hugging Face créé le 29/12/2026. Reste le connecteur Hugging Face dans Claude (proposé le jour même) : 2 clips Wan de plus par jour, et l'agent 5 pourrait travailler sans son Chrome.
+2. Compte Hugging Face créé le 29/12/2026, 5 clips Wan par jour au moins. Le connecteur Hugging Face de Claude lit le site mais ne lance pas de clip : l'agent 5 a toujours besoin du Chrome de Rayen.
+3. **Short 001-1 fini le 29/12/2026, 30 s, à valider** : son à écouter par Rayen, avis de l'agent 3, puis emballage et envoi en privé.
 3. TikTok et Instagram à relier dans Windsor.
 4. Google Flow : usage commercial de l'offre gratuite « non confirmé » (agent 10, jeudi).

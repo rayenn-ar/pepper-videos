@@ -11,7 +11,7 @@ Il répond avec quoi faire les 5 clips, du meilleur au dernier secours, en tenan
 Crédits vidIQ : 20 gratuits par jour. Lundi, mercredi et samedi, l'éclaireur (agent 2) en prend jusqu'à 10, il n'en reste pas 15 pour un clip : le script saute MiniMax ces jours-là. Les autres jours, ils sont pour un clip.
 
 ## Combien de clips par semaine
-Six Shorts et une vidéo longue : 6 x 5 + 12 = 42 clips. Sans compte Hugging Face, un jour normal en donne 7 (Flow 5, Wan 2), 8 les jours où MiniMax est libre : de 49 à 53 par semaine. Avec le compte créé le 29/12/2026, Wan passe à 4 par le calcul : de 63 à 67 par semaine, à confirmer au premier jour complet.
+Six Shorts et une vidéo longue : 6 x 5 + 12 = 42 clips. Sans compte Hugging Face, un jour normal en donne 7 (Flow 5, Wan 2), 8 les jours où MiniMax est libre : de 49 à 53 par semaine. Avec le compte créé le 29/12/2026, 5 clips Wan ont été faits le premier jour, sans refus : de 70 à 74 par semaine si cela se confirme.
 
 ## Après chaque clip réussi
 ```

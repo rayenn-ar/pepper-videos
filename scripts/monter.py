@@ -23,7 +23,7 @@ def plan(p, i, clips, base, tmp):
     n = round(p['duree'] * F)
     src = os.path.join(clips, p.get('src') or '-')
     reel = os.path.exists(src)
-    cle = hashlib.md5((json.dumps(p, sort_keys=True) + f'{W}x{H}' + str(reel) + (str(os.path.getsize(src)) if reel else '')).encode()).hexdigest()[:10]
+    cle = hashlib.md5(('v3' + json.dumps(p, sort_keys=True) + f'{W}x{H}' + str(reel) + (str(os.path.getsize(src)) if reel else '')).encode()).hexdigest()[:10]
     out = f"{tmp}/{i:02d}_{cle}.mp4"
     if os.path.exists(out):
         return out, reel
@@ -38,8 +38,10 @@ def plan(p, i, clips, base, tmp):
         k = p['duree'] / (p['a'] - p['de'])
         vit = f"setpts={k:.5f}*(PTS-STARTPTS)"
         # ralenti : images intermédiaires calculées, sinon le mouvement saccade
-        vit += f",minterpolate=fps={F}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1" if k > 1.05 else f",fps={F}"
-        ent = ['-ss', str(p['de']), '-t', str(p['a'] - p['de']), '-i', src]
+        # même chose pour un clip à 16 images/s (Wan) joué à vitesse normale
+        ips = eval(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=r_frame_rate', '-of', 'csv=p=0', src], capture_output=True, text=True).stdout.strip().strip(',') or '30', {'__builtins__': {}})
+        vit += f",minterpolate=fps={F}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1" if ips / k < 23 else f",fps={F}"
+        ent = ['-ss', str(p['de']), '-t', str(p['a'] - p['de'] + .3), '-i', src]   # un peu de marge : l'interpolation mange les dernières images
         vf = f"{vit},{cadre}{lent}{fin},unsharp=5:5:0.4:5:5:0,tpad=stop_mode=clone:stop_duration=1,format=yuv420p"
     else:
         ent = ['-framerate', str(F), '-loop', '1', '-i', os.path.join(base, p['secours'])]
