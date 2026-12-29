@@ -14,7 +14,7 @@ Lire ensuite : `METHODE.md`, `agents/ORCHESTRE.md`, `statut.json`. Répondre en 
   - clip 3 : 720x1280, 8 s, porte et laine ; la porte s'ouvre à tort entre 2,6 et 5,1 s
   - clip 4 : 720x1280, 8 s, laine contre écharpe ; oreille pliée perdue après 1 s, cadrer serré
   - clip 5 : 720x1280, 8 s, porte et chat noir ; garder jusqu'à 2,9 s, puis `refs/001-1/F_fin.jpg`
-- Montage écrit mais JAMAIS essayé : `python3 scripts/monter.py scenes/001-1-30s.montage.json DOSSIER_CLIPS sortie.mp4` avec clip1.mp4 à clip5.mp4. Police « Baloo 2 » à mettre dans `polices/`. Vérifier les images et le son.
+- Montage ESSAYÉ ET VALIDÉ le 29/12 à 13:25 : 30,00 s produites en 43 s, 11 plans, images de secours à la place des clips manquants. Commande : `python3 scripts/monter.py scenes/001-1-30s.montage.json DOSSIER_CLIPS sortie.mp4` avec clip1.mp4 à clip5.mp4. Le dossier `polices/` n'existe toujours pas : les sous-titres ne sont pas en « Baloo 2 ExtraBold ». Personne n'a encore regardé ni écouté un montage complet.
 
 ## Reste à régler avant de continuer (demande du propriétaire : tout régler d'abord)
 1. Dossier `yt_shorts` relié au chat (chat commencé depuis Claude Desktop).
