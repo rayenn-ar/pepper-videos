@@ -30,7 +30,11 @@ Lire l'histoire entière dans la feuille privée, toutes les parties ou tous les
 
 En plus, pour une histoire **longue** : chaque chapitre finit-il sur une raison de rester ? La fin répond-elle à la question du début ? La lumière et les lieux sont-ils ceux que notre moteur sait faire ? Le conte d'origine a-t-il sa ligne dans `conformite/registre.md` ?
 
-Pour une histoire **en Shorts** : chaque partie se comprend-elle seule ?
+Pour une histoire **en Shorts** : chaque partie se comprend-elle seule ? Si la phrase importante perd son sens sans la partie d'avant, c'est BLOQUANT. Les 4 premières secondes se jugent pour chaque partie, puisqu'elle est vue seule.
+
+Pour les deux : **6. Sans danger à imiter ?** Une cachette qui se ferme, le feu, la hauteur : BLOQUANT. **7. Notre moteur sait-il le faire ?** Un lieu ou un personnage pas encore construit se note ; plus d'un nouveau par histoire est GÊNANT, le plein jour est BLOQUANT tant que le moteur n'a que la nuit.
+
+Seuil : un BLOQUANT ou quatre GÊNANT donnent « À revoir ». « Même idée » veut dire même suite de scènes et même fin ; « même ressort », seulement la même émotion. Un doublon dont une bonne partie se sauve est « À revoir », sinon « Refusé ».
 
 Verdict dans la feuille, sur toutes les lignes de l'histoire : « À faire », « À revoir » (avec la liste de ce qui bloque) ou « Refusé » (avec pourquoi). Seul un bon verdict ouvre la fabrication.
 
