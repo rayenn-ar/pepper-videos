@@ -1,7 +1,7 @@
 {
  "parties": {
   "001-1": {
-   "etat": "jugee_bonne",
+   "etat": "emballee",
    "youtube": null,
    "ancienne_version_3D": "YKPj4S00M-o (privee)",
    "refaire_le_mp4": "python3 scripts/monter.py scenes/001-1-30s.montage.json clips/001-1 sortie.mp4 (environ 2 minutes)",
@@ -16,7 +16,8 @@
     "2026-12-29 agent 6 : a_juger",
     "2026-12-29 agent 3 : a_revoir",
     "2026-12-29 agent 6 : a_juger",
-    "2026-12-29 agent 3 : jugee_bonne"
+    "2026-12-29 agent 3 : jugee_bonne",
+    "2026-12-29 agent 7 : emballee"
    ]
   },
   "001-2": {

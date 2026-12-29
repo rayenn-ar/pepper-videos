@@ -12,7 +12,7 @@ Lire ensuite : `agents/ORCHESTRE.md` (qui fait quoi), `METHODE.md`, `statut.json
 `python3 scripts/relais.py` le dit pour chaque vidéo, et refuse un passage quand une pièce manque. C'est la seule vérité pour l'état d'une vidéo ; ne pas l'écrire ailleurs. L'état d'une histoire est dans la feuille privée.
 
 ## Où on en est (29/12/2026)
-- **001-1** : montée, 30 s. Avis de l'agent 3, puis emballage. Refaire le mp4 : `python3 scripts/monter.py scenes/001-1-30s.montage.json clips/001-1 sortie.mp4` (environ 2 minutes). Point faible connu : deux plans de l'ombre (4 s) sont nos images avec un travelling. Le son reste à écouter par Rayen.
+- **001-1** : jugée bonne par l'agent 3 au 4e passage, emballée. Prête à partir en privé dès que Rayen l'accepte. Le son reste à écouter par lui. Surtout faite par le moteur : l'IA n'y anime plus que la lampe et la lumière sur Pepper (5,8 s). Rayen doit dire si ce rendu lui plaît autant que celui des clips.
 - **001-2** : 10 images et leur plan sont dans `refs/001-2/`. Il faut 6 clips : ouvrir le Chrome de Rayen quand il dit « clips ».
 - **001-3** : images à faire (agent 4).
 - **Envois en privé sur YouTube** : question posée à Rayen, pas encore de réponse. Ne rien envoyer avant.
