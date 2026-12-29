@@ -41,6 +41,14 @@
    "texte": "New shot of the same place at night: the same kitten runs along the wet cobblestone quay from left to right, seen from the side, full body, one foot in the air, arms swinging, red scarf flying behind him, fluffy striped tail raised, joyful determined face. The white lighthouse and the moon far behind him, warm lanterns along the quay, puddles with reflections. Dynamic low camera angle."
   },
   {
+   "nom": "p2_fin",
+   "references": [
+    "p2_debut"
+   ],
+   "graine": 5,
+   "texte": "Same quay at night, same lighthouse, same light. A moment later: the kitten is closer and runs straight toward the viewer, seen from the front, one knee up, both arms open, a big happy smile, big round wide open eyes, red scarf flying behind his neck."
+  },
+  {
    "nom": "p3_debut",
    "references": [
     "modele_a"
@@ -69,14 +77,17 @@
    "nom": "p2",
    "debut": "p2_debut",
    "secondes": 3,
-   "texte": "3D animated film. The kitten runs fast along the wet stone quay on his two back legs, arms swinging, scarf flying behind him, tail bouncing, small splashes under his feet in the puddles. The camera tracks sideways with him, lanterns and the lighthouse slide past in the background. Joyful, bouncy, weighty character animation. His floppy ear flaps but stays folded."
+   "texte": "3D animated film. The kitten runs toward the viewer along the wet stone quay, laughing happily, big round wide open eyes, arms swinging, scarf flying behind him, small splashes under his feet. Bouncy, joyful, weighty character animation. Both ears bounce and keep their shape. The camera moves back in front of him.",
+   "fin": "p2_fin",
+   "graine": 3
   },
   {
    "nom": "p3",
    "debut": "p3_debut",
    "fin": "p3_fin",
-   "secondes": 3,
-   "texte": "3D animated film, close-up. The kitten listens, his eyes move to the side, he blinks slowly, his whiskers twitch, then his face lights up in a big delighted smile, eyebrows rising, cheeks lifting. Warm lantern light dances on his fur. His floppy ear stays folded. Very slow camera push in."
+   "secondes": 2,
+   "texte": "3D animated film, close-up. The kitten looks at the viewer the whole time with big round wide open eyes. His calm face slowly turns into a warm happy smile, his cheeks and eyebrows rise. A light breeze moves his fur. Both ears keep their shape. Fixed camera, steady soft light.",
+   "graine": 3
   }
  ]
 }
