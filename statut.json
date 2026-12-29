@@ -1,7 +1,7 @@
 {
  "parties": {
   "001-1": {
-   "etat": "a_juger",
+   "etat": "a_revoir",
    "youtube": null,
    "ancienne_version_3D": "YKPj4S00M-o (privee)",
    "refaire_le_mp4": "python3 scripts/monter.py scenes/001-1-30s.montage.json clips/001-1 sortie.mp4 (environ 2 minutes)",
@@ -9,7 +9,8 @@
    "trace": [
     "2026-12-29 agent 4 : images_pretes",
     "2026-12-29 agent 5 : clips_prets",
-    "2026-12-29 agent 6 : a_juger"
+    "2026-12-29 agent 6 : a_juger",
+    "2026-12-29 agent 3 : a_revoir"
    ]
   },
   "001-2": {

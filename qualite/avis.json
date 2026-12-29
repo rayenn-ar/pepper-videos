@@ -1,1 +1,27 @@
-[]
+[
+ {
+  "id": "001-1",
+  "date": "2026-12-29",
+  "version": "389a32c3f9",
+  "verdict": "a_revoir",
+  "bloquant": [
+   "21,1-23,7 s, plan 7 du montage (clip5.mp4, plan 6 de plan.json) : juste avant « one folded ear », les oreilles disent le contraire. Un petit chat doré aux DEUX oreilles droites apparaît dans la lumière (deviné dès 22,6 s, corps et une oreille à 23,0, les deux oreilles visibles de 23,5 à 23,7), puis la coupe montre une ombre noire géante à l'oreille pliée : deux chats différents, et la surprise est éventée avant la voix. La note « couper avant le chat noir » n'est pas tenue : dans clip5.mp4 il est visible dès 2,0 s environ, pas après 2,9 s. En même temps Pepper, de dos et en grand, a lui aussi deux oreilles droites : F_debut.jpg a bien l'oreille gauche repliée, le clip la redresse en 0,4 s.",
+   "11,0-12,7 s et 21,1-23,7 s, plans 4 et 7 du montage (clip5.mp4 deux fois) : un disque pâle au bord net au milieu de la tête de Pepper vu de dos, 4,3 s en tout. Se voit même en petit. Il est déjà dans l'image de départ F_debut.jpg, pas dans C_debut.jpg : Pepper change donc entre le plan 3 et le plan 4."
+  ],
+  "genant": [
+   "0,0-2,7 s, plan 1 : presque rien ne bouge, image sombre, Pepper flou et de dos au bord. La lampe ne s'allume qu'à 2,73 s : l'enfant qui fait défiler n'a que la voix pour s'arrêter.",
+   "23,7-27,8 s, plans 8 et 9 (F_fin.jpg) : le moment le plus fort est une image fixe de 4,1 s avec un zoom. L'ombre est un aplat noir découpé, pas une oreille ne bouge. Le décor saute à la coupe : les deux battants, la fenêtre et la lumière jaune vive de 23,6 s disparaissent, le fond devient orange uni, l'ombre remplit la porte.",
+   "16,9-21,1 s, plan 6 (clip7.mp4) : la laine n'est pas tenue, elle pend sous la patte, de la même couleur que l'écharpe et collée à elle : on lit un deuxième bout d'écharpe, pas deux choses qu'on compare. De 19,0 à 20,3 s elle se tord et perd ses mailles, le sous-titre est posé dessus. C'est aussi un grand drap mince alors que c'était un petit morceau épais au plan 5.",
+   "0,4-3,3 s (plan 1) et 8,8-11,0 s (plan 3) : Pepper de dos a deux oreilles droites. Avec le plan 6 où l'oreille pliée est coupée par le bord, l'indice n'est montré que de 4,2 à 7,8 s avant la révélation. La fin reste comprise grâce au plan 10.",
+   "8,5-11,0 s, plan 3 : la voix dit « runs », il marche (clip ralenti à 0,72). « It's locked » arrive à 9,75 s alors qu'il touche la porte à 10,6 s."
+  ],
+  "mineur": [
+   "10,97-11,0 s, coupe des plans 3 et 4 : il est debout, pattes sur la porte, puis assis loin derrière ; la porte gagne deux barres noires.",
+   "8,7-11,0 s, plan 3 : l'oreille droite raccourcit d'un coup, une touffe de poils pousse sur la tête.",
+   "12,7-16,9 s, plan 5 : la laine sort raide comme une planche, s'arrête de 13,5 à 13,9 s, puis plus rien ne bouge après 15,3 s. On voit du ciel et de l'herbe entre la porte et le mur.",
+   "28,47-28,70 s, plan 10 : clignement à paupières transparentes, air fâché pendant 7 images. Pepper sourit au lieu d'être surpris.",
+   "4,53 s, plan 2 : une image fantôme (deux visages superposés) ; ensuite le bout de l'écharpe perd ses mailles."
+  ],
+  "son": "non vérifié, à écouter par Rayen"
+ }
+]
