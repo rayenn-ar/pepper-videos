@@ -35,6 +35,15 @@ La feuille privée « Pepper: suivi des 600 Shorts », onglet `Search Stories`, 
 2. Ajouter ses lignes à l'onglet.
 3. Relire tout l'onglet, le remettre dans un fichier (liste de lignes) et relancer le script avec le nom de dossier `Search Stories` : le grand dossier est refait en entier. L'envoyer à Rayen en zip.
 
+## Passer le relais à la qualité
+L'agent 3 décide si l'histoire entre dans « À faire » ; l'agent 2 ne le décide plus lui-même.
+1. Écrire l'histoire dans la feuille privée avec l'état **« À juger »**, jamais « À faire ».
+2. Ajouter une entrée à `qualite/a_examiner.json` : `{"id": "SS-AAAA-MM-JJ", "ligne_feuille": N, "source": "conte" ou "a_nous", "ressort": "une phrase", "personnage_nouveau": "nom ou null", "risques_ia": ["..."], "deja_proche_de": "identifiant ou null"}`. Identifiant seul : **ni titre, ni texte**, le dépôt est public.
+3. Commit et push. L'agent 3 passe après et met l'état à « À faire » ou « À revoir ».
+
+## Ce qu'il doit noter à chaque histoire
+Pour que l'agent 3 ait de quoi apprendre, noter à chaque fois, dans la feuille : le ressort en une phrase, d'où il vient (chiffres et lien, ou conte et sa date), ce qui a été changé après relecture et pourquoi, et tout détail nouveau du monde de Pepper (un lieu, un objet, une règle) pour qu'il reste vrai dans les histoires suivantes.
+
 ## Ne pas empiler
 Il y a déjà 600 Shorts écrits et on en fabrique un par jour. S'il y a plus de 10 histoires « À faire » dans l'onglet, ne pas en écrire une de plus : remplacer la plus faible seulement si la nouvelle est meilleure, sinon signaler laquelle des 100 histoires colle à ce qui marche en ce moment.
 

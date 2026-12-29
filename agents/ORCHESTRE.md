@@ -19,5 +19,9 @@ L'orchestrateur est Claude, dans la conversation avec Rayen. Il lit ce fichier, 
 | --- | --- | --- | --- | --- |
 | 1 | Chercheur d'outils vidéo | `01-chercheur-outils.md` | `outils/` | actif, tous les jours à 20:36 |
 | 2 | Search Stories | `02-search-stories.md` | feuille privée, onglet `Search Stories` | actif, tous les jours à 08:40 |
+| 3 | Responsable qualité | `03-qualite.md` | `qualite/` | à programmer |
 
-Rayen a son propre programme de 11 agents. Les 9 autres places seront remplies avec lui, à partir de ce programme.
+Rayen a son propre programme de 11 agents. Les 8 autres places seront remplies avec lui, à partir de ce programme.
+
+## Qui juge quoi
+L'agent 3 est le seul à donner un verdict : sur une histoire avant qu'elle soit fabriquée, sur une vidéo avant qu'elle parte, et sur ce que les chiffres ont confirmé. Les agents 1 et 2 proposent ; ils ne se valident pas eux-mêmes.
