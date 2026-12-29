@@ -1,6 +1,22 @@
 {
  "images": [
   {
+   "nom": "modele_a",
+   "references": [
+    "https://raw.githubusercontent.com/rayenn-ar/pepper-videos/main/refs/001-1/G_debut.jpg"
+   ],
+   "graine": 7,
+   "texte": "Redraw the reference image as a frame of an animated feature film. Keep exactly the same pose, the same framing, the same face, the same two ears, the same scarf. Only the finish changes: real soft fur, richer light, finer background."
+  },
+  {
+   "nom": "scene_modele",
+   "references": [
+    "modele_a"
+   ],
+   "graine": 7,
+   "texte": "Move the kitten of the reference image into a new scene: he stands at the foot of an old white lighthouse at night, on wet cobblestones, a warm lantern on the stone wall beside him, cold moonlight behind, a calm sea and light mist far away. Full body, facing the viewer, curious look."
+  },
+  {
    "nom": "p1_debut",
    "references": [
     "scene_modele"
@@ -19,19 +35,9 @@
   {
    "nom": "p2_debut",
    "references": [
-    "modele_a"
-   ],
-   "graine": 5,
-   "refaire": true,
-   "texte": "New shot of the same place at night: the same kitten runs along the wet cobblestone quay from left to right, seen from the side, full body, one foot in the air, arms swinging, red scarf flying behind him, fluffy striped tail raised, joyful determined face. The white lighthouse and the moon far behind him, warm lanterns along the quay, puddles with reflections. Dynamic low camera angle."
-  },
-  {
-   "nom": "p2_debut_b",
-   "references": [
     "scene_modele"
    ],
    "graine": 23,
-   "refaire": true,
    "texte": "New shot of the same place at night: the same kitten runs along the wet cobblestone quay from left to right, seen from the side, full body, one foot in the air, arms swinging, red scarf flying behind him, fluffy striped tail raised, joyful determined face. The white lighthouse and the moon far behind him, warm lanterns along the quay, puddles with reflections. Dynamic low camera angle."
   },
   {
@@ -48,8 +54,7 @@
     "p3_debut"
    ],
    "graine": 12,
-   "texte": "Same close-up, same camera, same light, same two ears. Only the face changed: a big delighted smile, mouth open with only a small pink tongue visible, no teeth at all, eyebrows up, eyes shining.",
-   "refaire": true
+   "texte": "Same close-up, same camera, same light, same two ears. Only the face changed: a big delighted smile, mouth open with only a small pink tongue visible, no teeth at all, eyebrows up, eyes shining."
   }
  ],
  "clips": [

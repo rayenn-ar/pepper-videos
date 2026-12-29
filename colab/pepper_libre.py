@@ -8,6 +8,7 @@ propre processus : quand elle finit, toute la mémoire est rendue.
   python pepper_libre.py installer            une fois par session (moteur, sans les modèles)
   python pepper_libre.py images  plan.json    les images de début et de fin
   python pepper_libre.py clips   plan.json    un clip par plan, reprend là où il s'est arrêté
+  python pepper_libre.py finir   plan.json    agrandit en 1080x1920 et met bout à bout
 """
 import gc
 import json
@@ -266,6 +267,63 @@ def ecrire_clip(im, ips, chemin):
     os.replace(tmp, chemin)
 
 
+def finir(plan):
+    """Agrandit chaque clip en 1080x1920 (Real-ESRGAN, licence BSD), puis les met bout à bout."""
+    import numpy as np
+    import torch
+    from spandrel import ModelLoader
+    poids = os.path.join(RACINE, "realesr-general-x4v3.pth")
+    if not os.path.exists(poids):
+        urllib.request.urlretrieve("https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/"
+                                   "realesr-general-x4v3.pth", poids)
+    ou = "cuda" if torch.cuda.is_available() else "cpu"
+    modele = ModelLoader(device=ou).load_from_file(poids).model.eval()
+    modele = modele.half() if ou == "cuda" else modele
+    LF, HF = plan.get("final", [1080, 1920])
+    faits = []
+    for c in plan["clips"]:
+        src, but = f"{SORTIE}/{c['nom']}.mp4", f"{SORTIE}/{c['nom']}_hd.mp4"
+        if not os.path.exists(src):
+            continue
+        faits.append(but)
+        if os.path.exists(but) and os.path.getmtime(but) > os.path.getmtime(src):
+            continue
+        t0 = time.time()
+        l, h = map(int, subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries",
+                                                 "stream=width,height", "-of", "csv=p=0", src]).decode().split(",")[:2])
+        k = max(LF / l, HF / h)
+        L2, H2 = round(l * k), round(h * k)
+        lit = subprocess.Popen(["ffmpeg", "-v", "error", "-i", src, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                               stdout=subprocess.PIPE)
+        ecrit = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s",
+                                  f"{LF}x{HF}", "-r", "32", "-i", "-", "-c:v", "libx264", "-crf", "16", "-preset",
+                                  "medium", "-pix_fmt", "yuv420p", "-r", "30", "-movflags", "+faststart",
+                                  but + ".tmp.mp4"], stdin=subprocess.PIPE)
+        with torch.inference_mode():
+            while True:
+                b = lit.stdout.read(l * h * 3)
+                if len(b) < l * h * 3:
+                    break
+                x = torch.from_numpy(np.frombuffer(b, "uint8").reshape(h, l, 3).copy()).to(ou)
+                x = (x.half() if ou == "cuda" else x.float()).permute(2, 0, 1)[None] / 255
+                y = modele(x).float()
+                y = torch.nn.functional.interpolate(y, (H2, L2), mode="bicubic", antialias=True).clamp(0, 1)[0]
+                y = y[:, (H2 - HF) // 2:(H2 - HF) // 2 + HF, (L2 - LF) // 2:(L2 - LF) // 2 + LF]
+                ecrit.stdin.write((y * 255).round().byte().permute(1, 2, 0).cpu().numpy().tobytes())
+        ecrit.stdin.close()
+        if ecrit.wait() or lit.wait():
+            raise SystemExit(f"{c['nom']} : agrandissement raté")
+        os.replace(but + ".tmp.mp4", but)
+        print(f"HD {c['nom']} : {time.time()-t0:.0f} s", flush=True)
+    if len(faits) > 1:
+        liste = os.path.join(RACINE, "liste.txt")
+        with open(liste, "w") as f:
+            f.writelines(f"file '{x}'\n" for x in faits)
+        cmd("ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", liste, "-c", "copy",
+            f"{SORTIE}/bout_a_bout.mp4")
+        print("Bout à bout :", f"{SORTIE}/bout_a_bout.mp4")
+
+
 def planche(noms, chemin, par_clip=6, haut=420):
     """Une seule image pour juger : les images fixes, ou des instants réguliers d'un clip."""
     import io
@@ -300,4 +358,4 @@ if __name__ == "__main__":
     else:
         with open(sys.argv[2], encoding="utf-8") as fic:
             p = json.load(fic)
-        {"images": images, "clips": clips}[quoi](p)
+        {"images": images, "clips": clips, "finir": finir}[quoi](p)
