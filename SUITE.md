@@ -12,7 +12,7 @@ Lire ensuite : `agents/00-chef.md` (l'agent père), `agents/ORCHESTRE.md` (qui f
 `python3 scripts/relais.py` le dit pour chaque vidéo, et refuse un passage quand une pièce manque. C'est la seule vérité pour l'état d'une vidéo ; ne pas l'écrire ailleurs. L'état d'une histoire est dans la feuille privée.
 
 ## Où on en est (29/12/2026)
-- **001-1** : envoyée en privé le 29/12/2026 (https://youtu.be/d5jXWgghYFg). Attend que Rayen regarde, écoute le son et dise « ey ». Une ancienne version de 39 s (YKPj4S00M-o) est aussi en privé sur la chaîne : ne pas la confondre.
+- **001-1** : publiée le 29/12/2026 sur YouTube (d5jXWgghYFg) et Instagram (reel DhizxuHMm00). Première vidéo publique de la chaîne. L'ancienne version de 39 s (YKPj4S00M-o) reste en privé.
 - **001-2** : 10 images et leur plan sont dans `refs/001-2/`. Il faut 6 clips : ouvrir le Chrome de Rayen quand il dit « clips ».
 - **001-3** : 9 images de départ et leur plan sont dans `refs/001-3/`. Même chose : clips quand il dit « clips ».
 - **Histoires 101, 102, 103** : acceptées par l'agent 3 le 29/12/2026, « À faire ».
@@ -29,8 +29,8 @@ Le chef ne fait rien de cette liste sans « oui » écrit ici, avec la date et s
 Texte accepté par l'agent 3 le 29/12/2026, 5 min 20 ; `a_faire`, au tour de l'agent 4. Un chapitre monté en essai, avec les images du moteur. Fabrication dans `yt_shorts/1 - Histoires longues`.
 
 ## Reste à régler avec Rayen
-1. Short 001-1 : regarder, écouter, « ey » ou ce qui ne va pas.
+1. Dire « clips », Chrome ouvert, après 10:00 : clips de 001-2 puis de 001-3.
 2. Vidéo longue : style validé le 29/12/2026. Fabriquer les 5 autres chapitres : le texte est accepté.
 3. Hugging Face : 5 clips Wan par jour au moins, par son Chrome. Le connecteur Hugging Face de Claude lit le site mais ne lance pas de clip.
-4. Instagram : @peppermysteryhill est prêt (photo, nom, bio, compte Creator). Reste à le relier dans Windsor. Les 49 anciennes publications : Rayen a dit « ey » pour l'archive le 29/12/2026, mais le site web d'Instagram n'offre que « Supprimer » ; il les archive lui-même depuis son téléphone. Ne jamais prendre « Supprimer » à la place. TikTok : pas commencé.
+4. Instagram : @peppermysteryhill est prêt (photo, nom, bio, compte Creator). Le relier dans Windsor permettrait de publier sans son Chrome ; en attendant, voir la fiche 8. Les 49 anciennes publications : Rayen a dit « ey » pour l'archive le 29/12/2026, mais le site web d'Instagram n'offre que « Supprimer » ; il les archive lui-même depuis son téléphone. Ne jamais prendre « Supprimer » à la place. TikTok : pas commencé.
 5. Google Flow : usage commercial de l'offre gratuite « non confirmé » (agent 10, jeudi).

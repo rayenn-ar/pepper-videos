@@ -1,7 +1,7 @@
 {
  "parties": {
   "001-1": {
-   "etat": "privee",
+   "etat": "publiee",
    "youtube": "d5jXWgghYFg",
    "ancienne_version_3D": "YKPj4S00M-o (privee)",
    "refaire_le_mp4": "python3 scripts/monter.py scenes/001-1-30s.montage.json clips/001-1 sortie.mp4 (environ 2 minutes)",
@@ -18,12 +18,14 @@
     "2026-12-29 agent 6 : a_juger",
     "2026-12-29 agent 3 : jugee_bonne",
     "2026-12-29 agent 7 : emballee",
-    "2026-12-29 agent 8 : privee"
+    "2026-12-29 agent 8 : privee",
+    "2026-12-29 agent 8 : publiee"
    ],
    "ey": {
     "date": "2026-12-29",
     "mots": "la 7otto public w nebdaw tw nhabto sur you tube w insta"
-   }
+   },
+   "instagram": "DhizxuHMm00"
   },
   "001-2": {
    "etat": "images_pretes",

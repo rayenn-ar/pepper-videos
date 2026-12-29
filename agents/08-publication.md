@@ -19,6 +19,11 @@ Il n'envoie rien, même en privé, tant que `SUITE.md` (« Accords de Rayen ») 
 
 ## Instagram
 Compte **@peppermysteryhill** (« Pepper's Mystery Hill »), transformé en compte Creator le 29/12/2026. Il s'ouvre dans la deuxième fenêtre Chrome de Rayen, celle de Pepper ; ne jamais toucher aux autres profils du même compte Meta.
-- Rien ne part tant que Rayen n'a pas relié ce compte dans Windsor (`get_connectors` doit montrer `instagram`).
+- Deux chemins. Windsor, si `get_connectors` montre `instagram` : `instagram_create_video_post` avec l'adresse du mp4 et `is_ai_generated` true. Sinon, par le Chrome de Pepper, quand Rayen est là :
+  1. `bash scripts/leger.sh video.mp4 leger.mp4` : le navigateur n'accepte que 3,8 Mo.
+  2. Barre de gauche, « Publication », donner le fichier au champ caché de la fenêtre, format **9:16**.
+  3. Couverture : faire glisser le cadre sur un visage de Pepper, sans sous-titre.
+  4. Légende : le titre puis la description de `emballage/ID.json`, sans `#shorts`. Allumer « mention IA ». Vérifier que « Partager sur Facebook » est **éteint** : c'est le profil personnel de Rayen.
+  5. « Partager », attendre « Votre reel a été partagé », rouvrir le reel pour vérifier, écrire le lien dans la feuille.
 - Instagram n'a pas de mode privé : une vidéo y va seulement quand elle est déjà publique sur YouTube, et que le « ey » de Rayen dit aussi Instagram pour cette vidéo.
 - Les 49 anciennes publications : il les archive depuis son téléphone, le site web ne sait que supprimer. Ne jamais supprimer.

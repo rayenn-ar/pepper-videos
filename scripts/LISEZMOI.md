@@ -13,6 +13,7 @@
 | `voix.py`, `voix30.py`, `poser.py`, `voix.json` | 6 | la voix |
 | `son.py`, `fredon.py` | 6 | bruitages, musique, la berceuse |
 | `monter.py` | 6 et 3 | le mp4, à partir de `scenes/` |
+| `leger.sh` | 8 | la version de moins de 3,8 Mo pour Instagram par le navigateur |
 | `envoi.sh` | 8 | mettre le mp4 à une adresse que YouTube peut lire |
 
 **Ancienne méthode, rendu 3D complet : ne plus s'en servir** (le skill `pepper-shorts` les cite encore) : `rendu.sh`, `assembler.sh`, `apercu.sh`, `controle.py`, `depot.sh`, `plan_laine.py`, `plan_phare.py`.
