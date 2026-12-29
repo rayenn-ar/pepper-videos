@@ -30,11 +30,11 @@
   },
   {
    "duree": 1.25,
-   "src": "clip3.mp4",
+   "src": "moteur_course.mp4",
    "de": 0.0,
    "a": 1.25,
-   "secours": "../refs/001-1/C_debut.jpg",
-   "note": "il court, à vitesse réelle ; coupé avant la porte"
+   "secours": "../refs/001-1/M7_course.jpg",
+   "note": "il court, oreille pliée visible de dos (scenes/001-1-bouts.html, 8 à 9,25 s)"
   },
   {
    "duree": 2.95,

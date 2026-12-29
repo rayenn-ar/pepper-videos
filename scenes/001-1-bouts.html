@@ -13,18 +13,21 @@ const wrap=(o,t,per=3.3)=>{const x=((t+o)%per);return x>=0&&x<.16?Math.sin(x/.16
 const rim=new T.DirectionalLight('#a9c0ff',1.3);S.add(rim,rim.target);
 
 const HG=P.head.children[0].children[0].geometry,H0=HG.attributes.position.array.slice(),oreille=e=>{const A=HG.attributes.position;for(let i=0;i<A.count;i++){const x=H0[i*3],y=H0[i*3+1],k=e*ss(x,.20,.50)*ss(y,.22,.50);A.setXY(i,x+k*.045,y+k*.060)}A.needsUpdate=true};
-// Premier et dernier plans du Short 001-1. 0 a 2,8 : Pepper arrive, la camera monte vers le phare eteint. 4 a 6,2 : sa propre oreille pliee fremit comme celle de l'ombre, il la regarde.
+// Trois plans du Short 001-1. 0 a 2,7 : Pepper arrive, la camera recule et monte vers le phare eteint. 8 a 9,27 : il court vers la porte. 4 a 6,2 : sa propre oreille pliee fremit comme celle de l'ombre, il la regarde.
 window.draw=t=>{uT.value=t;const p={wind:.55};let cp,cl_,fov,px,pz,fo,ap,I=0,fog=.026;
  sh.visible=false;sw.visible=false;w.leaf.visible=true;w.leaf.rotation.y=0;w.inside.visible=true;w.doorGlow.intensity=0;w.win.emissiveIntensity=0;w.fire.visible=t<3;ff.intensity=0;
- if(t<3.2){const a=ss(t,0,1.05),k=ss(t,.55,2.75);px=-.30;pz=lerp(18.0,17.0,a);p.walk=t*9;p.wa=1-ss(t,.85,1.1);p.hx=lerp(.02,-.30,ss(t,.9,1.6));p.hz=.06*ss(t,1.2,1.9);p.sq=.05*bump(t,1.02,.08);p.wide=1;
-  cp=V(lerp(-.15,.42,k),lerp(1.25,.62,k),lerp(21.0,22.0,ss(t,0,2.8)));cl_=V(lerp(-.30,.05,k),lerp(1.15,4.35,k),lerp(17,0,k));fov=lerp(40,52,k);
-  ff.position.set(px-1.3,2.1,pz+2.4);ff.intensity=.8;fo=lerp(3.6,19,ss(t,1.1,2.1));ap=.45;
+ if(t<3.2){const a=ss(t,0,1.0),k=ss(t,.35,2.6);px=-.75;pz=lerp(18.0,17.0,a);p.walk=t*9;p.wa=(1-ss(t,.8,1.05));p.hx=lerp(.02,-.22,ss(t,.9,1.5));p.sq=.05*bump(t,.97,.08);p.wide=1;
+  // finit sur le cadre exact de refs/001-1/A_debut.jpg, ou commence le clip de la lampe
+  cp=V(lerp(-.55,.726,k),lerp(1.30,.562,k),lerp(20.9,23.31,k));cl_=V(lerp(-.62,.05,k),lerp(1.10,4.04,k),lerp(17,0,k));fov=lerp(40,50,k);
+  fo=lerp(3.4,20,ss(t,.9,1.9));ap=lerp(.45,.35,k);
+ }else if(t>7.9){const u=t-8;pz=9.6-3.9*u;px=-.10+.10*Math.sin(u*2);p.walk=u*17;p.wa=1;p.lean=.10;p.wind=1.0;p.hx=-.10;p.hz=.05*Math.sin(u*17);p.aL=[-.5,0,.2];p.aR=[-.5,0,-.2];
+  cp=V(px-.42+.25*u,1.25,pz+3.5-.25*u);cl_=V(px*.6+.04,1.22,pz-2.5);fov=43;fo=3.6;ap=.35;w.doorGlow.intensity=.4;ff.position.set(px-1.4,2.2,pz+2.2);ff.intensity=.8;
  }else{const u=t-4,k=u/2.2,h=ss(u,.35,.95);px=0;pz=6;w.leaf.visible=false;w.inside.visible=false;fog=.016;
   cp=V(lerp(-.10,-.06,k),lerp(1.20,1.24,k),lerp(2.30,2.72,k));cl_=V(lerp(-.09,-.08,k),lerp(1.14,1.22,k),6);fov=37;
   p.wide=1;p.brow=1;p.mouth=.55*ss(u,.15,.35)*(1-.35*ss(u,1.5,1.9));p.look=[.62*ss(u,.62,.85)*(1-ss(u,1.42,1.6)),.62*ss(u,.62,.85)*(1-ss(u,1.42,1.6))+.08];p.hz=-.10*h;p.aL=[-.9*ss(u,.15,.45),0,.05];p.aR=[-.9*ss(u,.15,.45),0,-.05];oreille(bump(u,.42,.06)+bump(u,.76,.06));p.sq=.05*bump(u,.1,.08);p.wind=.3;p.blink=.9*Math.max(0,1-Math.abs(u-1.48)/.08);
   ff.position.set(-.5,1.5,4.1);ff.intensity=2.2;fo=2.9;ap=.4;I=.4}
  P.position.set(px,hgt(px,pz),pz);P.rotation.y=Math.PI;P.pose(p,t);w.lamp(I,V(15,4,-6));
- w.moon.position.set(px+9,13,pz-6);w.moon.target.position.set(px,0,pz);w.key.position.set(cp.x-3,cp.y+3,cp.z+.5);w.key.target.position.copy(P.position);w.key.intensity=t<3.2?.45:.8;
+ w.moon.position.set(px+9,13,pz-6);w.moon.target.position.set(px,0,pz);w.key.position.set(cp.x-3,cp.y+3,cp.z+.5);w.key.target.position.copy(P.position);w.key.intensity=t<3.2?.35:t>7.9?.6:.8;
  {const d=P.position.clone().sub(cp).setY(0).normalize();rim.position.copy(P.position).addScaledVector(d,5).add(V(-3*d.z,3,3*d.x));rim.target.position.copy(P.position)}
  cam.fov=fov;cam.position.copy(cp).add(V(.012*Math.sin(t*1.3),.012*Math.sin(t*1.7+1),0));cam.lookAt(cl_);cam.updateProjectionMatrix();cam.updateMatrixWorld();
  F.render(fo,{ap,fog,fy:-.6,ex:1.55});return r.domElement.toDataURL('image/jpeg',.95)}

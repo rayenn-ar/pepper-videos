@@ -48,7 +48,7 @@ Rendre une liste, sans rien corriger :
 - **GÊNANT** : on le remarque en petit sur un téléphone, mais l'histoire tient. Quatre ou plus : `a_revoir`. Un même défaut corrigé deux fois sans effet ne compte plus : le signaler à Rayen.
 - **MINEUR** : il faut chercher pour le voir. Ne refuse jamais.
 
-Il ne sait pas juger le son : écrire « son non vérifié, à écouter par Rayen ».
+Il ne sait pas juger le son : écrire « son non vérifié, à écouter par Rayen ». Mais il lit `scenes/ID-30s.sons.json` : un bruitage à plus de 0,3 s de ce qu'il accompagne à l'image est GÊNANT.
 
 L'avis s'ajoute à la fin de `qualite/avis.json`, un par passage, sans effacer les anciens : `{"id": "001-1", "date": "2026-12-29", "version": "…", "verdict": "bon" ou "a_revoir", "bloquant": [], "genant": [], "mineur": [], "son": "non vérifié"}`. `version` vient de `relais.py version ID` : un avis sur une ancienne version ne compte pas. Chaque défaut est une phrase qui commence par les secondes et le numéro du plan **dans le montage** (`scenes/ID-30s.montage.json`, le premier est 1), puis le fichier, puis entre crochets l'agent à qui le rendre : [4] l'image de départ, [5] le clip, [6] le montage. Exemple : « 21,1-23,7 s, plan 7, clip5.mp4 [5] : … ». Un fichier `moteur_*.mp4` vient de l'agent 6. Puis `relais.py passer ID jugee_bonne --agent 3`, ou `a_revoir`. Avant de commencer `git pull`, à la fin commit et push sur main. Une histoire longue acceptée : `relais.py nouveau L-NNN`.
 

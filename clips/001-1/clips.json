@@ -24,11 +24,7 @@
    "plan": 3,
    "fichier": "clip3.mp4",
    "outil": "google-flow",
-   "garder": [
-    0.0,
-    1.25
-   ],
-   "note": "après 1,8 s la porte s'ouvre et Pepper change"
+   "note": "refusé le 29/12/2026 : il court à quatre pattes, avec deux oreilles droites"
   },
   {
    "plan": 4,
@@ -87,6 +83,16 @@
     2.2
    ],
    "note": "scenes/001-1-bouts.html ; moteur_debut.mp4 = avant que la lampe se rallume"
+  },
+  {
+   "plan": 3,
+   "fichier": "moteur_course.mp4",
+   "outil": "moteur",
+   "garder": [
+    0,
+    1.25
+   ],
+   "note": "scenes/001-1-bouts.html"
   }
  ]
 }
