@@ -54,9 +54,10 @@ Un seul thème par jour, 15 appels web au plus. Le domaine change par semaines, 
 
 ## Essais automatiques
 L'orchestrateur essaie ce que l'agent propose, sans attendre Rayen, dans ces limites :
-- 2 clips d'essai par jour au plus, avec les images de `refs/001-1/` et le même prompt pour comparer deux outils.
+- Le quota Hugging Face revient 24 h après sa première utilisation : un essai le soir enlève des clips du lendemain matin. Si `scripts/relais.py` montre une vidéo `images_pretes`, aucun essai sur Hugging Face, écrire « en attente d'essai ».
+- Sinon, 1 clip d'essai par jour au plus, avec les images de `refs/001-1/` et le même prompt pour comparer deux outils.
 - Seulement avec du gratuit. **Jamais** les crédits OpenArt ou vidIQ, ni les crédits Google Flow de Rayen, ni le quota Hugging Face prévu pour les clips du jour.
-- Dans l'ordre : connecteur Hugging Face s'il est relié (image donnée par son adresse `https://raw.githubusercontent.com/rayenn-ar/pepper-videos/main/refs/...`), sinon le Chrome de Rayen s'il est ouvert. Sinon, écrire « en attente d'essai » et passer au jour suivant.
+- Dans le Chrome de Rayen s'il est ouvert (le connecteur Hugging Face de Claude ne lance pas de clip). Sinon, écrire « en attente d'essai » et passer au jour suivant.
 - Quota fini, compte demandé, vérification « humain » ou paiement : s'arrêter et le noter. Ne pas chercher à passer autrement.
 - Juger sur 16 images réparties : visage, oreille pliée, yeux, écharpe, décor, mouvement. Un clip bon fait passer l'outil à `teste`. `valide` seulement après le « ey » de Rayen.
 

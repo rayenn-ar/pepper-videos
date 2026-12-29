@@ -1,0 +1,83 @@
+{
+ "_quoi": "Ce que l'agent 4 rend à l'agent 5. Durées indicatives : l'agent 6 les cale sur la voix.",
+ "format": "9:16",
+ "faites_avec": "scenes/001-2.html, secondes 1.6 5 9.7 14.4 16.4 20.4 26.6 29.2 35.2 40.6",
+ "plans": [
+  {
+   "n": 1,
+   "image": "1.jpg",
+   "duree": 3.2,
+   "mouvement": "nous",
+   "attention": "travelling lent vers le haut des marches"
+  },
+  {
+   "n": 2,
+   "image": "2.jpg",
+   "duree": 2.6,
+   "mouvement": "nous",
+   "attention": "vu d'en haut, légère rotation et zoom avant"
+  },
+  {
+   "n": 3,
+   "image": "3.jpg",
+   "duree": 3.8,
+   "mouvement": "clip",
+   "prompt": "Night, outside the lighthouse. The plush kitten with one folded ear stands with a little yellow bird sitting on his head and a small green turtle with round glasses holding a lantern. The bird shakes its feathers and looks left and right. The turtle blinks and lifts the lantern a little. The kitten looks up at the bird, then forward again. The lantern light flickers. Gentle wind in the grass. Very slow camera push-in. One continuous shot, 3D animated feature film look, no text, nobody speaks.",
+   "attention": "trois personnages à garder identiques : couper dès que l'un change"
+  },
+  {
+   "n": 4,
+   "image": "4.jpg",
+   "duree": 2.4,
+   "mouvement": "nous",
+   "attention": "les traces mouillées, travelling lent"
+  },
+  {
+   "n": 5,
+   "image": "5.jpg",
+   "duree": 3.4,
+   "mouvement": "clip",
+   "prompt": "Inside a stone tower at night. The small green turtle with round golden glasses slowly lowers her foot onto the stone step, right next to a big wet paw print. She looks down at it, surprised. The lantern light flickers on the stone. The paw prints do not move. Very slow camera push-in. One continuous shot, 3D animated feature film look, no text, nobody speaks.",
+   "attention": "les empreintes ne doivent pas bouger"
+  },
+  {
+   "n": 6,
+   "image": "6.jpg",
+   "duree": 4.2,
+   "mouvement": "clip",
+   "prompt": "Inside a stone tower at night. The plush kitten with one folded ear and a red knitted scarf slowly puts his paw on the stone step next to a bigger wet paw print, and looks at it carefully. His folded ear stays folded. The little yellow bird on his head leans forward to look. The paw prints do not move. Very slow camera push-in. One continuous shot, 3D animated feature film look, no text, nobody speaks.",
+   "attention": "sa patte plus petite que l'empreinte : c'est l'idée du plan"
+  },
+  {
+   "n": 7,
+   "image": "7.jpg",
+   "duree": 2.8,
+   "mouvement": "clip",
+   "prompt": "Night, inside a stone tower by a moonlit window. A thin line of white smoke rises and curls from a candle on the window sill. The plush kitten leans in slowly and looks at the candle. Stars twinkle outside. Very slow camera push-in. One continuous shot, 3D animated feature film look, no text, nobody speaks.",
+   "attention": "la fumée doit bouger, rien d'autre d'important"
+  },
+  {
+   "n": 8,
+   "image": "8.jpg",
+   "duree": 2.8,
+   "mouvement": "clip",
+   "prompt": "Inside a stone tower at night, on spiral stairs. The kitten with the little yellow bird on his head and the green turtle with round glasses all slowly look up at the same time, listening. A soft warm light from above moves on the wall. Nobody else appears. Very slow camera push-in. One continuous shot, 3D animated feature film look, no text, nobody speaks.",
+   "attention": "personne ne doit apparaître"
+  },
+  {
+   "n": 9,
+   "image": "9.jpg",
+   "duree": 3.0,
+   "mouvement": "clip",
+   "prompt": "Close-up inside a stone tower. The plush kitten with a red knitted scarf stands still and listens. His big amber eyes stay wide open and shine a little more. He tilts his head slightly. Soft warm light moves gently on his face. Very slow camera push-in. One continuous shot, 3D animated feature film look, no text, nobody speaks.",
+   "attention": "yeux ouverts jusqu'au bout"
+  },
+  {
+   "n": 10,
+   "image": "10.jpg",
+   "duree": 1.8,
+   "mouvement": "nous",
+   "attention": "l'ombre sur le mur, léger balancement de la lumière"
+  }
+ ]
+}

@@ -93,7 +93,7 @@
    "verifie_le": "2026-12-29",
    "notes": "29/12/2026, 15:10 à 15:25 : 5 clips avec le compte, 4 gardés. Pepper reste le même, oreille pliée comprise : meilleur que Flow là-dessus. Comment faire : page huggingface.co (pas hf.space), copier l'image dans le presse-papiers depuis la page, cliquer l'icône « coller », régler la durée avec le curseur, télécharger tout de suite. Le connecteur Hugging Face de Claude lit le site mais refuse de lancer un Space (« gradio=none »). 29/12/2026 : compte créé, 5 minutes de carte par jour, donc 4 clips de 5 s à 6 pas (calcul, pas encore mesuré avec le compte). Dans la page huggingface.co, l'application est dans un cadre où Claude ne peut pas déposer l'image ; l'adresse directe hf.space accepte l'image mais ne semble pas compter sur le compte (non confirmé). Le connecteur Hugging Face doit régler les deux. Quota mesuré le 29/12/2026 sans compte : il restait 28 s après 2 clips de 3,5 s, et plus rien avant 24 h. Sans compte, compter 2 clips par jour. Essayé le 29/12/2026 depuis le Chrome de Rayen, SANS compte : 2 clips de 3,5 s à 6 pas, environ 50 s d'attente chacun, 480x832. Essai 1 (B_debut, lumière, patte, surprise) : bon, visage et oreille pliée gardés. Essai 2 (E_debut, écharpe) : un voile gris couvre les yeux pendant environ 0,6 s. Leçon : éviter « il baisse les yeux » et « il cligne » en gros plan ; un geste simple et une expression marchent mieux. Vu en ligne (Running on Zero) le 29/12/2026 ; interface pas encore affichée à ce moment. Code lu dans une copie du 25/12. Estimation : 4 clips de 5 s à 6 pas (réglage par défaut), 5 à 4 pas ; en clips de 4 s, 5 à 6 pas ou 7 à 4 pas. Un Short de 30 s découpé en 7 plans de 4 s tient donc tout juste en un jour, sans essai raté. Qualité sur Pepper : pas encore testée. L'image 1080x1920 est très légèrement rognée en haut et en bas. Appel sans clé : la page agents.md dit qu'il échoue. En local, Wan 14B demande au moins 80 Go de mémoire de carte en version complète.",
    "groupe": "hf-zerogpu",
-   "cout_clip": 71
+   "cout_clip": 60
   },
   {
    "id": "ltx25-officiel-hf",
@@ -112,7 +112,7 @@
    "resolution": "832x1472, 24 images/s",
    "vertical": true,
    "qui_lance": "les deux",
-   "a_faire_une_fois": "Compte gratuit créé par Rayen le 29/12/2026. Reste : brancher le connecteur Hugging Face dans Claude (un clic, il se connecte lui-même). Aucune clé à créer.",
+   "a_faire_une_fois": "Compte de Rayen créé et connecté dans son Chrome le 29/12/2026. Plus rien à faire.",
    "etat": "a_tester",
    "rang": 2,
    "sources": [
@@ -145,7 +145,7 @@
    "resolution": "480x832 environ, 16 images/s",
    "vertical": true,
    "qui_lance": "les deux",
-   "a_faire_une_fois": "Compte gratuit créé par Rayen le 29/12/2026. Reste : brancher le connecteur Hugging Face dans Claude (un clic, il se connecte lui-même). Aucune clé à créer.",
+   "a_faire_une_fois": "Compte de Rayen créé et connecté dans son Chrome le 29/12/2026. Plus rien à faire.",
    "etat": "a_tester",
    "rang": 3,
    "sources": [
@@ -177,7 +177,7 @@
    "resolution": "1024x1536 (format 2:3), 24 images/s",
    "vertical": true,
    "qui_lance": "les deux",
-   "a_faire_une_fois": "Compte gratuit créé par Rayen le 29/12/2026. Reste : brancher le connecteur Hugging Face dans Claude (un clic, il se connecte lui-même). Aucune clé à créer.",
+   "a_faire_une_fois": "Compte de Rayen créé et connecté dans son Chrome le 29/12/2026. Plus rien à faire.",
    "etat": "a_tester",
    "rang": 4,
    "sources": [
@@ -209,7 +209,7 @@
    "resolution": "480x832, 16 images/s, ou 32 et plus avec RIFE intégré",
    "vertical": true,
    "qui_lance": "les deux",
-   "a_faire_une_fois": "Compte gratuit créé par Rayen le 29/12/2026. Reste : brancher le connecteur Hugging Face dans Claude (un clic, il se connecte lui-même). Aucune clé à créer.",
+   "a_faire_une_fois": "Compte de Rayen créé et connecté dans son Chrome le 29/12/2026. Plus rien à faire.",
    "etat": "a_tester",
    "rang": 5,
    "sources": [

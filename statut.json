@@ -13,9 +13,16 @@
    ]
   },
   "001-2": {
-   "etat": "a_faire",
+   "etat": "images_pretes",
    "youtube": null,
-   "ancienne_version_3D": "branche envoi-2, a ne pas envoyer"
+   "ancienne_version_3D": "branche envoi-2, a ne pas envoyer",
+   "trace": [
+    "2026-12-29 agent 4 : images_pretes"
+   ]
+  },
+  "001-3": {
+   "etat": "a_faire",
+   "youtube": null
   }
  },
  "dernier_envoi": "2026-12-28",
