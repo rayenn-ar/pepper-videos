@@ -3,14 +3,20 @@
  "police": "Baloo 2 ExtraBold",
  "plans": [
   {
-   "duree": 4.2,
-   "src": "clip1b.mp4",
+   "duree": 2.7,
+   "src": "moteur_debut.mp4",
    "de": 0.0,
+   "a": 2.7,
+   "secours": "../refs/001-1/M0_phare_eteint.jpg",
+   "note": "Pepper arrive, la caméra monte vers le phare éteint (scenes/001-1-bouts.html, 0 à 2,7 s)"
+  },
+  {
+   "duree": 1.5,
+   "src": "clip1b.mp4",
+   "de": 2.7,
    "a": 4.2,
    "secours": "../refs/001-1/A_debut.jpg",
-   "note": "phare éteint jusqu'à « it woke up » (scripts/plan_phare.py)",
-   "zoom_fin": 1.07,
-   "y": 0.35
+   "note": "la lampe se rallume (scripts/plan_phare.py)"
   },
   {
    "duree": 4.3,
@@ -84,12 +90,11 @@
   },
   {
    "duree": 2.2,
-   "src": "clip8.mp4",
-   "de": 0.95,
-   "a": 2.6,
-   "secours": "../refs/001-1/G_debut.jpg",
-   "y": 0.3,
-   "note": "Pepper surpris, oreille pliée visible ; avant 0,95 s il cligne mal"
+   "src": "moteur_fin.mp4",
+   "de": 0.0,
+   "a": 2.2,
+   "secours": "../refs/001-1/M6_sa_propre_oreille.jpg",
+   "note": "sa propre oreille pliée frémit comme celle de l'ombre (scenes/001-1-bouts.html, 4 à 6,2 s)"
   }
  ],
  "textes": [

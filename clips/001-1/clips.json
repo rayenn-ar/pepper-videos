@@ -56,10 +56,7 @@
    "plan": 7,
    "fichier": "clip8.mp4",
    "outil": "wan22-rapide-hf",
-   "garder": [
-    0.95,
-    2.6
-   ]
+   "note": "refusé le 29/12/2026 : la patte devient réaliste après 1,9 s, il cligne mal avant 0,95 s"
   },
   {
    "plan": 5,
@@ -80,6 +77,16 @@
     2.6
    ],
    "note": "scenes/001-1-porte.html ; aussi moteur_porte1 (porte fermée), 3 (ombre) et 4 (oreille)"
+  },
+  {
+   "plan": 7,
+   "fichier": "moteur_fin.mp4",
+   "outil": "moteur",
+   "garder": [
+    0,
+    2.2
+   ],
+   "note": "scenes/001-1-bouts.html ; moteur_debut.mp4 = avant que la lampe se rallume"
   }
  ]
 }

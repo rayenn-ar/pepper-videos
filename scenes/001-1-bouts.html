@@ -1,0 +1,32 @@
+<body style="margin:0;background:#000"><script type="module">
+import {T,cl,ss,lerp,uT,world,hgt,woolT,mesh,rnd} from './lib.js';import {pepper} from './cast.js';import {film,studioEnv} from './film.js';
+const W=+(new URLSearchParams(location.search).get('w')||1080),H=W*16/9,r=new T.WebGLRenderer({antialias:false,preserveDrawingBuffer:true});r.setSize(W,H);r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;document.body.append(r.domElement);
+const S=new T.Scene(),cam=new T.PerspectiveCamera(40,W/H,.05,400),w=world(S);S.environment=studioEnv(r);S.environmentIntensity=.62;const F=film(r,S,cam,W,H,1);
+const P=pepper();S.add(P);
+const sh=pepper();const uE={value:0},noir=(rim)=>new T.ShaderMaterial({uniforms:{uE},vertexShader:`varying vec3 n;varying vec3 wq;uniform float uE;void main(){n=normalize((modelMatrix*vec4(normal,0.)).xyz/vec3(1.05,1.05,.05));vec3 p=position;${rim==2?'float k=smoothstep(.20,.50,p.x)*smoothstep(.22,.50,p.y);p.x+=uE*k*.045;p.y+=uE*k*.060;':''}wq=(modelMatrix*vec4(p,1.)).xyz;gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}`,fragmentShader:`varying vec3 n;varying vec3 wq;void main(){float g=exp(-dot((wq.xy-vec2(0.,1.75))*vec2(1.2,.8),(wq.xy-vec2(0.,1.75))*vec2(1.2,.8))*1.3);gl_FragColor=vec4(vec3(.012,.006,.012)+vec3(.060,.024,.008)*g,1.);}`}),N0=noir(0),N1=noir(1),N2=noir(2);
+{sh.traverse(o=>{if(o.isMesh){const f=o.material.isMeshStandardMaterial&&o.material.vertexColors;o.material=f?N1:N0;o.castShadow=false}});sh.head.children.forEach((c,i)=>{if(i==0)c.traverse(o=>{if(o.isMesh)o.material=N2});else c.visible=false})}sh.scale.setScalar(1.05);w.door.add(sh);sh.position.set(0,.03,.52);sh.scale.z=.3;
+const wt=woolT.clone();wt.repeat.set(2,2);wt.needsUpdate=true;const sw=mesh(new T.BoxGeometry(.42,.035,.34,10,1,8),new T.MeshStandardMaterial({map:wt,bumpMap:wt,bumpScale:2,roughness:.95}));{const p=sw.geometry.attributes.position;for(let i=0;i<p.count;i++)p.setY(i,p.getY(i)+.02*Math.sin(p.getX(i)*14)+.015*Math.cos(p.getZ(i)*17));sw.geometry.computeVertexNormals()}S.add(sw);
+const ff=new T.PointLight('#ffd9a0',0,6,1.5);S.add(ff);
+const V=(x,y,z)=>new T.Vector3(x,y,z),mix=(a,b,k)=>a.clone().lerp(b,k);
+const bump=(t,a,d=.45)=>ss(t,a,a+.07)*(1-ss(t,a+d,a+d+.3));
+const wrap=(o,t,per=3.3)=>{const x=((t+o)%per);return x>=0&&x<.16?Math.sin(x/.16*Math.PI):0};
+const rim=new T.DirectionalLight('#a9c0ff',1.3);S.add(rim,rim.target);
+
+const HG=P.head.children[0].children[0].geometry,H0=HG.attributes.position.array.slice(),oreille=e=>{const A=HG.attributes.position;for(let i=0;i<A.count;i++){const x=H0[i*3],y=H0[i*3+1],k=e*ss(x,.20,.50)*ss(y,.22,.50);A.setXY(i,x+k*.045,y+k*.060)}A.needsUpdate=true};
+// Premier et dernier plans du Short 001-1. 0 a 2,8 : Pepper arrive, la camera monte vers le phare eteint. 4 a 6,2 : sa propre oreille pliee fremit comme celle de l'ombre, il la regarde.
+window.draw=t=>{uT.value=t;const p={wind:.55};let cp,cl_,fov,px,pz,fo,ap,I=0,fog=.026;
+ sh.visible=false;sw.visible=false;w.leaf.visible=true;w.leaf.rotation.y=0;w.inside.visible=true;w.doorGlow.intensity=0;w.win.emissiveIntensity=0;w.fire.visible=t<3;ff.intensity=0;
+ if(t<3.2){const a=ss(t,0,1.05),k=ss(t,.55,2.75);px=-.30;pz=lerp(18.0,17.0,a);p.walk=t*9;p.wa=1-ss(t,.85,1.1);p.hx=lerp(.02,-.30,ss(t,.9,1.6));p.hz=.06*ss(t,1.2,1.9);p.sq=.05*bump(t,1.02,.08);p.wide=1;
+  cp=V(lerp(-.15,.42,k),lerp(1.25,.62,k),lerp(21.0,22.0,ss(t,0,2.8)));cl_=V(lerp(-.30,.05,k),lerp(1.15,4.35,k),lerp(17,0,k));fov=lerp(40,52,k);
+  ff.position.set(px-1.3,2.1,pz+2.4);ff.intensity=.8;fo=lerp(3.6,19,ss(t,1.1,2.1));ap=.45;
+ }else{const u=t-4,k=u/2.2,h=ss(u,.35,.95);px=0;pz=6;w.leaf.visible=false;w.inside.visible=false;fog=.016;
+  cp=V(lerp(-.10,-.06,k),lerp(1.20,1.24,k),lerp(2.30,2.72,k));cl_=V(lerp(-.09,-.08,k),lerp(1.14,1.22,k),6);fov=37;
+  p.wide=1;p.brow=1;p.mouth=.55*ss(u,.15,.35)*(1-.35*ss(u,1.5,1.9));p.look=[.62*ss(u,.62,.85)*(1-ss(u,1.42,1.6)),.62*ss(u,.62,.85)*(1-ss(u,1.42,1.6))+.08];p.hz=-.10*h;p.aL=[-.9*ss(u,.15,.45),0,.05];p.aR=[-.9*ss(u,.15,.45),0,-.05];oreille(bump(u,.42,.06)+bump(u,.76,.06));p.sq=.05*bump(u,.1,.08);p.wind=.3;p.blink=.9*Math.max(0,1-Math.abs(u-1.48)/.08);
+  ff.position.set(-.5,1.5,4.1);ff.intensity=2.2;fo=2.9;ap=.4;I=.4}
+ P.position.set(px,hgt(px,pz),pz);P.rotation.y=Math.PI;P.pose(p,t);w.lamp(I,V(15,4,-6));
+ w.moon.position.set(px+9,13,pz-6);w.moon.target.position.set(px,0,pz);w.key.position.set(cp.x-3,cp.y+3,cp.z+.5);w.key.target.position.copy(P.position);w.key.intensity=t<3.2?.45:.8;
+ {const d=P.position.clone().sub(cp).setY(0).normalize();rim.position.copy(P.position).addScaledVector(d,5).add(V(-3*d.z,3,3*d.x));rim.target.position.copy(P.position)}
+ cam.fov=fov;cam.position.copy(cp).add(V(.012*Math.sin(t*1.3),.012*Math.sin(t*1.7+1),0));cam.lookAt(cl_);cam.updateProjectionMatrix();cam.updateMatrixWorld();
+ F.render(fo,{ap,fog,fy:-.6,ex:1.55});return r.domElement.toDataURL('image/jpeg',.95)}
+window.ready=1;
+</script>

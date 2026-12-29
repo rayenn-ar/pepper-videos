@@ -19,16 +19,16 @@ window.draw=t=>{uT.value=t;const p={wind:.35,blink:wrap(-.5,t)};let cp,cl_,fov,p
  w.fire.visible=false;w.inside.visible=true;w.leaf.visible=true;w.win.emissiveIntensity=0;sh.visible=false;sw.visible=false;ff.intensity=0;P.visible=true;
  if(t<3.2){const k=ss(t,0,2.95);px=.14;pz=2.98;y=.265;ry=Math.PI-.14;
   const push=Math.max(0,Math.sin((t-.05)*8.2))*(t>.05)*(t<1.55),st=ss(t,1.65,2.1);w.leaf.rotation.y=-.024*push;w.leaf.position.z=.62-.016*push;
-  const br=lerp(-2.0,-1.75,st)-.14*push;p.aL=[br,0,.12];p.aR=[br,0,-.12];p.lean=.04+.07*push+.03*st;p.hx=-.06+.07*push+.02*st;p.hz=.05*Math.sin(t*3+.5)*(1-st)+.13*st;p.hy=.12*st;p.sq=.035*push;
+  const br=lerp(-2.0,-1.75,st)-.14*push;p.aL=[br,0,.12];p.aR=[br,0,-.12];p.lean=.02+.20*push+.03*st;p.hx=-.10+.16*push+.06*st;p.hy=.10*st;w.inside.visible=false;p.hz=.05*Math.sin(t*3+.5)*(1-st)+.13*st;p.sq=.07*push;
   cp=V(lerp(-.70,-.50,k),lerp(1.98,1.86,k),lerp(7.9,7.1,k));cl_=V(.04,1.42,2.6);fov=35;w.doorGlow.intensity=0;ff.position.set(-1.6,2.2,5.6);ff.intensity=1.1;
  }else if(t<6.8){const u=t-2,k=ss(u,2,4.7);o=ss(u,2.25,4.65);px=.70;pz=lerp(3.75,4.15,ss(u,2.8,3.3));
-  w.leaf.position.z=.62;w.leaf.rotation.y=-1.72*o;p.walk=(u-2.8)*9;p.wa=.6*ss(u,2.8,2.9)*(1-ss(u,3.2,3.35));p.aL=[-.5*o,0,.22];p.aR=[-.5*o,0,-.22];p.sq=.05*bump(u,2.7,.1);p.hx=-.06;p.hz=.05*o;ry=Math.PI+.12;
+  w.leaf.position.z=lerp(.62,.86,ss(o,0,.10));w.leaf.rotation.y=-1.72*o;w.doorGlow.position.z=lerp(.15,1.35,ss(o,.55,.95));p.walk=(u-2.8)*9;p.wa=.6*ss(u,2.8,2.9)*(1-ss(u,3.2,3.35));p.aL=[-.5*o,0,.22];p.aR=[-.5*o,0,-.22];p.sq=.05*bump(u,2.7,.1);p.hx=-.06;p.hz=.05*o;ry=Math.PI+.12;
   cp=V(.10,lerp(2.10,2.12,k),lerp(10.6,10.2,k));cl_=V(.13,1.42,2);fov=33;w.doorGlow.intensity=.5+3.8*o;w.win.emissiveIntensity=1.4*o;ff.position.set(-1.8,2.4,6.2);ff.intensity=.7;
  }else if(t<9.3){const k=ss(t,7,9.4);o=1;px=.70;pz=4.15;ry=Math.PI+.12;p.aL=[-.5,0,.22];p.aR=[-.5,0,-.22];p.hx=-.06;p.hz=.05+.07*ss(t,8.3,8.8);p.wide=1;
   cp=V(.10,lerp(2.12,2.14,k),lerp(10.2,9.8,k));cl_=V(.13,1.42,2);fov=33;
  }else{const k=ss(t,9.4,11.4);o=1;P.visible=false;px=.70;pz=4.15;cp=V(lerp(.02,.08,k),lerp(1.80,1.88,k),lerp(6.6,5.9,k));cl_=V(lerp(.04,.10,k),lerp(1.74,1.82,k),2.3);fov=30}
- if(t>=7){const u=t-2;w.leaf.position.z=.62;w.leaf.rotation.y=-1.72;w.doorGlow.intensity=4.3+.3*Math.sin(t*5);w.win.emissiveIntensity=1.4;ff.position.set(-1.8,2.4,6.2);ff.intensity=.7;
-  sh.visible=true;const c=ss(u,4.95,6.3);sh.position.set(lerp(-1.0,-.08,c),.03,.52);const tw=bump(u,6.75,.06)+bump(u,8.0,.06)+.8*bump(u,8.32,.06);
+ if(t>=7){const u=t-2;w.leaf.position.z=.86;w.doorGlow.position.z=1.35;w.leaf.rotation.y=-1.72;w.doorGlow.intensity=4.3+.3*Math.sin(t*5);w.win.emissiveIntensity=1.4;ff.position.set(-1.8,2.4,6.2);ff.intensity=.7;
+  sh.visible=true;const c=ss(u,4.7,6.35);sh.position.set(lerp(-1.75,-.08,c),.03,.52);const tw=bump(u,6.75,.06)+bump(u,8.0,.06)+.8*bump(u,8.32,.06);
   sh.pose({walk:t*7,wa:.9*(1-ss(u,6.0,6.4)),hz:-.04+.14*ss(u,8.65,9.15)+.03*tw,aL:[0,0,.2],aR:[0,0,-.2],wind:.1},t);sh.scale.z=.05;uE.value=tw}
  if(y===undefined)y=pz<3.62?.10:lerp(.10,hgt(px,pz),ss(pz,3.62,3.8));P.position.set(px,y,pz);P.rotation.y=ry;P.pose(p,t);w.lamp(I,to);
  w.moon.position.set(px+9,13,pz-6);w.moon.target.position.set(px,0,pz);w.key.position.set(cp.x-3,cp.y+3,cp.z+.5);w.key.target.position.copy(P.position);w.key.intensity=t<3.2?.75:.5;
