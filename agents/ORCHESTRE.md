@@ -64,7 +64,7 @@ Programme de 08:40 : lundi, mercredi, samedi = une série en Shorts étudiée en
 
 ## Les numéros et l'ordre
 001 à 100 : les cent premières histoires en Shorts, dans l'ordre. À partir de 101 : l'onglet `Search Stories`. L-001 et suivantes : les longues. Une partie s'écrit 001-2.
-Garder deux Shorts d'avance avec leurs images prêtes, pas plus. Jours 1 à 6 : les parties d'une histoire. Jour 7 : une vidéo longue si elle est prête, sinon la partie suivante.
+Garder deux Shorts d'avance avec leurs images prêtes, pas plus. Si Rayen n'a pas ouvert Chrome de la journée, l'atelier ne fabrique pas de clip à sa place : il lui rappelle ce qui attend. Jours 1 à 6 : les parties d'une histoire. Jour 7 : une vidéo longue si elle est prête, sinon la partie suivante.
 
 ## Règles pour tous
 - Rien ne devient public sans le « ey » de Rayen pour cette vidéo précise.
