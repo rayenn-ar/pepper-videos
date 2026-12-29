@@ -18,5 +18,6 @@
 - `notes`.
 
 ## Choix du jour
+Le protocole complet (quand appeler quoi, et que faire quand la liste ne suffit pas) : `outils/PROTOCOLE.md`.
 `python3 scripts/outil_du_jour.py 5` dit avec quoi faire 5 clips aujourd'hui, en tenant compte de ce qui a déjà été utilisé.
 `python3 scripts/outil_du_jour.py --note ID 3` note que 3 clips ont été faits avec cet outil.

@@ -21,6 +21,8 @@ Lire ensuite : `METHODE.md`, `agents/ORCHESTRE.md`, `statut.json`. Répondre en 
 2. Hugging Face : compte et connecteur, puis vérifier que la tâche de 20:36 y a accès.
 3. TikTok et Instagram : à relier dans Windsor.
 4. Son programme de 11 agents : 3 existent (le 3, qualité, reste à programmer), 8 à définir avec lui.
+   - Bascule des outils câblée le 29/12 (`outils/PROTOCOLE.md`) : reste à la faire appliquer par l'agent qui fabrique.
+   - MiniMax H3 par vidIQ est le seul outil `valide`, mais son usage commercial est « non confirmé » : à régler avant de monétiser.
 5. Qui fait quoi chaque jour, et à quelle heure.
 
 Tâches programmées actives : Search Stories 08:40, agent outils 20:36, rapport du vendredi 19:11.

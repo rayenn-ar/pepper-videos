@@ -60,6 +60,9 @@ L'orchestrateur essaie ce que l'agent propose, sans attendre Rayen, dans ces lim
 - Quota fini, compte demandé, vérification « humain » ou paiement : s'arrêter et le noter. Ne pas chercher à passer autrement.
 - Juger sur 16 images réparties : visage, oreille pliée, yeux, écharpe, décor, mouvement. Un clip bon fait passer l'outil à `teste`. `valide` seulement après le « ey » de Rayen.
 
+## Le basculement en cours de fabrication
+L'agent 1 tient la liste ; il ne fabrique pas. C'est l'agent qui fait les clips qui bascule, en suivant `outils/PROTOCOLE.md` : demander au script, noter chaque clip, marquer `--panne` dès qu'un outil refuse, puis relancer le script pour les clips qui restent. L'agent 1 lit ensuite `outils/journal.md` et corrige quotas et classement.
+
 ## Journal
 Une ligne par jour dans `outils/journal.md`, la plus récente en haut : date, ce qui a été cherché, ce qui a été essayé, résultat. Garder 60 lignes. Si rien n'a changé, l'écrire et s'arrêter là.
 
@@ -69,4 +72,5 @@ Une ligne par jour dans `outils/journal.md`, la plus récente en haut : date, ce
 - 29/12/2026 : les Spaces s'ouvrent directement sur `https://PROPRIETAIRE-ESPACE.hf.space`, où l'orchestrateur peut envoyer l'image, écrire le prompt et lancer depuis Chrome. Le fichier obtenu doit être téléchargé par Rayen : la machine de Claude n'atteint pas ce site.
 - 29/12/2026 : juger un clip sur 16 images réparties, pas sur l'aperçu : le défaut des yeux ne se voyait qu'au milieu.
 - 29/12/2026 : un message d'erreur de quota est une mesure (« 150s requested vs. 28s left »). Le noter dans la fiche à la place de l'estimation.
+- 29/12/2026 : un quota noté dans une fiche ne sert à rien si personne n'appelle `--note` et `--panne` pendant la fabrication. Le classement se vérifie à l'usage, pas à la lecture.
 - 29/12/2026 : l'oreille pliée de Pepper est un indice de l'histoire. Tout outil doit être jugé d'abord là-dessus : reste-t-elle pliée jusqu'à la fin du clip ?

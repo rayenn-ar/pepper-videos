@@ -9,6 +9,7 @@ Règle : chaque Short dure 30 secondes.
 2. Mouvement : un générateur vidéo IA à partir de cette image (mode « Frames » / start frame). Pilote : MiniMax H3 par vidIQ, 480p, plans de 4 s. Gratuit et quotidien, à confirmer sur le premier clip : Google Flow, Veo 3.1 Lite, 8 s, 9:16, x1, 5 clips par jour. Page à copier : `packs/001-1/`.
 3. Voix placée à la seconde : `scripts/voix30.py` (les textes sont dans le skill, jamais dans ce dépôt public). Sons : `scripts/son.py` avec `scenes/001-1-30s.sons.json`. Sous-titres anglais courts, blancs, mot fort en jaune, à 70 % de la hauteur.
 4. Montage : un plan toutes les 4 s environ, son des clips coupé.
+5. Choix de l'outil et bascule quand un crédit est fini : `outils/PROTOCOLE.md`. Jamais choisir l'outil à la main.
 
 Ce qui a échoué : donner des images « de référence » avec un décor derrière le personnage. L'IA recopie ce décor (porte déjà ouverte au mauvais moment). Toujours partir de l'image exacte du plan.
 Prompt : un seul plan continu, une action, l'émotion du visage, le vent, un lent travelling avant, « No text, nobody speaks ».

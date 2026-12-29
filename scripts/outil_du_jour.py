@@ -2,6 +2,7 @@
 """outil_du_jour.py N            : avec quels outils faire N clips aujourd'hui, du meilleur au dernier secours.
 outil_du_jour.py --note ID N     : note que N clips ont été faits aujourd'hui avec l'outil ID.
 outil_du_jour.py --panne ID      : met l'outil de côté pour aujourd'hui (crédit fini, site fermé).
+À appeler avant chaque clip et après chaque clip : protocole dans outils/PROTOCOLE.md.
 Lit outils/outils.json, écrit outils/usage.json (un compteur par jour, 30 jours gardés)."""
 import sys, os, json, datetime
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'outils')
@@ -36,6 +37,7 @@ def main(a):
     choix = sorted((o for o in outils.values() if o['etat'] in ordre and o['id'] not in jour['panne']),
                    key=lambda o: (ordre[o['etat']], 99 if o.get('rang') is None else o['rang']))
     reste = besoin
+    pris = []
     # plusieurs outils peuvent partager le même quota (un seul compte Hugging Face) : on compte ensemble
     budget = {g: v['budget'] - sum(n * (outils[i].get('cout_clip') or 0) for i, n in jour['faits'].items()
                                    if i in outils and outils[i].get('groupe') == g) for g, v in groupes.items()}
@@ -53,12 +55,30 @@ def main(a):
             budget[g] -= n * o['cout_clip']
         if n:
             print(f"{n} clip(s)  {o['nom']}  [{o['etat']}]  lancé par : {o.get('qui_lance', '?')}")
+            pris.append((o, n))
             reste -= n
     if reste > 0:
         print(f"Il manque {reste} clip(s). À essayer ensuite :")
         for o in sorted((o for o in outils.values() if o['etat'] == 'a_tester'), key=lambda o: 99 if o.get('rang') is None else o['rang'])[:3]:
             print(f"   {o['nom']}  (à préparer : {o.get('a_faire_une_fois') or 'rien'})")
+        print(plan_de_secours(pris))
     return 1 if reste > 0 else 0
+
+
+def plan_de_secours(pris, duree=30.):
+    """Que faire quand la liste du jour ne couvre pas les clips demandes.
+    Regle ecrite dans outils/PROTOCOLE.md : on regroupe en plans plus longs tant que
+    chaque plan tient dans la duree maximale d'un outil disponible, et jamais moins
+    de 4 plans pour 30 s. Sinon on reporte : on ne baisse pas la qualite."""
+    dispo = sum(n for _, n in pris)
+    if dispo <= 0:
+        return 'PLAN C : aucun clip possible aujourd\'hui. Reporter. Ne rien fabriquer a moitie.'
+    long_max = max((o.get('duree_max_s') or 0) for o, _ in pris)
+    if dispo >= 4 and long_max and duree / dispo <= long_max:
+        return (f'PLAN B : faire le Short en {dispo} plans de {duree / dispo:.1f} s '
+                f'(un outil disponible va jusqu\'a {long_max:g} s). Prevenir l\'agent qualite : moins de plans.')
+    return (f'PLAN C : {dispo} clip(s) seulement, pas assez pour un Short tenable. Reporter a demain '
+            f'et noter dans outils/journal.md quel quota a manque.')
 
 
 if __name__ == '__main__':
