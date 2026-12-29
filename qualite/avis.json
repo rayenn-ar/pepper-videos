@@ -23,5 +23,28 @@
    "4,53 s, plan 2 : une image fantôme (deux visages superposés) ; ensuite le bout de l'écharpe perd ses mailles."
   ],
   "son": "non vérifié, à écouter par Rayen"
+ },
+ {
+  "id": "001-1",
+  "date": "2026-12-29",
+  "version": "38a81296f5",
+  "verdict": "a_revoir",
+  "bloquant": [],
+  "genant": [
+   "0,0-2,7 s, plan 1, clip1b.mp4 [6] : toujours là. Le léger zoom ajouté ne se sent pas : c'est l'un des passages où l'image bouge le moins de toute la vidéo, sombre, Pepper flou et de dos. La lampe ne s'allume qu'à 2,73 s.",
+   "21,7-22,33 s, plan 7, moteur_porte2.mp4 [6] : nouveau. Une boule de feu orange grandit sur la face avant de la porte, collée à la joue de Pepper, puis disparaît d'une image à l'autre (22,33 à 22,37 s). La lumière de l'intérieur traverse le bois. Se remarque en petit, juste au moment où la porte s'ouvre.",
+   "23,67-23,70 s, coupe des plans 7 et 8, moteur_porte2.mp4 et moteur_porte3.mp4 [6] : nouveau. Même cadrage des deux côtés, la porte est vide, et une image plus tard l'ombre occupe déjà un quart de l'ouverture ; elle ne glisse qu'ensuite. Elle surgit au lieu d'entrer.",
+   "29,0-30,0 s, plan 10, clip8.mp4 [6] : nouveau, dans la partie du clip gardée en plus. La patte devient une patte réaliste à coussinets noirs et griffes, à l'envers, alors que Pepper a une moufle blanche partout ailleurs ; puis elle saute de la hanche à la joue en trois images, avec un fantôme (29,73 à 29,80 s). C'est la dernière image que l'enfant voit."
+  ],
+  "mineur": [
+   "0,4-3,3 s, plan 1, clip1b.mp4 et 8,8-9,75 s, plan 3, clip3.mp4 [5] : toujours là. Pepper de dos a deux oreilles droites. Moins grave qu'avant : l'oreille pliée est maintenant juste et bien visible de dos aux plans 4, 7 et 8. Au plan 3 l'oreille droite raccourcit et une touffe pousse.",
+   "4,53 s, plan 2, clip2.mp4 [5] : toujours là. Une image fantôme, deux visages superposés.",
+   "9,75-12,7 s, plan 4, moteur_porte1.mp4 [6] : les deux poussées se lisent à peine, la tête s'enfonce un peu et les pattes sont cachées. Une fente claire apparaît à droite entre la porte et l'arche.",
+   "12,7-16,9 s, plan 5, clip6.mp4 [6] : toujours là. Laine raide comme une planche, arrêtée de 13,5 à 13,9 s, immobile après 15,3 s ; du ciel et de l'herbe entre la porte et le mur.",
+   "16,9-21,1 s, plan 6, moteur_laine.mp4 [6] : les poils de la patte traversent la laine en points blancs.",
+   "21,6-22,6 s, plan 7, moteur_porte2.mp4 [6] : le coin en haut à gauche de la porte passe à travers la pierre de l'arche.",
+   "28,5-30,0 s, plan 10, clip8.mp4 [6] : le zoom sort le bout de l'oreille pliée du cadre pendant « like his »."
+  ],
+  "son": "non vérifié, à écouter par Rayen"
  }
 ]
