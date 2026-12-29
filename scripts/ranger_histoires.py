@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""ranger_histoires.py histoires.json DOSSIER : vérifie des histoires et les range, un sous-dossier par histoire complète.
+"""ranger_histoires.py histoires.json DOSSIER [PREMIER] : vérifie des histoires et les range, un sous-dossier par histoire complète.
 Entrée : liste de {date, titre, idee, pourquoi, sources[], personnages, parties[{titre, description, action, voix}]}, voix en anglais, 30 s par partie.
 Ou bien les lignes de la feuille « Search Stories » (liste de listes, mêmes colonnes que COLONNES) : tout le dossier est refait à partir de la feuille.
 Sortie : DOSSIER/NNN - Titre/idee.txt et Short N - Titre/{text.txt, plan.txt, subtitles.srt}, et à côté DOSSIER.tableau.json (lignes à ajouter à la feuille).
+PREMIER = numéro de la première histoire : 101 pour l'onglet « Search Stories », les 100 premières ayant déjà leur numéro.
 Refuse et explique si une partie dépasse 31 s, si un clip dépasse 8,5 s ou si un guillemet n'est pas fermé. Aucun accès réseau, aucun texte gardé dans le dépôt."""
 import sys, os, re, json, shutil, textwrap
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -85,7 +86,7 @@ def depuis_feuille(L):
     return list(H.values())
 
 
-def main(src, dst):
+def main(src, dst, premier=1):
     H, pb, lignes = json.load(open(src, encoding='utf8')), [], []
     if H and isinstance(H[0], list):
         H = depuis_feuille(H)
@@ -93,7 +94,7 @@ def main(src, dst):
     propre = lambda s: re.sub(r"[^\w\s.-]", '', s).strip()
     t = lambda x: f"{int(x) // 60}:{x % 60:04.1f}"
     vus = set()
-    for i, h in enumerate(H, 1):
+    for i, h in enumerate(H, int(premier)):
         base, N = f"{dst}/{i:03d} - {propre(h['titre'])}", len(h['parties'])
         if h['titre'].lower() in vus:
             pb.append(f"{h['titre']} : titre déjà utilisé")
@@ -133,6 +134,6 @@ def main(src, dst):
 
 
 if __name__ == '__main__':
-    if len(sys.argv) != 3:
+    if len(sys.argv) not in (3, 4):
         sys.exit(__doc__)
     sys.exit(main(*sys.argv[1:]))

@@ -28,6 +28,9 @@ Un agent possède **une sortie**. Personne d'autre ne l'écrit. Il ne juge jamai
 2 `Veille` → 11 écrit, état « À juger » → 3 juge → « À faire » (ou « À revoir », retour au 11) → 4 images → 5 clips → 6 montage → 3 juge la vidéo → 7 emballage → 8 envoi en privé → **« ey » de Rayen** → public → 9 chiffres → 3 leçons → 11 et 2.
 À côté : 1 fournit les outils au 5, 10 peut bloquer un outil, une source ou un envoi à tout moment.
 
+## Les numéros
+001 à 100 : les cent premières histoires en Shorts. À partir de 101 : celles de l'onglet `Search Stories`, dans l'ordre. L-001 et suivantes : les vidéos longues. Une partie s'écrit 001-2, un chapitre ne se publie pas seul.
+
 ## Les rendez-vous (heure de Tunis)
 Onze rôles, mais peu de tâches : une tâche peut jouer deux rôles à la suite, jamais fabriquer et juger.
 
