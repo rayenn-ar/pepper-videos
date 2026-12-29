@@ -64,3 +64,6 @@ Kalila wa Dimna d'abord, puis les Mille et Une Nuits pour enfants, Ésope, Grimm
 **Contes arabes longs** (Rayen, 29/12/2026, 23:42) : `6 - Contes arabes (longs)/ANN - Titre/`, un fichier par chapitre, 1 000 à 1 600 mots chacun (8 à 12 min), 30 min à 1 h ou plus au total. Les personnages changent selon l'histoire : ce sont ceux du conte, Pepper n'est pas obligatoire. Allonger une histoire = enrichir le **texte** (scènes, dialogues, gestes), jamais étirer le montage.
 
 Un conte long est complet avec, dans son dossier : `source et plan`, `personnages et lieux`, puis par chapitre le texte **et** `scenario` (plan par plan : phrase de repère, ce qu'on voit, cadrage, émotion, mouvement, son ; CLIP pour les moments forts).
+
+## Personnages (Rayen, 30/12/2026)
+**Pepper n'est pas obligatoire.** L'histoire choisit ses personnages, pas l'inverse. Pour chaque nouvelle histoire, se demander d'abord : qui la raconte le mieux ? Un vieux pêcheur, une gazelle, un robot, une petite fille : tout est permis si c'est notre dessin. Fiche avant la première image : allure, couleurs, un détail unique, caractère, voix. Garder Pepper seulement s'il sert l'histoire, ou dans les 100 histoires écrites pour lui. Jamais un personnage connu d'un studio.

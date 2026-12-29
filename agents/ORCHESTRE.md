@@ -35,7 +35,7 @@ L'**agent père** est le chef d'orchestre (agent 0) : il donne le travail, véri
 | --- | --- | --- | --- |
 | `a_faire` | 4 Images | `refs/ID/plan.json` et une image par plan | chaque image existe, chaque plan a son prompt |
 | `images_pretes` | 5 Clips, **avec le Chrome de Rayen** | `clips/ID/clips.json` : fichier et secondes à garder | chaque plan a son clip |
-| `clips_prets` | 6 Montage | `scenes/ID…montage.json`, son compris | tous les fichiers là, 30 s exactement |
+| `clips_prets` | 6 Montage | `scenes/ID…montage.json`, son compris | tous les fichiers là, 30 à 60 s |
 | `a_juger` | 3 Qualité | une ligne dans `qualite/avis.json` avec la version | l'avis porte sur cette version, sans BLOQUANT |
 | `a_revoir` | 6 ; il rend au 5 un clip fautif, au 4 une image de départ fautive | la correction | l'avis dit quoi corriger ; retour à `a_juger` |
 | `jugee_bonne` | 7 Emballage | `emballage/ID.json` | titre, numéro de partie, description |
@@ -66,3 +66,7 @@ Garder deux Shorts d'avance avec leurs images prêtes, pas plus. Si Rayen n'a pa
 - Dépôt public : aucun mot de passe, aucune clé, aucun texte ni titre d'histoire à venir. Une histoire se nomme par son identifiant.
 - Un fait non vérifié est écrit « non confirmé ».
 - Ce qui a été appris va dans la fiche de l'agent concerné, seulement si c'est vrai et utile.
+
+## Le passeport (Rayen, 30/12/2026)
+Chaque vidéo a un passeport : 12 étapes, un tampon par agent, avec la pièce et son empreinte. `python3 scripts/passeport.py`. Il refuse de sauter une étape, refuse que le fabricant juge, et casse le tampon si la pièce change après. Une vidéo ne s'appelle `PRET - ...` que si `passeport.py DOSSIER pret ID` répond PRET. Données et feuilles : en privé, dans `yt_shorts/0 - Suivi`, jamais ici.
+Les agents 0, 1 et 2 n'ont pas de tampon : ils servent toutes les vidéos à la fois (ordre, outils, idées).

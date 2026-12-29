@@ -38,3 +38,7 @@ Programme de l'éclaireur et de l'auteur : lundi, mercredi, samedi = une série 
 
 ## Le message de fin
 Court, en tunisien : ce qui est fini aujourd'hui, ce qui attend Rayen (une ou deux choses), ce qui bloque. Pas la liste des agents, sauf si l'un est en panne.
+
+## Le passeport (Rayen, 30/12/2026)
+Chaque vidéo a un passeport : 12 étapes, un tampon par agent, avec la pièce et son empreinte. `python3 scripts/passeport.py`. Il refuse de sauter une étape, refuse que le fabricant juge, et casse le tampon si la pièce change après. Une vidéo ne s'appelle `PRET - ...` que si `passeport.py DOSSIER pret ID` répond PRET. Données et feuilles : en privé, dans `yt_shorts/0 - Suivi`, jamais ici.
+Les agents 0, 1 et 2 n'ont pas de tampon : ils servent toutes les vidéos à la fois (ordre, outils, idées).

@@ -43,3 +43,8 @@ Texte accepté par l'agent 3 le 29/12/2026, 5 min 20 ; `a_faire`, au tour de l'a
 3. Hugging Face : 5 clips Wan par jour au moins, par son Chrome. Le connecteur Hugging Face de Claude lit le site mais ne lance pas de clip.
 4. Instagram : @peppermysteryhill est prêt (photo, nom, bio, compte Creator). Le relier dans Windsor permettrait de publier sans son Chrome ; en attendant, voir la fiche 8. Les 49 anciennes publications : Rayen a dit « ey » pour l'archive le 29/12/2026, mais le site web d'Instagram n'offre que « Supprimer » ; il les archive lui-même depuis son téléphone. Ne jamais prendre « Supprimer » à la place. TikTok : pas commencé.
 5. Google Flow : usage commercial de l'offre gratuite « non confirmé » (agent 10, jeudi).
+
+## Changé le 30/12/2026, 00:45
+- `relais.py` : un Short fait 30 à 60 s (avant : 30 exactement). 001-2, 001-3 et L-001 en pause : ne pas les faire avec l'ancien texte.
+- 101 à 104 se suivent par passeport, en privé sur le PC de Rayen (`0 - Suivi`), pas dans `statut.json`.
+- Pepper n'est pas obligatoire (fiches 2, 4, 11).

@@ -5,7 +5,7 @@
 > **Ensuite** : l'agent 11
 > **S'arrête** : 1 à 3 histoires trouvées, 15 appels web, 10 crédits vidIQ
 
-**Son travail en une phrase** : trouver sur YouTube, TikTok, Instagram et Facebook les histoires qui marchent, les **regarder en entier**, comprendre comment elles sont faites, et en tirer une **recette** que l'agent 11 transforme en histoire de Pepper.
+**Son travail en une phrase** : trouver sur YouTube, TikTok, Instagram et Facebook les histoires qui marchent, les **regarder en entier**, comprendre comment elles sont faites, et en tirer une **recette** que l'agent 11 transforme en histoire à nous (Pepper n'est pas obligatoire).
 
 Demandé par Rayen le 29/12/2026 : du contenu du même genre que ce qui marche, fait par nous. On reprend la construction, jamais la vidéo.
 
@@ -88,3 +88,6 @@ C'est la seule matière que l'on a le droit de reprendre telle quelle : l'histoi
 Une fois par semaine, proposer à l'agent 11 cinq contes anciens connus, courts ou longs : titre, recueil, siècle, lien vers une page qui le prouve, pourquoi un enfant resterait, ce qu'il faut adoucir. Vérifier que le texte est libre de droits. Il apporte la source, il n'écrit pas.
 
 Demande du 29/12/2026, 23:42 : chercher aussi les grands contes **arabes** célèbres (Mille et Une Nuits, Hayy ibn Yaqzan, Kalila wa Dimna…) qui donnent une histoire **longue**, 30 min à 1 h ou plus. Même vérification de la source.
+
+## Personnages (Rayen, 30/12/2026)
+**Pepper n'est pas obligatoire.** L'histoire choisit ses personnages, pas l'inverse. Pour chaque nouvelle histoire, se demander d'abord : qui la raconte le mieux ? Un vieux pêcheur, une gazelle, un robot, une petite fille : tout est permis si c'est notre dessin. Fiche avant la première image : allure, couleurs, un détail unique, caractère, voix. Garder Pepper seulement s'il sert l'histoire, ou dans les 100 histoires écrites pour lui. Jamais un personnage connu d'un studio.

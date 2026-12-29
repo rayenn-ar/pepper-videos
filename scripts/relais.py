@@ -107,8 +107,8 @@ def manque(S, i, but):
             if p.get('src') and not os.path.exists(f('clips', i, p['src'])):
                 P.append(f"clips/{i}/{p['src']}")
         t = sum(p['duree'] for p in M['plans'])
-        if not i.startswith('L-') and abs(t - 30) > .05:
-            P.append(f'30 s exactement (le montage en fait {t:.2f})')
+        if not i.startswith('L-') and not 29.95 <= t <= 60:
+            P.append(f'entre 30 et 60 s (le montage en fait {t:.2f})')
     if but == 'a_revoir' and d.get('etat') == 'a_juger':
         A = [a for a in lire('qualite/avis.json', []) if a['id'] == i and a.get('version') == version(i)]
         if not A or A[-1].get('verdict') != 'a_revoir' or not (A[-1].get('bloquant') or A[-1].get('genant')):
@@ -157,6 +157,10 @@ def montre(S, seul=None):
         e = V[i]['etat']
         if e not in ETATS:
             print(f'!! {i} : état inconnu « {e} »')
+            continue
+        if V[i].get('pause'):
+            if not seul:
+                print(f"{i:6} EN PAUSE : {V[i]['pause']}")
             continue
         n, quoi, suite, feuille, rayen = ETATS[e]
         vu.setdefault(e, []).append(i)
@@ -244,6 +248,8 @@ def main(a):
             sys.exit(f"REFUS : depuis « {d['etat']} », on va vers {' ou '.join(suite) or 'rien'}, pas vers « {but} ».")
         if n != tour:
             sys.exit(f"REFUS : c'est le tour de l'agent {tour} ({NOMS[tour]}), pas du {n}.")
+        if d.get('pause'):
+            sys.exit('REFUS, en pause : ' + d['pause'])
         P = manque(S, i, but)
         if P:
             sys.exit('REFUS, il manque :\n - ' + '\n - '.join(P))

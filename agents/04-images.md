@@ -24,3 +24,7 @@ Commencer par `python3 scripts/relais.py --agent 4`, finir par `relais.py passer
 - 9 à 12 plans pour 30 s, 2 à 4 s chacun, calés sur les phrases de la voix ; 5 ou 6 en `clip`, les autres en `nous`. Une émotion par plan. Un prompt décrit une seule action, simple et lente. Ne rien demander « après deux secondes » : l'IA le fait tout de suite.
 - Un objet qui doit sortir d'un endroit précis, une porte qui doit rester fermée, un détail qui compte pour l'histoire : `mouvement: nous`, avec une image de début et une image de fin.
 - Gros plan : pas de forte lumière sur le visage, pas d'yeux baissés, pas de clignement demandé.
+
+## Personnages (Rayen, 30/12/2026)
+**Pepper n'est pas obligatoire.** L'histoire choisit ses personnages, pas l'inverse. Pour chaque nouvelle histoire, se demander d'abord : qui la raconte le mieux ? Un vieux pêcheur, une gazelle, un robot, une petite fille : tout est permis si c'est notre dessin. Fiche avant la première image : allure, couleurs, un détail unique, caractère, voix. Garder Pepper seulement s'il sert l'histoire, ou dans les 100 histoires écrites pour lui. Jamais un personnage connu d'un studio.
+Dans le plan Colab : `"pepper": false` pour toute image sans lui, sinon sa description se mélange au nouveau personnage.
