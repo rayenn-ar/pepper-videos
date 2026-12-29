@@ -1,11 +1,17 @@
 # Agent 4 : Images de départ
 
+> **Reçoit** : une vidéo `a_faire`
+> **Rend** : `refs/ID/` : une image par plan et `plan.json`
+> **Ensuite** : l'agent 5
+> **S'arrête** : deux Shorts d'avance prêts
+
 **Sa seule sortie** : `refs/ID/` : une image par plan, et `plan.json` pour l'agent 5. Il n'anime rien et ne monte rien.
 
 Commencer par `python3 scripts/relais.py --agent 4`, finir par `relais.py passer ID images_pretes --agent 4`. Modèle : `refs/001-1/plan.json`. Pour chaque plan : `n`, `image`, `image_fin` s'il y en a une, `duree`, `mouvement` (`clip` = l'IA anime ; `nous` = image avec travelling ou petit script), `prompt`.
 
 - Reçoit une histoire « À faire » et sa liste de plans (`plan.txt`). Rend une image par plan, faite par notre moteur 3D (`moteur/`), donc gratuite et sans quota.
 - Short : 1080x1920. Vidéo longue : la même scène avec `W=1920,H=1080` ; les cadrages sont à refaire, pas à étirer. Essayé le 29/12/2026 : 8 images en moins de 2 minutes.
+- Dans une session neuve, installer le moteur d'abord : `bash scripts/preparer.sh /home/claude/pepper` puis `cp scenes/*.html /home/claude/pepper/` (20 secondes, essayé le 29/12/2026). Une image d'essai : `cd /home/claude/pepper && node cap.cjs "001-3.html?w=540" 8123 1` écrit `s_1.jpg`.
 - Lire `moteur/LISEZMOI.md` : ce qui existe déjà, et les gestes prêts.
 - Laisser vide la bande du sous-titre (de 66 à 76 % de la hauteur) et les 15 % du bas.
 - Une fonction `draw(n)` par vidéo, `n` = numéro du plan. Les dessins, objets et accessoires d'un plan ne traversent ni un mur ni une fenêtre : regarder chaque image en grand.
@@ -15,6 +21,6 @@ Commencer par `python3 scripts/relais.py --agent 4`, finir par `relais.py passer
 - Dépôt public : n'y pousser les images d'une histoire que lorsqu'on la fabrique.
 
 ## Écrire les prompts
-- 7 plans pour 30 s, calés sur les phrases de la voix. Un prompt décrit une seule action, simple et lente. Ne rien demander « après deux secondes » : l'IA le fait tout de suite.
+- 9 à 12 plans pour 30 s, 2 à 4 s chacun, calés sur les phrases de la voix ; 5 ou 6 en `clip`, les autres en `nous`. Une émotion par plan. Un prompt décrit une seule action, simple et lente. Ne rien demander « après deux secondes » : l'IA le fait tout de suite.
 - Un objet qui doit sortir d'un endroit précis, une porte qui doit rester fermée, un détail qui compte pour l'histoire : `mouvement: nous`, avec une image de début et une image de fin.
 - Gros plan : pas de forte lumière sur le visage, pas d'yeux baissés, pas de clignement demandé.

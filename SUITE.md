@@ -20,12 +20,10 @@ Lire ensuite : `agents/00-chef.md` (l'agent père), `agents/ORCHESTRE.md` (qui f
 
 ## Accords de Rayen
 Le chef ne fait rien de cette liste sans « oui » écrit ici, avec la date et ses mots.
-- Envoyer une vidéo jugée bonne sur YouTube **en privé** : pas encore.
+- Envoyer une vidéo jugée bonne sur YouTube **en privé** : oui, « ey », le 29/12/2026.
+- Allumer « Pepper : chef d'orchestre » tous les jours à 10:12 et éteindre les quatre anciennes tâches : oui, « ey », le 29/12/2026.
 - Lancer les clips dans son Chrome sans qu'il dise « clips » : pas encore.
 - Rendre une vidéo publique : jamais en général, seulement un « ey » par vidéo (`relais.py ey`).
-
-## La tâche du chef
-« Pepper : chef d'orchestre » n'est pas encore allumée : l'app demande le oui de Rayen. En attendant, les quatre anciennes tâches tournent (08:40, 09:17, 20:36, vendredi 19:11).
 
 ## Vidéo longue L-001
 Texte accepté par l'agent 3 le 29/12/2026, 5 min 20 ; `a_faire`, au tour de l'agent 4. Un chapitre monté en essai, avec les images du moteur. Fabrication dans `yt_shorts/1 - Histoires longues`.

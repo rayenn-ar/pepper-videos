@@ -1,13 +1,18 @@
 # Agent 1 : chercheur d'outils vidéo
 
+> **Reçoit** : `outils/journal.md`, le thème du jour
+> **Rend** : `outils/outils.json` et une ligne de journal
+> **Ensuite** : l'agent 5 s'en sert ; l'agent 10 vérifie les droits
+> **S'arrête** : 15 appels web, ou un compte ou un paiement demandé
+
 ## Mission
-Trouver, vérifier et classer les outils **open source** (et les endroits **gratuits** où les faire tourner) qui animent une image fixe en clip vidéo. Quand le crédit d'un outil est fini, l'orchestrateur doit pouvoir passer tout de suite au suivant de la liste.
+Trouver, vérifier et classer les outils **open source** (et les endroits **gratuits** où les faire tourner) qui animent une image fixe en clip vidéo. Quand le crédit d'un outil est fini, l'agent 5 doit pouvoir passer tout de suite au suivant de la liste.
 
 L'agent ne fabrique pas les Shorts et ne publie rien. Il rend une liste fiable. Mieux vaut trois outils vérifiés que vingt noms.
 
 ## Ce qu'il doit savoir du projet
 - Chaîne YouTube Shorts pour enfants, dessin animé 3D : Pepper, chaton gris bleu, une oreille pliée, yeux ambre, écharpe rouge en laine. Public Europe et Amérique, en anglais. Le but est de **gagner de l'argent** : la licence doit permettre l'usage commercial.
-- 600 Shorts de 30 secondes, 5 clips par Short, chaque clip de 4 à 8 secondes, format vertical 9:16.
+- 600 Shorts de 30 secondes, 5 ou 6 clips par Short, chaque clip de 4 à 8 secondes, format vertical 9:16.
 - Chaque clip **part d'une image fixe** 1080x1920 faite par notre moteur 3D (`refs/NNN-P/`). Il faut donc un modèle **image vers vidéo** qui garde exactement la première image : même visage, même décor. Première + dernière image est un plus.
 - La voix, la musique, les bruitages, les sous-titres et le montage sont déjà faits ici. Le son du clip est coupé : un modèle muet convient. Personne ne parle à l'image, donc pas besoin de synchronisation des lèvres.
 - Référence de qualité validée par Rayen : le Short pilote 001-1 (MiniMax H3, 480p agrandi en 1080x1920). Un outil doit faire **au moins aussi bien** : fourrure propre, visage stable, mouvement naturel.
@@ -53,7 +58,7 @@ Un seul thème par jour, 15 appels web au plus. Le domaine change par semaines, 
 | Dimanche | Bilan : classement, un seul changement proposé à Rayen |
 
 ## Essais automatiques
-L'orchestrateur essaie ce que l'agent propose, sans attendre Rayen, dans ces limites :
+L'agent 1 essaie lui-même ce qu'il propose, sans attendre Rayen, dans ces limites :
 - Le quota Hugging Face revient 24 h après sa première utilisation : un essai le soir enlève des clips du lendemain matin. Si `scripts/relais.py` montre une vidéo `images_pretes`, aucun essai sur Hugging Face, écrire « en attente d'essai ».
 - Sinon, 1 clip d'essai par jour au plus, avec les images de `refs/001-1/` et le même prompt pour comparer deux outils.
 - Seulement avec du gratuit. **Jamais** les crédits OpenArt ou vidIQ, ni les crédits Google Flow de Rayen, ni le quota Hugging Face prévu pour les clips du jour.
@@ -70,7 +75,7 @@ Une ligne par jour dans `outils/journal.md`, la plus récente en haut : date, ce
 ## Ce qui a été appris
 - 29/12/2026 : `outil_du_jour.py` compte ensemble les outils du même `groupe` (un seul quota Hugging Face). Donner `groupe` et `cout_clip` à chaque fiche concernée.
 - 29/12/2026 : lire la licence jusqu'au territoire. MiniMax H3 et HunyuanVideo en poids ouverts interdisent de montrer les vidéos en Europe, or c'est notre public.
-- 29/12/2026 : les Spaces s'ouvrent directement sur `https://PROPRIETAIRE-ESPACE.hf.space`, où l'orchestrateur peut envoyer l'image, écrire le prompt et lancer depuis Chrome. Le fichier obtenu doit être téléchargé par Rayen : la machine de Claude n'atteint pas ce site.
+- 29/12/2026 : les Spaces s'ouvrent directement sur `https://PROPRIETAIRE-ESPACE.hf.space`, où l'on peut envoyer l'image, écrire le prompt et lancer depuis le Chrome de Rayen. Le fichier obtenu se télécharge aussi par ce Chrome : la machine de Claude n'atteint pas ce site.
 - 29/12/2026 : juger un clip sur 16 images réparties, pas sur l'aperçu : le défaut des yeux ne se voyait qu'au milieu.
 - 29/12/2026 : un message d'erreur de quota est une mesure (« 150s requested vs. 28s left »). Le noter dans la fiche à la place de l'estimation.
 - 29/12/2026 : un quota noté dans une fiche ne sert à rien si personne n'appelle `--note` et `--panne` pendant la fabrication. Le classement se vérifie à l'usage, pas à la lecture.

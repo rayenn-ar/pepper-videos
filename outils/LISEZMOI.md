@@ -1,6 +1,6 @@
 # Base des outils vidéo
 
-`outils.json` est tenu par l'agent chercheur (`agents/01-chercheur-outils.md`). L'orchestrateur le lit pour choisir avec quoi faire les clips du jour.
+`outils.json` est tenu par l'agent chercheur (`agents/01-chercheur-outils.md`). L'agent 5 le lit pour choisir avec quoi faire les clips du jour.
 
 ## Champs d'une fiche
 - `id`, `nom` : l'outil tel qu'on l'utilise (modèle + endroit).

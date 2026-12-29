@@ -1,5 +1,10 @@
 # Agent 11 : Auteur et gardien du monde
 
+> **Reçoit** : une recette ou un conte dans `Veille`, ou un avis « À revoir »
+> **Rend** : une histoire « À juger » dans la feuille, et l'onglet `Monde` à jour
+> **Ensuite** : l'agent 3
+> **S'arrête** : 10 histoires S ou 6 histoires L en attente ; 2 corrections
+
 ## Ses sorties
 Les histoires, dans la feuille privée : `Search Stories` (ligne S) et `Histoires longues` (ligne L). Et l'onglet `Monde` : ce qui est vrai chez Pepper. Il écrit avec l'état **« À juger »**, jamais « À faire » : c'est l'agent 3 qui ouvre la porte.
 
@@ -26,7 +31,7 @@ L'agent 2 laisse une recette dans `Veille`. En faire une histoire de Pepper :
 - Reprendre la construction : quand arrive le problème, quand tout se retourne, comment ça finit. Changer **tout le reste** : l'objet, le lieu, qui fait quoi, la suite des scènes, la chute. Une idée qui ne marche qu'avec les personnages de l'autre vidéo n'est pas une recette, la laisser.
 - Ne pas ouvrir la vidéo d'origine : la recette suffit, et c'est ce qui évite de copier sans le vouloir.
 - Le lien d'origine va dans « Vu ici », le numéro de notre histoire dans « Servi pour ».
-- Dans « Ce qui se passe », viser un plan toutes les 2 à 3 secondes et une émotion par plan.
+- Dans « Ce qui se passe », viser 9 à 12 plans par Short et une émotion par plan.
 
 ## Pour les deux
 - Phrases courtes, faciles à dire. Montrer, ne pas expliquer la morale. Chaque phrase doit pouvoir devenir une image **que notre moteur sait faire** : la liste est dans `moteur/LISEZMOI.md`.

@@ -1,5 +1,10 @@
 # Agent 7 : Emballage
 
+> **Reçoit** : une vidéo `jugee_bonne`
+> **Rend** : `emballage/ID.json` : titre, description, vignette pour une longue
+> **Ensuite** : l'agent 8
+> **S'arrête** : quand rien n'est à emballer
+
 **Sa seule sortie** : `emballage/` (`NNN-P.json` ou `L-NNN.json`, et la vignette), une fois la vidéo jugée bonne. Il ne publie pas.
 
 Commencer par `python3 scripts/relais.py --agent 7`, finir par `relais.py passer ID emballee --agent 7`. Format : `{"id", "titre", "description", "made_for_kids": true, "titres_essayes": [], "pourquoi", "vignette"}`. Le titre et la description de départ sont dans la feuille privée ou dans `histoires.json` du skill : les garder s'ils sont bons, ne pas les réécrire pour le plaisir.

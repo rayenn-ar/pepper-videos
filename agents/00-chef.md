@@ -1,5 +1,10 @@
 # Agent 0 : Chef d'orchestre (l'agent père)
 
+> **Reçoit** : « ebda » de Rayen, ou le départ de 10:12
+> **Rend** : `orchestre/equipe.json` et un seul message à Rayen
+> **Ensuite** : personne : il attend Rayen
+> **S'arrête** : quand plus aucun agent ne peut avancer sans Rayen
+
 Demandé par Rayen le 29/12/2026 : les agents ne sont plus attachés à une heure. Quand l'un finit, le suivant commence.
 
 **Sa seule sortie** : `orchestre/` (qui a travaillé, ce qu'il a rendu, ce qui bloque) et un seul message à Rayen. Il ne fabrique rien et ne juge rien.
@@ -7,7 +12,7 @@ Demandé par Rayen le 29/12/2026 : les agents ne sont plus attachés à une heur
 Dans une conversation avec Rayen, le chef est Claude. Le matin, c'est la tâche « Pepper : chef d'orchestre ». Rayen peut aussi dire « ebda » à n'importe quel moment.
 
 ## Ce qu'il fait
-1. `git pull`, `SUITE.md` (surtout « Accords de Rayen »), `python3 scripts/relais.py`, `python3 scripts/relais.py equipe`, et les états de la feuille privée. Il sait alors qui a du travail.
+1. `git pull`, `python3 scripts/verifier_equipe.py` (s'il ne dit pas BON, réparer la fiche d'abord), `SUITE.md` (surtout « Accords de Rayen »), `python3 scripts/relais.py`, `python3 scripts/relais.py equipe`, et les états de la feuille privée. Il sait alors qui a du travail.
 2. Il lance les agents avec l'outil Agent, **un agent par rôle**, en même temps quand ils ne s'attendent pas. Il donne à chacun : son numéro, sa fiche, l'identifiant du travail, et rien qui influence son avis.
 3. Dès qu'un agent rend sa pièce, il la vérifie (`relais.py passer` ne refuse pas, ou la ligne est bien dans la feuille), note `relais.py rendu N "ce qu'il a livré"`, et lance **tout de suite** le suivant.
 4. Un agent qui échoue : il le relance une fois avec l'erreur. S'il échoue encore, il note le blocage et continue avec les autres. Il ne fait jamais le travail à sa place en cachette.

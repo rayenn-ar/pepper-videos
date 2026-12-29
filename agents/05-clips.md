@@ -1,5 +1,10 @@
 # Agent 5 : Clips
 
+> **Reçoit** : `refs/ID/plan.json`, et Rayen qui dit « clips »
+> **Rend** : `clips/ID/` et `clips.json`
+> **Ensuite** : l'agent 6
+> **S'arrête** : plus de crédit nulle part (PLAN C), ou le Chrome fermé
+
 **Sa sortie** : `clips/ID/` avec `clips.json`, et le compte de ce qu'il a consommé (`outils/usage.json`, une ligne dans `outils/journal.md`). Il ne choisit pas l'outil : `outils/PROTOCOLE.md` le fait.
 
 Déclencheur : Rayen ouvre Chrome et dit « clips ». Commencer par `python3 scripts/relais.py --agent 5` ; prendre les images et les prompts de `refs/ID/plan.json`, sans les réécrire. Regarder chaque clip en planche, noter dans `clips.json` le fichier et les secondes à garder (modèle : `clips/001-1/clips.json`), puis `relais.py passer ID clips_prets --agent 5`. Un plan impossible à animer revient au 4 : `passer ID a_faire --agent 5`, avec la raison dans `clips.json`.

@@ -8,7 +8,7 @@ Règle : chaque Short dure 30 secondes. Une vidéo longue est une autre histoire
 1. Image de départ de chaque plan : une image fixe 1080x1920 de notre moteur 3D (`refs/NNN-P/`). Le rendu 3D complet ne sert plus de vidéo finale ; il fait seulement les plans que l'IA rate (point 6).
 2. Mouvement : un générateur vidéo IA à partir de cette image (mode « Frames » / start frame). Wan 2.2 sur Hugging Face pour Pepper de face (il garde l'oreille pliée), Google Flow pour le reste ; le pilote venait de MiniMax H3 par vidIQ. 5 ou 6 clips par Short.
 3. Voix placée à la seconde : `scripts/voix30.py` (les textes sont dans le skill, jamais dans ce dépôt public), ou `scripts/poser.py` pour redire des phrases à des secondes déjà fixées. Sons : `scripts/son.py` avec `scenes/001-1-30s.sons.json`. Sous-titres anglais courts, blancs, mot fort en jaune, à 70 % de la hauteur.
-4. Montage : un plan toutes les 4 s environ, son des clips coupé.
+4. Montage : 9 à 12 plans par Short, 2 à 4 s chacun (001-1 en a 11), son des clips coupé. 5 ou 6 plans sont des clips IA, les autres viennent du moteur.
 5. Choix de l'outil et bascule quand un crédit est fini : `outils/PROTOCOLE.md`. Jamais choisir l'outil à la main.
 6. Un plan que l'IA rate deux fois, ou un détail qui porte l'histoire (l'ombre et son oreille, un objet à comparer) : le moteur l'anime, sans crédit et sans Chrome. Modèles : `scenes/001-1-porte.html`, `scenes/001-1-laine.html`. Calculer en 720x1280 (`?w=720`), environ une image par seconde de calcul : 13,85 s de vidéo en 13 minutes le 29/12/2026. Une seule action par plan, la caméra avance lentement, la lumière bouge.
 

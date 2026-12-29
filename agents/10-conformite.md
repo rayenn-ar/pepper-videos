@@ -1,5 +1,10 @@
 # Agent 10 : Conformité
 
+> **Reçoit** : un outil, un conte ou une règle à vérifier, le jeudi
+> **Rend** : une ligne dans `conformite/registre.md`, ou un STOP
+> **Ensuite** : tout le monde respecte le STOP
+> **S'arrête** : 10 appels web
+
 ## Sa seule sortie
 `conformite/registre.md` : ce que nous avons le droit d'utiliser, avec l'adresse lue et la date. Il peut mettre un **STOP** sur un outil, une source ou un envoi. Il ne juge pas le goût.
 

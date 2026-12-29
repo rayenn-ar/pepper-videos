@@ -4,9 +4,9 @@ Tout agent qui fabrique des clips suit ces étapes. Sans elles, `outils/usage.js
 
 ## Avant de commencer la journée
 ```
-python3 scripts/outil_du_jour.py 5
+python3 scripts/outil_du_jour.py N
 ```
-Il répond avec quoi faire les 5 clips, du meilleur au dernier secours, en tenant compte de ce qui a déjà été consommé aujourd'hui et du quota commun aux Spaces Hugging Face. Suivre cet ordre : ne pas choisir soi-même.
+N = le nombre de plans marqués `clip` dans `refs/ID/plan.json` (5 ou 6). Il répond avec quoi faire ces clips, du meilleur au dernier secours, en tenant compte de ce qui a déjà été consommé aujourd'hui et du quota commun aux Spaces Hugging Face. Suivre cet ordre : ne pas choisir soi-même.
 
 Crédits vidIQ : 20 gratuits par jour. Lundi, mercredi et samedi, l'éclaireur (agent 2) en prend jusqu'à 10, il n'en reste pas 15 pour un clip : le script saute MiniMax ces jours-là. Les autres jours, ils sont pour un clip.
 
@@ -31,7 +31,7 @@ Le message d'erreur est une mesure (« 150s requested vs. 28s left ») : le reco
 ## Quand la liste ne suffit pas
 Le script écrit lui-même la décision, et elle s'applique telle quelle :
 
-- **PLAN B** — regrouper le Short en moins de plans mais plus longs, tant que chaque clip tient dans la durée maximale de **son** outil et que l'ensemble remplit les 30 secondes, jamais moins de 4 plans. Prévenir l'agent qualité : un Short à 4 plans se juge autrement qu'à 7.
+- **PLAN B** — regrouper le Short en moins de plans mais plus longs, tant que chaque clip tient dans la durée maximale de **son** outil et que l'ensemble remplit les 30 secondes, jamais moins de 4 plans. Prévenir l'agent qualité : un Short à 4 plans se juge autrement qu'à 10.
 - **PLAN C** — reporter à demain et noter quel quota a manqué. On ne baisse pas la qualité pour tenir un rythme : une journée sans Short coûte moins cher qu'un Short raté.
 
 ## Ce qui remonte à l'agent 1
