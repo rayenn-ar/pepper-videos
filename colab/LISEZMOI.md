@@ -5,9 +5,9 @@ Le carnet : https://colab.research.google.com/github/rayenn-ar/pepper-videos/blo
 | Étape | Modèle | Licence | Temps mesuré le 29/12/2026 (carte T4 gratuite) |
 |---|---|---|---|
 | Images | FLUX.2 klein 4B | Apache 2.0 | 20 à 25 s par image |
-| Mouvement | Wan 2.2 I2V 14B, début + fin | Apache 2.0 | 7 à 8 min par clip de 3 s |
+| Mouvement | Wan 2.2 I2V 14B, début + fin | Apache 2.0 | 6,7 min pour 3 s, 4,4 min pour 2 s |
 | Fluidité (16 vers 32 images/s) | RIFE 4.26 | MIT | compris |
-| 1080x1920 | Real-ESRGAN general x4v3 | BSD | voir `outils/journal.md` |
+| 1080x1920 | Real-ESRGAN general x4v3 | BSD | 30 s par clip de 3 s |
 
 Première fois dans une session : environ 5 min de téléchargement en plus.
 
@@ -29,5 +29,6 @@ Un fichier JSON, modèle : `colab/essais/trois_plans.json`.
 
 ## Limites
 - La carte gratuite n'est pas garantie et sa limite n'est pas publiée. Refus = `python3 scripts/outil_du_jour.py --panne wan22-colab`, et on passe à l'outil suivant. Jamais un deuxième compte.
+- Quand il saute, son oreille pliée se soulève un instant, puis retombe (plan 1 de l'essai).
 - La session efface tout quand elle se ferme.
 - Dépôt public : n'y mettre le plan d'une histoire que lorsqu'on la fabrique.

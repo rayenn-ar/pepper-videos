@@ -29,7 +29,7 @@ Le chef ne fait rien de cette liste sans « oui » écrit ici, avec la date et s
 Texte accepté par l'agent 3 le 29/12/2026, 5 min 20 ; `a_faire`, au tour de l'agent 4. Un chapitre monté en essai, avec les images du moteur. Fabrication dans `yt_shorts/1 - Histoires longues`.
 
 ## Reste à régler avec Rayen
-0. **Nouveau style, à décider par lui** (essai du 29/12/2026, voir `outils/journal.md`) : images de départ par Nano Banana 3 dans Flow au lieu de notre moteur. Tant qu'il n'a pas répondu, l'agent 4 ne prépare **aucune** nouvelle image, ni pour un Short ni pour L-001 : elles seraient à refaire.
+0. **Nouveau style** : Rayen veut du libre et gratuit (29/12/2026, « la n7eb open sources free nestghallohom le plutot possible »). Fait et essayé : `colab/LISEZMOI.md`, plan d'essai `colab/essais/trois_plans.json`. Il reste son « ey » sur ce Pepper avant de refaire les images de 001-1, 001-2, 001-3 et L-001 : jusque-là, l'agent 4 ne prépare **aucune** nouvelle image.
 1. Dire « clips », Chrome ouvert, après 10:00 : clips de 001-2 puis de 001-3.
 2. Vidéo longue : style validé le 29/12/2026. Fabriquer les 5 autres chapitres : le texte est accepté.
 3. Hugging Face : 5 clips Wan par jour au moins, par son Chrome. Le connecteur Hugging Face de Claude lit le site mais ne lance pas de clip.

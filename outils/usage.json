@@ -2,7 +2,8 @@
  "2026-12-29": {
   "faits": {
    "google-flow": 4,
-   "wan22-rapide-hf": 7
+   "wan22-rapide-hf": 7,
+   "wan22-colab": 6
   },
   "panne": [
    "google-flow",
