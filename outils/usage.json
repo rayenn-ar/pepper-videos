@@ -4,6 +4,9 @@
    "google-flow": 4,
    "wan22-rapide-hf": 2
   },
-  "panne": []
+  "panne": [
+   "google-flow",
+   "vidiq-h3"
+  ]
  }
 }

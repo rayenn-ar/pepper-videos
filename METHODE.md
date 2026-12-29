@@ -17,11 +17,11 @@ Prompt : un seul plan continu, une action, l'émotion du visage, le vent, un len
 Plans du pilote : phare qui s'allume (3,9 s), lumière sur Pepper (4,4), porte fermée (4,4), laine sous la porte (4,1), laine et écharpe (4,4), porte et ombre (4,4), visage de Pepper (4,4).
 Point faible à refaire : la laine sous la porte, trop raide.
 
-# Vidéos longues (demande de Rayen, 29/12/2026) : méthode à valider par lui
+# Vidéos longues (demande de Rayen, 29/12/2026) : style validé par lui le 29/12/2026
 
 Une histoire complète de 3 à 8 minutes, en 1920x1080. Même Pepper, même voix, même son.
 1. Texte : agent 11, `scripts/ranger_longue.py` jusqu'à BON. Il donne la liste des plans.
 2. Images : le moteur 3D en 16:9, une image par plan, gratuite. Environ 50 images pour 5 minutes.
 3. Mouvement : lent travelling sur les images, et 2 vrais clips IA par chapitre, au début et à la fin. YouTube refuse le diaporama sans récit : la voix raconte du début à la fin.
 4. Montage : `scripts/monter.py` avec `"format": "16:9"`.
-Essai du 29/12/2026 : 57 secondes, un chapitre entier, images seules, zéro crédit. **Pas encore vu par Rayen.**
+Essai du 29/12/2026 : 57 secondes, un chapitre entier, images seules, zéro crédit. Vu par Rayen le jour même : « cv 3jebni ». Le son n'a pas été commenté à part.
