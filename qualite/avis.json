@@ -46,5 +46,27 @@
    "28,5-30,0 s, plan 10, clip8.mp4 [6] : le zoom sort le bout de l'oreille pliée du cadre pendant « like his »."
   ],
   "son": "non vérifié, à écouter par Rayen"
+ },
+ {
+  "id": "001-1",
+  "date": "2026-12-29",
+  "version": "e9dc7a1382",
+  "verdict": "a_revoir",
+  "bloquant": [],
+  "genant": [
+   "1,95 s, plan 1, moteur_debut.mp4 et scenes/001-1-30s.sons.json [6] : le « boum » et l'« étincelle » de la lampe partent à 1,95 s, sur « slept for thirty years », phare encore éteint ; la lampe s'allume à 2,73 s sans bruit à elle. 0,8 s d'écart, dans l'accroche. Mesuré dans le fichier et dans le mp4, pas écouté. Déjà là aux deux premiers passages, je ne l'avais pas vu.",
+   "2,70 s, coupe des plans 1 et 2, moteur_debut.mp4 et clip1b.mp4 [6] : nouveau. Le phare est presque superposé d'un plan à l'autre, mais Pepper saute d'un coup vers la gauche, rapetisse et sort à moitié du cadre ; la lune disparaît, des pierres apparaissent. Lu comme un accroc, juste avant que la lampe s'allume.",
+   "8,7-9,75 s, plan 4, clip3.mp4 [5] : ancien, sous-estimé. Pepper passe debout à quatre pattes, avec des coussinets roses et deux petites oreilles rondes et droites, puis il est de nouveau debout avec l'oreille pliée à 9,77 s. Entre deux plans de dos désormais justes, on voit un autre chat.",
+   "9,87-10,13 s et 10,65-10,90 s, plan 5, moteur_porte1.mp4 [6] : nouveau. À chaque poussée les deux jambes sortent du dos de Pepper puis y rentrent, et la tête entre dans la porte : l'oreille pliée est coupée net par la barre de fer et paraît droite. Les deux poussées, elles, se lisent bien maintenant."
+  ],
+  "mineur": [
+   "4,53 s, plan 3, clip2.mp4 [5] : toujours là. Une image fantôme, deux visages superposés ; ensuite le bout de l'écharpe perd ses mailles.",
+   "12,7-16,9 s, plan 6, clip6.mp4 [6] : toujours là, le plus proche d'un GÊNANT. Laine raide comme une planche, arrêtée de 13,5 à 13,9 s, plus rien ne bouge après 15,3 s ; du ciel et de l'herbe entre la porte et le mur.",
+   "16,9-21,1 s, plan 7, moteur_laine.mp4 [6] : toujours là. Les poils de la patte traversent la laine.",
+   "21,53-21,60 s, plan 8, moteur_porte2.mp4 [6] : le haut de la porte passe d'un coup devant la pierre de l'arche.",
+   "22,9-25,9 s, plans 8 et 9, moteur_porte2.mp4 et moteur_porte3.mp4 [6] : un liseré rouge du mur entre l'arche et la lumière.",
+   "28,1-30,0 s, plan 11, moteur_fin.mp4 [6] : les poils de la patte traversent l'écharpe ; à 29,27 s un croissant gris sous les yeux pendant le clignement."
+  ],
+  "son": "non vérifié, à écouter par Rayen ; seul le calage de 1,95 s a été mesuré"
  }
 ]
