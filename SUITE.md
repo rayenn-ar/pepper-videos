@@ -24,14 +24,14 @@ Lire ensuite : `agents/00-chef.md` (l'agent père), `agents/ORCHESTRE.md` (qui f
 Le chef ne fait rien de cette liste sans « oui » écrit ici, avec la date et ses mots.
 - Envoyer une vidéo jugée bonne sur YouTube **en privé** : oui, « ey », le 29/12/2026.
 - Allumer « Pepper : chef d'orchestre » tous les jours à 10:12 et éteindre les quatre anciennes tâches : oui, « ey », le 29/12/2026. Fait le jour même ; premier passage le 30/12/2026.
-- Lancer les clips dans son Chrome sans qu'il dise « clips » : pas encore.
+- Lancer les clips dans son Chrome (Colab) sans qu'il dise « clips » : oui, le 29/12/2026 à 22:53.
 - Rendre une vidéo publique : jamais en général, seulement un « ey » par vidéo (`relais.py ey`).
 
 ## Vidéo longue L-001
 Texte accepté par l'agent 3 le 29/12/2026, 5 min 20 ; `a_faire`, au tour de l'agent 4. Un chapitre monté en essai, avec les images du moteur. Fabrication dans `yt_shorts/1 - Histoires longues`.
 
 ## Reste à régler avec Rayen
-0. **Nouveau style** : Rayen veut du libre et gratuit (29/12/2026, « la n7eb open sources free nestghallohom le plutot possible »). Fait et essayé : `colab/LISEZMOI.md`, plan d'essai `colab/essais/trois_plans.json`. Il reste son « ey » sur ce Pepper avant de refaire les images de 001-1, 001-2, 001-3 et L-001 : jusque-là, l'agent 4 ne prépare **aucune** nouvelle image.
+0. **Nouveau style accepté** (Rayen, 29/12/2026 : « andi fiik confiance », « ena 3atiik l permission totale ») : fabriquer dans son Colab et ranger sur son PC sans redemander. Restent soumis à son « ey » par vidéo : rendre public. Restent interdits : payer, créer un compte, supprimer ses publications. Les textes et plans d'histoires non publiées ne vont pas dans ce dépôt : les mettre directement dans la cellule Colab.
 1. Dire « clips », Chrome ouvert, après 10:00 : clips de 001-2 puis de 001-3.
 2. Vidéo longue : style validé le 29/12/2026. Fabriquer les 5 autres chapitres : le texte est accepté.
 3. Hugging Face : 5 clips Wan par jour au moins, par son Chrome. Le connecteur Hugging Face de Claude lit le site mais ne lance pas de clip.

@@ -52,3 +52,8 @@ Avant d'écrire : lire l'onglet `Monde`. Après : y ajouter chaque lieu, objet, 
 ## Ce qui a été appris
 - 29/12/2026 : première histoire longue. Le texte disait « la fenêtre est noire, il fait nuit » alors que toutes nos images sont de nuit dès le début : vérifier la lumière de chaque scène avant d'écrire.
 - 29/12/2026 : 160 mots donnent environ 57 s avec notre voix.
+
+## Longueur (Rayen, 29/12/2026)
+Un Short : 100 à 125 mots, 40 à 55 secondes, jamais moins de 30. Allonger avec du concret : une réaction, une réplique drôle, un geste, une attente. Pas de remplissage, pas de morale. Chaque phrase garde le numéro de son plan.
+Les 100 histoires d'origine (600 parties, souvent calées à 30 s par des silences) se réécrivent **par lot, juste avant leur fabrication** : 6 parties à la fois.
+**Prendre une histoire ailleurs** : seulement un conte du domaine public (Ésope, Grimm, Andersen…), réécrit avec nos mots et nos personnages, avec sa ligne dans `conformite/registre.md`. Jamais les paroles d'une vidéo ou d'un livre récents.

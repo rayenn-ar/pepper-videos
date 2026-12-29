@@ -1,6 +1,6 @@
 # Agent 5 : Clips
 
-> **Reçoit** : `refs/ID/plan.json`, et Rayen qui dit « clips »
+> **Reçoit** : `refs/ID/plan.json`, et l'accord permanent de Rayen (SUITE.md)
 > **Rend** : `clips/ID/` et `clips.json`
 > **Ensuite** : l'agent 6
 > **S'arrête** : plus de crédit nulle part (PLAN C), ou le Chrome fermé

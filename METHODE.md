@@ -3,7 +3,7 @@
 « L qualité hedhy 3ejbetni », à propos du Short pilote 001-1 de 30 s :
 https://assets.vidiq.com/compositions/dada6b7e-9c38-4c8a-a4e2-b05bdc233cee/ucjwl00bpfg839httct7folp.mp4
 
-Règle : chaque Short dure 30 secondes. Une vidéo longue est une autre histoire, complète, en 16:9 : voir la fin de ce fichier.
+Règle (Rayen, 29/12/2026, 22:53) : chaque Short dure **au moins 30 secondes, on vise 40 à 55**. La durée vient de l'histoire, jamais de silences ajoutés : environ 100 à 125 mots. Une vidéo longue est une autre histoire, complète, en 16:9 : voir la fin de ce fichier.
 
 1. Image de départ de chaque plan : une image fixe 1080x1920 de notre moteur 3D (`refs/NNN-P/`). Le rendu 3D complet ne sert plus de vidéo finale ; il fait seulement les plans que l'IA rate (point 6).
 2. Mouvement : un générateur vidéo IA à partir de cette image (mode « Frames » / start frame). Wan 2.2 sur Hugging Face pour Pepper de face (il garde l'oreille pliée), Google Flow pour le reste ; le pilote venait de MiniMax H3 par vidIQ. 5 ou 6 clips par Short.
@@ -16,6 +16,9 @@ Ce qui a échoué : donner des images « de référence » avec un décor derri�
 Prompt : un seul plan continu, une action, l'émotion du visage, le vent, un lent travelling avant, « No text, nobody speaks ».
 
 Plans du pilote : phare qui s'allume (3,9 s), lumière sur Pepper (4,4), porte fermée (4,4), laine sous la porte (4,1), laine et écharpe (4,4), porte et ombre (4,4), visage de Pepper (4,4).
+## Chaîne actuelle (accord de Rayen, 29/12/2026) : elle remplace les points 1 et 2 ci-dessus
+Voix d'abord (`voix.py`), images et clips dans le carnet Colab (`colab/LISEZMOI.md`), montage automatique calé sur la voix, `controle_final.py`, planches, puis `PRET - …` dans le dossier de l'histoire.
+
 Point faible à refaire : la laine sous la porte, trop raide.
 
 # Vidéos longues (demande de Rayen, 29/12/2026) : style validé par lui le 29/12/2026
