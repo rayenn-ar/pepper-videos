@@ -20,7 +20,10 @@ Un fichier JSON, modèle : `colab/essais/trois_plans.json`.
 ## Ce qui marche
 - Partir de `modele_a` (Pepper de face, fini de film), puis l'emmener dans chaque décor.
 - Image de fin = image de début + « Same picture, same place, same camera, same light. Only the kitten changed: … ». Le décor ne bouge pas d'un pixel et l'oreille reste pliée.
-- Un sourire : préciser « only a small pink tongue visible, no teeth ». Sinon il a des crocs.
+- Toujours donner l'image de fin, avec l'expression voulue. Sans elle, Pepper a couru très bien mais avec un air fâché.
+- Un clip = une seule émotion, une seule action. « Il écoute, ses yeux bougent, il cligne, puis il sourit, la lumière danse » a donné des yeux qui brillent et une oreille qui se dresse au milieu.
+- Le modèle rapide (4 pas) n'écoute pas la liste des choses interdites : tout dire de façon positive (« big round wide open eyes », « both ears keep their shape »).
+- Un sourire : bouche fermée, le plus sûr. Bouche ouverte : préciser « only a small pink tongue visible, no teeth ». Sinon il a des crocs.
 - Éviter Pepper de dos : la queue sort mal.
 - Regarder toutes les images avant de lancer les clips : une image coûte 20 s, un clip 7 min.
 
