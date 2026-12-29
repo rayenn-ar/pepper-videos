@@ -55,5 +55,8 @@ Avant d'écrire : lire l'onglet `Monde`. Après : y ajouter chaque lieu, objet, 
 
 ## Longueur (Rayen, 29/12/2026)
 Un Short : 100 à 125 mots, 40 à 55 secondes, jamais moins de 30. Allonger avec du concret : une réaction, une réplique drôle, un geste, une attente. Pas de remplissage, pas de morale. Chaque phrase garde le numéro de son plan.
-Les 100 histoires d'origine (600 parties, souvent calées à 30 s par des silences) se réécrivent **par lot, juste avant leur fabrication** : 6 parties à la fois.
+Les 100 histoires d'origine (600 parties, souvent calées à 30 s par des silences) se réécrivent dans l'ordre, **5 histoires par jour**, dans `VERSION LONGUE` à côté de l'ancien texte. Le nombre de parties est libre : 4, 7, 9, ce que l'histoire demande ; plus jamais « 6 obligatoires ». La 001 est faite (parties 2 à 8).
 **Prendre une histoire ailleurs** : seulement un conte du domaine public (Ésope, Grimm, Andersen…), réécrit avec nos mots et nos personnages, avec sa ligne dans `conformite/registre.md`. Jamais les paroles d'une vidéo ou d'un livre récents.
+
+## Contes connus (Rayen, 29/12/2026, 23:35)
+Kalila wa Dimna d'abord, puis les Mille et Une Nuits pour enfants, Ésope, Grimm, Andersen, contes du Maghreb anciens. Partir du **texte ancien**, jamais d'une traduction ou d'un film récents ; écrire l'anglais soi-même. Mamie Prune raconte, Pepper pose une question. Ce qui est cruel s'adoucit sans perdre l'idée. Ne pas expliquer la morale. Rangement : `5 - Contes du monde/RECUEIL/KNN - Titre/Short N - titre.txt` et `source.txt`. Un conte ou deux par jour.

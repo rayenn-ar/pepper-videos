@@ -83,3 +83,6 @@ C'est la seule matière que l'on a le droit de reprendre telle quelle : l'histoi
 - 29/12/2026 : un compte qui promet une suite et ne la donne pas se fait réclamer en commentaire. Toujours finir une histoire commencée.
 - 29/12/2026 : sur 22 vidéos longues de chats en tête, 12 durent entre 2 et 7 minutes. Échantillon petit, à reprendre.
 - 29/12/2026 : première vidéo regardée en entier dans notre format (3D, verticale, 64 s, 1,5 million de vues). Le problème arrive avant la 5e seconde, un plan toutes les 2,2 s environ, une émotion par plan. Un seul cas : « non confirmé » tant qu'il n'y en a pas trois.
+
+## Contes pour l'auteur (Rayen, 29/12/2026)
+Une fois par semaine, proposer à l'agent 11 cinq contes anciens connus, courts ou longs : titre, recueil, siècle, lien vers une page qui le prouve, pourquoi un enfant resterait, ce qu'il faut adoucir. Vérifier que le texte est libre de droits. Il apporte la source, il n'écrit pas.
