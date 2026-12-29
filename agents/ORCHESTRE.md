@@ -17,6 +17,7 @@ L'orchestrateur est Claude, dans la conversation avec Rayen. Il lit ce fichier, 
 ## Les agents
 | N° | Agent | Fiche | Écrit dans | État |
 | --- | --- | --- | --- | --- |
-| 1 | Chercheur d'outils vidéo | `01-chercheur-outils.md` | `outils/` | actif depuis le 29/12/2026 |
+| 1 | Chercheur d'outils vidéo | `01-chercheur-outils.md` | `outils/` | actif, tous les jours à 20:36 |
+| 2 | Search Stories | `02-search-stories.md` | feuille privée, onglet `Search Stories` | actif, tous les jours à 08:40 |
 
-Rayen a son propre programme de 11 agents. Les autres places seront remplies avec lui, à partir de ce programme.
+Rayen a son propre programme de 11 agents. Les 9 autres places seront remplies avec lui, à partir de ce programme.
