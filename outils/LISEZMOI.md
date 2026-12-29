@@ -1,0 +1,22 @@
+# Base des outils vidéo
+
+`outils.json` est tenu par l'agent chercheur (`agents/01-chercheur-outils.md`). L'orchestrateur le lit pour choisir avec quoi faire les clips du jour.
+
+## Champs d'une fiche
+- `id`, `nom` : l'outil tel qu'on l'utilise (modèle + endroit).
+- `modele`, `licence_modele`, `commercial` : `oui`, `non` ou `non confirmé`.
+- `endroit`, `conditions_endroit` : où il tourne, et ce que disent ses conditions sur l'usage commercial et automatique.
+- `quota` : ce qui est gratuit, et quand cela revient.
+- `clips_par_jour` : estimation prudente pour des clips de 5 s ; `null` si inconnue.
+- `carte_bancaire` : `true` ou `false`.
+- `image_depart`, `image_fin`, `duree_max_s`, `resolution`, `vertical`.
+- `qui_lance` : `claude`, `rayen` ou `les deux`.
+- `a_faire_une_fois` : ce que Rayen doit préparer (compte, vérification).
+- `etat` : `a_tester`, `teste`, `valide`, `en_panne`, `ecarte`.
+- `rang` : ordre d'essai, 1 = premier.
+- `sources` : adresses lues. `verifie_le` : date.
+- `notes`.
+
+## Choix du jour
+`python3 scripts/outil_du_jour.py 5` dit avec quoi faire 5 clips aujourd'hui, en tenant compte de ce qui a déjà été utilisé.
+`python3 scripts/outil_du_jour.py --note ID 3` note que 3 clips ont été faits avec cet outil.
