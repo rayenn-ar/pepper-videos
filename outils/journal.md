@@ -1,5 +1,6 @@
 # Journal de l'agent chercheur
 
+- **29/12/2026, 20:35** : Rayen demande un mouvement et une qualité comme ses anciens reels. Ces reels viennent de Gemini (petite étoile en bas) : 136 s, environ 66 coupes, 2,1 s par plan, chaque plan généré, visages qui jouent. Essai dans Flow : 2 images Nano Banana 3 (0 crédit) et 1 clip Omni 360p (8 derniers crédits du jour). Beaucoup mieux que notre moteur ; seule l'oreille pliée ne tient pas. Attend l'accord de Rayen pour changer de style.
 - **29/12/2026, 15:25** : 5 clips Wan 2.2 avec le compte Hugging Face, par le Chrome de Rayen. Bons : phare, lumière sur Pepper, laine et écharpe (jusqu'à 2,55 s), visage final. Raté : la laine sous la porte (elle arrive par le côté et devient une écharpe entière), refaite avec nos images. Le connecteur Hugging Face de Claude ne lance pas les Spaces.
 - **29/12/2026, 15:10** : Rayen a créé son compte Hugging Face. Reste 8 crédits Google Flow (il en faut 10) et 8 crédits vidIQ (il en faut 15) : plus rien aujourd'hui chez ces deux-là, retour à 10:00 et à 01:00. Le connecteur officiel Hugging Face existe dans Claude et ouvre les Spaces : proposé à Rayen.
 - **29/12/2026, 10:55** : Google Flow piloté par Claude dans Chrome, 3 clips Veo 3.1 Lite (001-1, clips 3, 4, 5), 30 crédits. Très belle lumière et émotion ; l'oreille pliée ne tient pas.
