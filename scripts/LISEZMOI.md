@@ -8,6 +8,7 @@
 | `ranger_veille.py` | 2 | la veille → la feuille et le dossier `4 - Idees trouvees` |
 | `ranger_histoires.py`, `ranger_longue.py` | 11 | vérifier une histoire et la ranger |
 | `planches.py` | 3 et 6 | toutes les images d'une vidéo, à regarder |
+| `controle_final.py` | 3 | dernier contrôle technique, puis range la vidéo prête dans le dossier de son histoire |
 | `preparer.sh` | 4 et 6 | installer le moteur et les voix dans une session neuve |
 | `outil_du_jour.py` | 5 | avec quel outil faire les clips aujourd'hui |
 | `voix.py`, `voix30.py`, `poser.py`, `voix.json` | 6 | la voix |

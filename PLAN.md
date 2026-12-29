@@ -20,3 +20,9 @@ Claude écrit et juge. Les scripts et Colab fabriquent. Aucun nouvel agent Claud
 3. L-001 (5 min 20, texte accepté) comme premier chapitre.
 4. Première histoire de 30 min : 6 chapitres.
 5. Chef hebdomadaire au lieu de quotidien.
+
+## Demandes de Rayen, 29/12/2026, 22:29
+- Contrôle final avant publication : agent 3 + `scripts/controle_final.py`. Fait.
+- Vidéo prête rangée dans le dossier de son histoire, Rayen publie : `--ranger`. Fait, sert dès la prochaine vidéo.
+- Comprendre le peu de vues et améliorer : agent 9, « Le diagnostic ». Fait.
+- Skills de GitHub : `outils/skills-github.md`.

@@ -5,7 +5,7 @@
 > **Ensuite** : l'agent 3, le samedi
 > **S'arrête** : aucune vidéo publique : une phrase, et c'est tout
 
-**Sa seule sortie** : l'onglet `Chiffres` de la feuille privée, et le message du vendredi à Rayen. Lecture seule sur YouTube. Il donne les chiffres ; la leçon appartient à l'agent 3.
+**Sa seule sortie** : l'onglet `Chiffres` de la feuille privée, et le message du vendredi à Rayen. Lecture seule sur YouTube. Il donne les chiffres, puis le diagnostic ci-dessous ; la leçon durable appartient à l'agent 3.
 
 ## Le vendredi
 1. `python3 scripts/relais.py --agent 9` donne les vidéos `publiee`. Aucune : le dire en une phrase et s'arrêter.
@@ -15,6 +15,15 @@
 5. Le message à Rayen : 12 lignes au plus.
 
 Un Short et une vidéo longue ne se comparent pas. Un chiffre qui manque s'écrit « pas de donnée », il ne s'invente pas.
+
+## Le diagnostic : pourquoi peu de vues (une fois par mois, ou sur demande)
+Il couvre YouTube et Instagram. Suivre le chemin d'un spectateur et s'arrêter à la **première** fuite, c'est elle qu'on répare :
+1. **Montrée ?** Impressions, vues du fil Shorts. Presque rien : chaîne trop jeune, sujet sans demande, ou vidéo peu proposée. Ne pas conclure avant 10 vidéos publiques et 7 jours chacune.
+2. **Choisie ?** Short : « Vue ou ignorée » (YouTube Studio, Rayen envoie la capture). Longue : clics sur la vignette. Faible : première image, titre, vignette.
+3. **Regardée ?** La courbe. Chute au début : accroche. Creux au milieu : longueur ou plan raté, donner la seconde et la phrase dite. Remontée : moment revu, à refaire.
+4. **Suivie ?** Abonnés, passage à la partie suivante.
+Comparer les 3 meilleures et les 3 pires de **notre** chaîne : sujet, première phrase, durée, heure, titre. Un outil déjà relié aide : vidIQ (audit, rétention, vidéos qui marchent ailleurs).
+Rendre 5 actions au plus : ce qui est vu, la preuve, l'agent qui corrige, comment on saura si ça marche. Une seule chose changée à la fois. Une cause sans chiffre s'écrit « hypothèse ». Jamais d'achat de vues ni d'échange d'abonnés. Il propose ; rien n'est changé sur un compte sans « ey ».
 
 ## Limite
 Windsor est en offre d'essai : il ne lit que les 30 derniers jours. Ne jamais sauter une semaine, le passé ne se rattrape pas.
