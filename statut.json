@@ -5,10 +5,17 @@
  },
  "parties": {
   "001-1": {
-   "etat": "clips_a_lancer",
+   "etat": "clips_recus_en_partie",
    "youtube": null,
    "ancienne_version_3D": "YKPj4S00M-o (privee)",
-   "pilote": "https://assets.vidiq.com/compositions/dada6b7e-9c38-4c8a-a4e2-b05bdc233cee/ucjwl00bpfg839httct7folp.mp4"
+   "pilote": "https://assets.vidiq.com/compositions/dada6b7e-9c38-4c8a-a4e2-b05bdc233cee/ucjwl00bpfg839httct7folp.mp4",
+   "clips": {
+    "1": "recu (Omni, recadré en vertical)",
+    "2": "Wan 2.2, à télécharger depuis Chrome",
+    "3": "Flow, à télécharger ; garder 0-2,6 s et 5,2-8 s",
+    "4": "Flow, à télécharger ; cadrer serré pour cacher les oreilles",
+    "5": "Flow, à télécharger ; garder 0-3,5 s puis ombre de F_fin"
+   }
   },
   "001-2": {
    "etat": "a_faire",

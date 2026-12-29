@@ -69,3 +69,4 @@ Une ligne par jour dans `outils/journal.md`, la plus récente en haut : date, ce
 - 29/12/2026 : les Spaces s'ouvrent directement sur `https://PROPRIETAIRE-ESPACE.hf.space`, où l'orchestrateur peut envoyer l'image, écrire le prompt et lancer depuis Chrome. Le fichier obtenu doit être téléchargé par Rayen : la machine de Claude n'atteint pas ce site.
 - 29/12/2026 : juger un clip sur 16 images réparties, pas sur l'aperçu : le défaut des yeux ne se voyait qu'au milieu.
 - 29/12/2026 : un message d'erreur de quota est une mesure (« 150s requested vs. 28s left »). Le noter dans la fiche à la place de l'estimation.
+- 29/12/2026 : l'oreille pliée de Pepper est un indice de l'histoire. Tout outil doit être jugé d'abord là-dessus : reste-t-elle pliée jusqu'à la fin du clip ?

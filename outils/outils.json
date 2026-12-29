@@ -3,13 +3,13 @@
  "outils": [
   {
    "id": "google-flow",
-   "nom": "Google Flow (Veo 3.1 Lite)",
-   "modele": "Veo 3.1 Lite (Google, pas open source)",
+   "nom": "Google Flow (Veo 3.1 Lite ou Omni 1.2 Flash)",
+   "modele": "Veo 3.1 Lite et Omni 1.2 Flash (Google, pas open source)",
    "licence_modele": "Service de Google, pas de poids ouverts",
    "commercial": "non confirmé",
    "endroit": "https://flow.google.com",
-   "conditions_endroit": "Usage commercial pas dit clairement par Google ; lancement automatique non confirmé, donc Rayen lance lui-même.",
-   "quota": "50 crédits par jour, 10 par clip. L'offre gratuite peut être fermée entre 15:00 et 18:00, heure de Tunis.",
+   "conditions_endroit": "Conditions Google lues le 29/12/2026 : pas d'accès automatique contraire au fichier robots.txt, et celui de flow.google.com autorise tout. Google ne revendique pas la propriété du contenu généré. Usage commercial pas dit explicitement.",
+   "quota": "50 crédits par jour, remis à 10:00 heure de Tunis. Veo 3.1 Lite : 10 crédits pour 8 s. Omni 1.2 Flash : 12 crédits pour 4 s. L'offre gratuite peut être fermée entre 15:00 et 18:00.",
    "clips_par_jour": 5,
    "carte_bancaire": false,
    "image_depart": true,
@@ -17,15 +17,17 @@
    "duree_max_s": 8,
    "resolution": "720p",
    "vertical": true,
-   "qui_lance": "rayen",
+   "qui_lance": "les deux",
    "a_faire_une_fois": "Compte Google (fait).",
    "etat": "teste",
    "rang": 0,
    "sources": [
-    "Clip reçu de Rayen le 29/12/2026"
+    "https://policies.google.com/terms",
+    "https://flow.google.com/robots.txt",
+    "Essais du 29/12/2026"
    ],
    "verifie_le": "2026-12-29",
-   "notes": "Premier clip du 29/12/2026 : fourrure, lumière et mouvement meilleurs que le pilote. Réglages à ne pas oublier : 9:16, 8 s, x1, Video → Frames avec l'image dans Start. Sans cela le clip sort en 16:9, 4 s, et les deux oreilles de Pepper sont droites."
+   "notes": "Claude le pilote dans le Chrome de Rayen (demandé par Rayen le 29/12/2026) : clic droit sur l'image, « Animer », puis écrire « Make 1 video with Veo 3.1 - Lite, 8 seconds, vertical 9:16. Use the attached image as the exact FIRST FRAME » et le prompt. Environ 60 s par clip, 720x1280. La première image est respectée. Défauts vus : l'oreille pliée se redresse après 1 s ; la porte « fermée » s'est ouverte au milieu du clip 3 ; l'ombre du clip 5 a deux oreilles droites. À essayer : donner aussi la dernière image, et ne jamais écrire « pushes the door » si elle doit rester fermée. Omni a fait le clip 1 (16:9, 4 s), très beau mais il redessine Pepper. Le fichier doit être téléchargé par Rayen."
   },
   {
    "id": "wan22-rapide-hf",
