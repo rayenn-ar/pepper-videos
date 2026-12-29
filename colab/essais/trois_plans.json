@@ -1,0 +1,75 @@
+{
+ "images": [
+  {
+   "nom": "p1_debut",
+   "references": [
+    "scene_modele"
+   ],
+   "graine": 11,
+   "texte": "Same picture, same place, same camera, same light, same two ears. The kitten stands still and looks out to the sea with a quiet, curious face."
+  },
+  {
+   "nom": "p1_fin",
+   "references": [
+    "p1_debut"
+   ],
+   "graine": 11,
+   "texte": "Same picture, same place, same camera, same light, same two ears. Only the kitten changed: he looks straight at the viewer, one front paw raised to his chest, eyes very wide, mouth open in happy surprise."
+  },
+  {
+   "nom": "p2_debut",
+   "references": [
+    "scene_modele"
+   ],
+   "graine": 5,
+   "texte": "New shot of the same place at night: the same kitten seen from behind, full body, at the bottom of a narrow cobblestone path that climbs to the wooden door of the white lighthouse. The door is closed, warm light under it. He is about to run."
+  },
+  {
+   "nom": "p2_fin",
+   "references": [
+    "p2_debut"
+   ],
+   "graine": 5,
+   "texte": "Same place, same camera, same light. The kitten has run up the path: he is now small, standing in front of the closed wooden door, still seen from behind, one paw on the door."
+  },
+  {
+   "nom": "p3_debut",
+   "references": [
+    "modele_a"
+   ],
+   "graine": 9,
+   "texte": "Extreme close-up of the same kitten's face at night in front of the lighthouse door, lit from the side by a warm lantern, his face fills the picture, serious and listening, mouth closed."
+  },
+  {
+   "nom": "p3_fin",
+   "references": [
+    "p3_debut"
+   ],
+   "graine": 9,
+   "texte": "Same close-up, same camera, same light, same two ears. Only the face changed: a big delighted smile, mouth open, eyebrows up, eyes shining."
+  }
+ ],
+ "clips": [
+  {
+   "nom": "p1",
+   "debut": "p1_debut",
+   "fin": "p1_fin",
+   "secondes": 3,
+   "texte": "3D animated film. The kitten watches the sea, his tail sways, he blinks, then he quickly turns his head to the viewer, jumps a little with surprise and raises one front paw to his chest, mouth opening. Lively, weighty character animation, scarf and fur moving in the sea wind, lantern light flickering. His floppy ear bounces but stays folded. Camera slowly moves closer."
+  },
+  {
+   "nom": "p2",
+   "debut": "p2_debut",
+   "fin": "p2_fin",
+   "secondes": 3,
+   "texte": "3D animated film. Seen from behind, the kitten runs up the wet cobblestone path to the lighthouse door on his two back legs, arms swinging, scarf flying behind him, tail bouncing, small splashes under his feet. He stops at the closed door and puts one paw on it. The door stays closed. Camera follows gently."
+  },
+  {
+   "nom": "p3",
+   "debut": "p3_debut",
+   "fin": "p3_fin",
+   "secondes": 3,
+   "texte": "3D animated film, close-up. The kitten listens, his eyes move to the side, he blinks slowly, his whiskers twitch, then his face lights up in a big delighted smile, eyebrows rising, cheeks lifting. Warm lantern light dances on his fur. His floppy ear stays folded. Very slow camera push in."
+  }
+ ]
+}
