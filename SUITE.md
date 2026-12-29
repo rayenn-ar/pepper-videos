@@ -1,0 +1,27 @@
+# Reprendre le travail ici (29/12/2026, 11:20)
+
+Lire ensuite : `METHODE.md`, `agents/ORCHESTRE.md`, `statut.json`. Répondre en tunisien, lettres latines, court.
+
+## Règles
+- Chaque Short dure 30 s, en anglais. Rien ne devient public sans le « ey » du propriétaire pour cette vidéo précise.
+- Pas de vidéos d'autres chaînes. Mots de passe jamais demandés ni tapés.
+- Les textes des histoires restent dans la feuille Claude privée « Pepper: suivi des 600 Shorts », jamais dans ce dépôt public.
+
+## Où on en est : Short 001-1
+- `clips/001-1/clip1.mp4` : prêt, recadré en vertical.
+- Clip 2 (Wan) et clips 3, 4, 5 (Flow) : faits. À prendre dans le dossier `yt_shorts` du Bureau, s'ils y ont été téléchargés. Sinon les télécharger depuis Flow et l'onglet Gradio.
+  - clip 2 : 480x832, 3,56 s, Pepper se cache les yeux puis ouvre la bouche
+  - clip 3 : 720x1280, 8 s, porte et laine ; la porte s'ouvre à tort entre 2,6 et 5,1 s
+  - clip 4 : 720x1280, 8 s, laine contre écharpe ; oreille pliée perdue après 1 s, cadrer serré
+  - clip 5 : 720x1280, 8 s, porte et chat noir ; garder jusqu'à 2,9 s, puis `refs/001-1/F_fin.jpg`
+- Montage écrit mais JAMAIS essayé : `python3 scripts/monter.py scenes/001-1-30s.montage.json DOSSIER_CLIPS sortie.mp4` avec clip1.mp4 à clip5.mp4. Police « Baloo 2 » à mettre dans `polices/`. Vérifier les images et le son.
+
+## Reste à régler avant de continuer (demande du propriétaire : tout régler d'abord)
+1. Dossier `yt_shorts` relié au chat (chat commencé depuis Claude Desktop).
+2. Hugging Face : compte et connecteur, puis vérifier que la tâche de 20:36 y a accès.
+3. TikTok et Instagram : à relier dans Windsor.
+4. Son programme de 11 agents : 2 existent, 9 à définir avec lui.
+5. Qui fait quoi chaque jour, et à quelle heure.
+
+Tâches programmées actives : Search Stories 08:40, agent outils 20:36, rapport du vendredi 19:11.
+Flow : 8 crédits restants le 29/12, remis à 10:00 chaque jour.

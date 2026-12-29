@@ -1,0 +1,38 @@
+{
+ "son": "../sons/001-1_30s.mp3",
+ "police": "Baloo 2 ExtraBold",
+ "plans": [
+  {"duree": 4.2, "src": "clip1.mp4", "de": 0.0, "a": 4.2, "secours": "../refs/001-1/A_debut.jpg", "zoom_fin": 1.05, "x": 0.6, "y": 0.35, "note": "le phare s'allume sur « it woke up »"},
+  {"duree": 4.3, "src": "clip2.mp4", "de": 0.0, "a": 3.5, "secours": "../refs/001-1/B_debut.jpg", "zoom_fin": 1.06, "y": 0.4, "note": "la lumière trouve Pepper"},
+  {"duree": 3.3, "src": "clip3.mp4", "de": 0.0, "a": 2.6, "secours": "../refs/001-1/C_debut.jpg", "zoom_fin": 1.08, "y": 0.6, "note": "il court et pousse ; couper avant que la porte s'ouvre"},
+  {"duree": 0.9, "src": "clip5.mp4", "de": 0.0, "a": 0.85, "zoom": 1.25, "x": 0.45, "y": 0.45, "secours": "../refs/001-1/F_debut.jpg", "zoom_fin": 1.03, "note": "porte fermée, plus près"},
+  {"duree": 4.2, "src": "clip3.mp4", "de": 5.15, "a": 8.0, "secours": "../refs/001-1/D_fin.jpg", "zoom_fin": 1.08, "y": 0.8, "note": "la laine sur la marche"},
+  {"duree": 2.8, "src": "clip4.mp4", "de": 0.0, "a": 2.7, "zoom": 1.22, "y": 0.75, "secours": "../refs/001-1/E_debut.jpg", "zoom_fin": 1.05, "note": "même laine ; cadre serré, oreilles hors champ"},
+  {"duree": 1.4, "src": "clip4.mp4", "de": 5.2, "a": 6.6, "zoom": 1.3, "y": 0.55, "secours": "../refs/001-1/E_debut.jpg", "zoom_fin": 1.05, "note": "lumière dorée sur le visage"},
+  {"duree": 2.6, "src": "clip5.mp4", "de": 0.6, "a": 2.9, "secours": "../refs/001-1/F_debut.jpg", "zoom_fin": 1.06, "y": 0.45, "note": "la porte s'ouvre ; couper avant le chat noir"},
+  {"duree": 2.2, "secours": "../refs/001-1/F_fin.jpg", "zoom_fin": 1.07, "x": 0.55, "y": 0.35, "note": "l'ombre, notre image : une oreille pliée"},
+  {"duree": 1.9, "secours": "../refs/001-1/F_fin.jpg", "zoom": 1.7, "zoom_fin": 1.08, "x": 0.72, "y": 0.18, "note": "plus près de l'oreille pliée"},
+  {"duree": 2.2, "secours": "../refs/001-1/G_debut.jpg", "zoom": 1.15, "zoom_fin": 1.1, "y": 0.3, "note": "Pepper et son oreille pliée"}
+ ],
+ "textes": [
+  [0.25, 1.35, "This lighthouse"],
+  [1.35, 2.44, "slept for *thirty years*"],
+  [2.45, 4.1, "Tonight... it *woke up*"],
+  [4.45, 5.45, "And its *light*..."],
+  [5.45, 6.75, "stops on one little cat"],
+  [6.75, 7.9, "*Pepper*"],
+  [8.65, 9.75, "He runs to the door"],
+  [9.75, 10.6, "It's *locked*..."],
+  [10.6, 12.1, "from the *inside!*"],
+  [12.85, 14.4, "Then, something slides out"],
+  [14.4, 16.4, "A small piece of *red wool*"],
+  [17.35, 18.55, "The same red wool..."],
+  [18.55, 20.1, "as his own *scarf!*"],
+  [21.35, 22.3, "And slowly..."],
+  [22.3, 23.6, "the door *opens*"],
+  [23.75, 24.6, "Behind it,"],
+  [24.6, 25.8, "there is a *shadow*"],
+  [26.0, 27.35, "With one *folded ear*"],
+  [27.4, 29.6, "Exactly... *like his*"]
+ ]
+}
