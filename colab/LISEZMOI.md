@@ -1,0 +1,30 @@
+# Pepper avec des modèles libres et gratuits
+
+Le carnet : https://colab.research.google.com/github/rayenn-ar/pepper-videos/blob/main/colab/Pepper_modeles_libres.ipynb
+
+| Étape | Modèle | Licence | Temps mesuré le 29/12/2026 (carte T4 gratuite) |
+|---|---|---|---|
+| Images | FLUX.2 klein 4B | Apache 2.0 | 20 à 25 s par image |
+| Mouvement | Wan 2.2 I2V 14B, début + fin | Apache 2.0 | 7 à 8 min par clip de 3 s |
+| Fluidité (16 vers 32 images/s) | RIFE 4.26 | MIT | compris |
+| 1080x1920 | Real-ESRGAN general x4v3 | BSD | voir `outils/journal.md` |
+
+Première fois dans une session : environ 5 min de téléchargement en plus.
+
+## Écrire un plan
+Un fichier JSON, modèle : `colab/essais/trois_plans.json`.
+- `images` : `nom`, `texte`, `references` (une adresse, ou le nom d'une image déjà faite), `graine`. Le même `texte` avec la même `graine` redonne la même image. `"refaire": true` pour en refaire une.
+- `clips` : `nom`, `debut`, `fin` (facultative), `secondes`, `texte`.
+- La description de Pepper et le style s'ajoutent tout seuls : ne pas les réécrire.
+
+## Ce qui marche
+- Partir de `modele_a` (Pepper de face, fini de film), puis l'emmener dans chaque décor.
+- Image de fin = image de début + « Same picture, same place, same camera, same light. Only the kitten changed: … ». Le décor ne bouge pas d'un pixel et l'oreille reste pliée.
+- Un sourire : préciser « only a small pink tongue visible, no teeth ». Sinon il a des crocs.
+- Éviter Pepper de dos : la queue sort mal.
+- Regarder toutes les images avant de lancer les clips : une image coûte 20 s, un clip 7 min.
+
+## Limites
+- La carte gratuite n'est pas garantie et sa limite n'est pas publiée. Refus = `python3 scripts/outil_du_jour.py --panne wan22-colab`, et on passe à l'outil suivant. Jamais un deuxième compte.
+- La session efface tout quand elle se ferme.
+- Dépôt public : n'y mettre le plan d'une histoire que lorsqu'on la fabrique.

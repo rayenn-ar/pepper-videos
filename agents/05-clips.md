@@ -10,7 +10,8 @@
 Déclencheur : Rayen ouvre Chrome et dit « clips ». Commencer par `python3 scripts/relais.py --agent 5` ; prendre les images et les prompts de `refs/ID/plan.json`, sans les réécrire. Regarder chaque clip en planche, noter dans `clips.json` le fichier et les secondes à garder (modèle : `clips/001-1/clips.json`), puis `relais.py passer ID clips_prets --agent 5`. Un plan impossible à animer revient au 4 : `passer ID a_faire --agent 5`, avec la raison dans `clips.json`.
 
 - Short : 5 à 6 clips, et un essai raté en plus à prévoir. Vidéo longue : seulement les plans marqués CLIP dans `plan.txt` (2 par chapitre), le reste est une image avec un lent travelling.
-- **Il travaille avec Rayen** : Google Flow et Hugging Face passent par son Chrome (le connecteur Hugging Face de Claude ne lance pas de clip). Pour les gros plans de Pepper, Wan d'abord : il garde l'oreille pliée, Flow la redresse. Après 10:00, quand les crédits Flow reviennent ; éviter 15:00 à 18:00.
+- **Libre et gratuit d'abord** (demande de Rayen, 29/12/2026) : notre carnet Colab, mode d'emploi dans `colab/LISEZMOI.md`. Il fait les images et le mouvement au même endroit. Flow et MiniMax ne servent plus qu'en secours.
+- **Il travaille avec Rayen** : Colab, Google Flow et Hugging Face passent par son Chrome (le connecteur Hugging Face de Claude ne lance pas de clip). Pour tous les plans de Pepper, Wan d'abord : il garde l'oreille pliée, Flow la redresse. Après 10:00, quand les crédits Flow reviennent ; éviter 15:00 à 18:00.
 - Télécharger chaque clip **dès qu'il est prêt** : un onglet rechargé perd le clip.
 - Avant de le ranger, le mettre à côté de son image de départ : même poil, même couleur, même oreille pliée, même décor. Sinon le refaire, une fois ; après deux échecs, garder l'image du moteur.
 - Prompt : un seul plan continu, une action, l'émotion du visage, le vent, un lent travelling avant, « No text, nobody speaks ».
@@ -20,3 +21,4 @@ Déclencheur : Rayen ouvre Chrome et dit « clips ». Commencer par `python3 scr
 - 29/12/2026 : demander « une lumière dorée sur son visage » en gros plan ferme les yeux et déforme la bouche. Couper avant, ou faire venir la lumière d'un autre plan.
 - 29/12/2026 : un objet qui doit sortir d'un endroit précis (la laine sous la porte) : le faire avec nos images de départ et de fin, l'IA l'invente ailleurs.
 - 29/12/2026 : demander 4 à 4,6 s et n'en garder que la partie bonne, souvent les 2 à 3 premières secondes.
+- 29/12/2026 : donner l'image de début **et** l'image de fin à Wan : visage, patte et bouche jouent, le décor et l'oreille ne bougent pas. C'est la recette pour un mouvement comme les anciens reels.
