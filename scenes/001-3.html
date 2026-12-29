@@ -58,7 +58,6 @@ const creux=(o,lev=0,dc=0,dy=0)=>{CR.visible=CR.fond.visible=DL.visible=o;dalles
 // --- les enveloppes posees et tenues
 const libre=Array.from({length:26},(_,i)=>{const e=enveloppe(i);S.add(e);return e}),L1=lettre(0),L2=lettre(1);S.add(L1,L2);
 // la silhouette : invisible, mais elle arrete la lumiere
-{const q=P.children[0].children.find(m=>m.isMesh&&m.frustumCulled===false),I=q.geometry.index,a=I.array;for(let i=0;i<a.length;i+=3){const b=a[i+1];a[i+1]=a[i+2];a[i+2]=b}I.needsUpdate=true} // la queue du moteur a ses faces a l'envers (on voit l'interieur du tube) : retournees ici
 const bP=P.head.children.filter(m=>m.isMesh&&m.geometry.type=='TubeGeometry'&&m.material.color.getHexString()=='4a3038').slice(0,2),bO=O.head.children.filter(m=>m.isMesh&&m.geometry.type=='TubeGeometry'&&m.material.color.getHexString()=='3c4a2e');
 const bouche=(L,y0,k)=>L.forEach(m=>{m.scale.y=k;m.position.y=y0*(1-k);m.position.z=k==1?0:L==bO?.028:.004}); // k = 1 sourire, k < 0 triste
 const sh=pepper(),nb=new T.MeshBasicMaterial({colorWrite:false,depthWrite:false});for(const [y,a,b,c] of[[.50,.35,.48,.24],[1.18,.52,.42,.40]]){const q=mesh(new T.SphereGeometry(1,24,18),nb,0,y,0);q.scale.set(a,b,c);sh.add(q)}sh.traverse(o=>{if(o.isMesh)o.material=nb});S.add(sh);

@@ -124,7 +124,7 @@ def main(src, dst, premier=1):
             open(d + '/plan.txt', 'w', encoding='utf8').write(
                 f"SHORT {n}/{N}   {D} s   {len(K)} clips\n\nCE QUI SE PASSE\n{p['action']}\n\n"
                 + '\n'.join(f"CLIP {j}   {t(a)} -> {t(b)}   ({b - a:.1f} s)\n{x}\n" for j, (a, b, x) in enumerate(K, 1)))
-            etat = (h.get('etats') or ['À faire'] * N)[n - 1]
+            etat = (h.get('etats') or ['À juger'] * N)[n - 1]
             lignes.append([h['date'], etat, h['titre'], f"'{n}/{N}", p['titre'], p['description'], p['action'], p['voix'], D,
                            h['idee'], h['pourquoi'], h['personnages'], ' '.join(h['sources'])])
             print(f"{ou:44s} {D} s  {len(p['voix'].split())} mots  clips " + ' '.join(f"{b - a:.1f}" for a, b, _ in K))

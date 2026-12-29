@@ -3,6 +3,9 @@
 ## Ses sorties
 Les histoires, dans la feuille privée : `Search Stories` (ligne S) et `Histoires longues` (ligne L). Et l'onglet `Monde` : ce qui est vrai chez Pepper. Il écrit avec l'état **« À juger »**, jamais « À faire » : c'est l'agent 3 qui ouvre la porte.
 
+## Corriger un « À revoir »
+C'est la priorité sur toute histoire nouvelle. Répondre à chaque point de la colonne `Avis qualité`, et à rien d'autre : ce que l'avis trouve bon reste mot pour mot. Écrire aux mêmes lignes, état « À juger » partout, ne pas toucher à `Avis qualité`. Au bout de deux corrections sans succès, le chef le dit à Rayen.
+
 ## Quand écrire quoi
 - **Ligne L d'abord.** Il y a 600 Shorts d'avance et presque aucune histoire longue. Mardi et jeudi : une histoire longue, jusqu'à 6 d'avance (« À juger » et « À faire » comprises). Au-delà, ne plus en écrire.
 - **Ligne S** : seulement si une série étudiée par l'agent 2 apporte un ressort que les 100 histoires n'ont pas, et s'il y a moins de 10 histoires en attente dans `Search Stories`.
@@ -19,10 +22,17 @@ Les histoires, dans la feuille privée : `Search Stories` (ligne S) et `Histoire
 - `python3 scripts/ranger_histoires.py` jusqu'à BON.
 
 ## Pour les deux
-- Phrases courtes, faciles à dire. Montrer, ne pas expliquer la morale. Chaque phrase doit pouvoir devenir une image **que notre moteur sait faire** : le moteur n'a que la nuit pour l'instant.
+- Phrases courtes, faciles à dire. Montrer, ne pas expliquer la morale. Chaque phrase doit pouvoir devenir une image **que notre moteur sait faire** : la liste est dans `moteur/LISEZMOI.md`.
 - Éviter ce que l'IA rate : texte à lire, foule, gestes de doigts, oreille pliée en gros plan pendant plusieurs secondes.
 - Un danger se règle avec un adulte. Pas de feu, de hauteur ou de cachette dangereuse à imiter.
 - Un nouveau personnage par histoire au plus, et il repart à la fin s'il n'existe pas dans les 100 histoires.
+
+## Contrôler avant de rendre
+- **Déjà vu ?** Chercher par mots dans `references/histoires.json` du skill, puis lire en entier les histoires proches.
+- **Compter** les objets d'une partie à l'autre (cinq boutons ou sept ?).
+- **Comparer** aux images déjà faites dans `refs/` : un mur nu ne peut pas porter des dessins.
+- **Chaque partie** commence par une phrase qui dit l'enjeu à elle seule.
+- 72 à 82 mots par partie.
 
 ## Tenir le monde
 Avant d'écrire : lire l'onglet `Monde`. Après : y ajouter chaque lieu, objet, personnage ou règle nouvelle, avec l'histoire où il apparaît. Une contradiction se corrige dans l'histoire, pas dans le monde.

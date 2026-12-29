@@ -6,6 +6,8 @@ Commencer par `python3 scripts/relais.py --agent 4`, finir par `relais.py passer
 
 - Reçoit une histoire « À faire » et sa liste de plans (`plan.txt`). Rend une image par plan, faite par notre moteur 3D (`moteur/`), donc gratuite et sans quota.
 - Short : 1080x1920. Vidéo longue : la même scène avec `W=1920,H=1080` ; les cadrages sont à refaire, pas à étirer. Essayé le 29/12/2026 : 8 images en moins de 2 minutes.
+- Lire `moteur/LISEZMOI.md` : ce qui existe déjà, et les gestes prêts.
+- Laisser vide la bande du sous-titre (de 66 à 76 % de la hauteur) et les 15 % du bas.
 - Une fonction `draw(n)` par vidéo, `n` = numéro du plan. Les dessins, objets et accessoires d'un plan ne traversent ni un mur ni une fenêtre : regarder chaque image en grand.
 - Le visage de Pepper se voit au moins un plan sur trois. L'oreille pliée est à droite de l'image quand il est de face, à gauche quand il est de dos ; de dos, le cadrer assez près et assez droit pour qu'on voie la pointe retomber.
 - Regarder chaque image en grand avant de la rendre : le 29/12/2026, un disque pâle sur la tête de Pepper est passé jusqu'à la vidéo finie (défaut du flou dans `moteur/film.js`, corrigé).
