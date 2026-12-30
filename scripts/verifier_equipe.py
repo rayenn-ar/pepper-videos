@@ -5,7 +5,7 @@ import re, os, sys, glob, json
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 P, F = [], sorted(glob.glob('agents/[0-9]*.md'))
 N = {int(os.path.basename(p)[:2]): open(p, encoding='utf8').read() for p in F}
-for k in range(12):
+for k in range(13):
     if k not in N:
         P.append(f'agent {k} : pas de fiche')
 O = open('agents/ORCHESTRE.md', encoding='utf8').read()
@@ -20,6 +20,8 @@ for p in F + ['agents/ORCHESTRE.md', 'METHODE.md', 'SUITE.md', 'outils/PROTOCOLE
     for m in set(re.findall(r'`((?:agents|scripts|outils|qualite|conformite|orchestre|moteur|emballage|scenes|refs|clips|polices)/[\w./-]+\.\w+)`', s)) | {'scripts/' + x for x in re.findall(r'\b(\w+\.(?:py|sh|js))\b', s) if p == 'scripts/LISEZMOI.md'}:
         if not re.search(r'NNN|/ID|X\.', m) and not os.path.exists(m):
             P.append(f'{p} : cite {m}, qui n\'existe pas')
+    if p[7:9] in ('02', '04', '07', '08', '09', '11') and 'croissance/BRIEF.md' not in s:
+        P.append(f'{p} : ne lit pas croissance/BRIEF.md (agent 12)')
     if re.search(r"orchestrateur|l'atelier", s):
         P.append(f'{p} : ancien nom (orchestrateur, atelier)')
 sys.path.insert(0, 'scripts')

@@ -48,3 +48,4 @@ Texte accepté par l'agent 3 le 29/12/2026, 5 min 20 ; `a_faire`, au tour de l'a
 - `relais.py` : un Short fait 30 à 60 s (avant : 30 exactement). 001-2, 001-3 et L-001 en pause : ne pas les faire avec l'ancien texte.
 - 101 à 104 se suivent par passeport, en privé sur le PC de Rayen (`0 - Suivi`), pas dans `statut.json`.
 - Pepper n'est pas obligatoire (fiches 2, 4, 11).
+- **Agent 12, marketing** (Rayen, 30/12/2026, 02:28) : étude chaque jour, brief lu par les autres. `agents/12-marketing.md`.

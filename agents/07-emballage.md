@@ -5,6 +5,7 @@
 > **Ensuite** : l'agent 8
 > **S'arrête** : quand rien n'est à emballer
 > **Compétence à lire** : `agents/competences/marketing.md`
+> **Avant de commencer** : son paragraphe dans `croissance/BRIEF.md` (agent 12)
 
 **Sa seule sortie** : `emballage/` (`NNN-P.json` ou `L-NNN.json`, et la vignette), une fois la vidéo jugée bonne. Il ne publie pas.
 

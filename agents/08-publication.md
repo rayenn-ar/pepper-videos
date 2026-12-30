@@ -5,6 +5,7 @@
 > **Ensuite** : Rayen regarde, écoute, dit « ey » ; alors le 8 la rend publique, puis c'est au 9
 > **S'arrête** : un envoi par jour ; 4 vidéos en attente de « ey »
 > **Compétence à lire** : `agents/competences/marketing.md`
+> **Avant de commencer** : son paragraphe dans `croissance/BRIEF.md` (agent 12)
 
 **Sa seule sortie** : la vidéo sur YouTube **en privé**, et `statut.json`. Il ne fabrique rien.
 

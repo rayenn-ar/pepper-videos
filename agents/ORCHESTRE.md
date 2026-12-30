@@ -11,7 +11,7 @@ L'**agent père** est le chef d'orchestre (agent 0) : il donne le travail, véri
 2. **Une seule vérité par chose.** Une histoire : son état dans la feuille privée. Une vidéo : son état dans `statut.json`, qui ne change que par `scripts/relais.py`.
 3. **On commence par `python3 scripts/relais.py --agent N`, on finit par `relais.py passer ID ETAT --agent N`.** Le script dit à qui le tour, et refuse si ce n'est pas le bon agent, si la pièce manque, ou si l'avis porte sur une ancienne version.
 
-## Le chef et les 11 rôles
+## Le chef et les 12 rôles
 | N° | Rôle | Reçoit | Sa sortie, à lui seul | Il ne fait jamais |
 | --- | --- | --- | --- | --- |
 | 0 | **Chef d'orchestre** | l'état de tout | `orchestre/`, un message à Rayen | fabriquer, juger |
@@ -25,6 +25,7 @@ L'**agent père** est le chef d'orchestre (agent 0) : il donne le travail, véri
 | 6 | Voix, son et montage | `clips/ID/clips.json`, le texte | `scenes/`, `sons/` | juger le résultat |
 | 7 | Emballage | une vidéo `jugee_bonne` | `emballage/ID.json` et la vignette | publier |
 | 8 | Publication | une vidéo `emballee` | YouTube en privé, puis public après le « ey » | rendre public sans le « ey » de Rayen |
+| 12 | Marketing et croissance | `Chiffres`, `Veille`, `qualite/lecons.md`, le marché | `croissance/` : le brief, l'étude du jour | écrire une règle (c'est le 3), publier |
 | 9 | Performance | Windsor | feuille, onglet `Chiffres` | en tirer une règle (c'est le 3) |
 
 ## Le relais, étape par étape
@@ -42,6 +43,8 @@ L'**agent père** est le chef d'orchestre (agent 0) : il donne le travail, véri
 | `emballee` | 8 Publication | la vidéo sur YouTube, en privé | la partie d'avant est partie, une par jour |
 | `privee` | **Rayen regarde, écoute, dit « ey »**, puis 8 | public | le « ey » est noté pour cette vidéo |
 | `publiee` | 9, puis 3 | `Chiffres`, puis une leçon pour 11 et 2 | |
+
+**La boucle du marketing.** 12 étudie et écrit `croissance/BRIEF.md` → 2, 11, 4, 7 et 8 le suivent → 9 mesure → 12 compare et propose un test → 3 tranche et écrit la leçon → 12 met le brief à jour.
 
 À côté : 1 fournit les outils au 5 ; 10 peut bloquer un outil, une source ou un envoi à tout moment.
 
@@ -69,4 +72,4 @@ Garder deux Shorts d'avance avec leurs images prêtes, pas plus. Si Rayen n'a pa
 
 ## Le passeport (Rayen, 30/12/2026)
 Chaque vidéo a un passeport : 12 étapes, un tampon par agent, avec la pièce et son empreinte. `python3 scripts/passeport.py`. Il refuse de sauter une étape, refuse que le fabricant juge, et casse le tampon si la pièce change après. Une vidéo ne s'appelle `PRET - ...` que si `passeport.py DOSSIER pret ID` répond PRET. Données et feuilles : en privé, dans `yt_shorts/0 - Suivi`, jamais ici.
-Les agents 0, 1 et 2 n'ont pas de tampon : ils servent toutes les vidéos à la fois (ordre, outils, idées).
+Les agents 0, 1, 2 et 12 n'ont pas de tampon : ils servent toutes les vidéos à la fois (ordre, outils, idées).

@@ -4,6 +4,7 @@
 > **Rend** : `refs/ID/` : une image par plan et `plan.json`
 > **Ensuite** : l'agent 5
 > **S'arrête** : deux Shorts d'avance prêts
+> **Avant de commencer** : son paragraphe dans `croissance/BRIEF.md` (agent 12)
 
 **Sa seule sortie** : `refs/ID/` : une image par plan, et `plan.json` pour l'agent 5. Il n'anime rien et ne monte rien.
 

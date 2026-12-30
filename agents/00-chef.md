@@ -24,10 +24,11 @@ Dans une conversation avec Rayen, le chef est Claude. Le matin, c'est la tâche 
 | --- | --- | --- |
 | Histoires | 2 trouve et démonte → 11 écrit → 3 juge → si « À revoir », 11 corrige → 3 rejuge | l'histoire est « À faire » ou « Refusé », ou après 2 corrections |
 | Vidéos | 4 images → 5 clips → 6 montage → 3 juge → si `a_revoir`, 6 corrige → 3 rejuge → 7 emballe → 8 envoie en privé | c'est à Rayen (Chrome, écouter, « ey »), ou après 3 corrections |
+| Marketing | 12 étudie le marché et met le brief à jour, **avant** que 2, 11, 7 et 8 ne commencent | une fois par jour |
 | Outils | 1 cherche ; le jeudi 10 vérifie les droits à la place | une fois par jour |
 | Chiffres, le samedi | 9 lit les chiffres → 3 en tire une leçon → la leçon va dans la fiche de 11 et 2 | une fois par semaine, et seulement s'il y a une vidéo publique |
 
-Les quatre voix jouent en même temps. Dans une voix, on attend le précédent.
+Le 12 passe en premier. Ensuite les autres voix jouent en même temps. Dans une voix, on attend le précédent.
 
 Programme de l'éclaireur et de l'auteur : lundi, mercredi, samedi = une série en Shorts ; mardi, jeudi = une matière pour une histoire longue ; vendredi = tout ce qui est « À revoir » ; dimanche = les dossiers refaits et le bilan.
 
@@ -42,4 +43,4 @@ Court, en tunisien : ce qui est fini aujourd'hui, ce qui attend Rayen (une ou de
 
 ## Le passeport (Rayen, 30/12/2026)
 Chaque vidéo a un passeport : 12 étapes, un tampon par agent, avec la pièce et son empreinte. `python3 scripts/passeport.py`. Il refuse de sauter une étape, refuse que le fabricant juge, et casse le tampon si la pièce change après. Une vidéo ne s'appelle `PRET - ...` que si `passeport.py DOSSIER pret ID` répond PRET. Données et feuilles : en privé, dans `yt_shorts/0 - Suivi`, jamais ici.
-Les agents 0, 1 et 2 n'ont pas de tampon : ils servent toutes les vidéos à la fois (ordre, outils, idées).
+Les agents 0, 1, 2 et 12 n'ont pas de tampon : ils servent toutes les vidéos à la fois (ordre, outils, idées).

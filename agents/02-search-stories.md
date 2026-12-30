@@ -5,6 +5,7 @@
 > **Ensuite** : l'agent 11
 > **S'arrête** : 1 à 3 histoires trouvées, 15 appels web, 10 crédits vidIQ
 > **Compétence à lire** : `agents/competences/marketing.md`
+> **Avant de commencer** : son paragraphe dans `croissance/BRIEF.md` (agent 12)
 
 **Son travail en une phrase** : trouver sur YouTube, TikTok, Instagram et Facebook les histoires qui marchent, les **regarder en entier**, comprendre comment elles sont faites, et en tirer une **recette** que l'agent 11 transforme en histoire à nous (Pepper n'est pas obligatoire).
 

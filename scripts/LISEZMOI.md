@@ -3,6 +3,7 @@
 | Script | Agent | À quoi il sert |
 | --- | --- | --- |
 | `relais.py` | tous | où en est chaque vidéo, à qui le tour ; refuse un passage quand une pièce manque |
+| `etude.py` | 12 | les pourcentages (type, durée, jour, heure, pays) à partir de `croissance/observations.csv` |
 | `passeport.py` | tous | 12 tampons par vidéo, avec la pièce ; données en privé ; refuse PRET s'il en manque un |
 | `verifier_equipe.py` | 0 | contrôle les fiches : chaque agent a son entrée, sa sortie, son suivant, et tout fichier cité existe |
 | `etude_video.js` | 2 | regarder une vidéo entière dans le navigateur, sans la télécharger |
