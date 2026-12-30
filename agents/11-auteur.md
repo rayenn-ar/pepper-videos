@@ -24,7 +24,7 @@ C'est la priorité sur toute histoire nouvelle. Répondre à chaque point de la 
 - `python3 scripts/ranger_longue.py longues.json DOSSIER` jusqu'à ce qu'il dise BON. Il donne la durée, les chapitres, les sous-titres et la liste des plans, image ou clip.
 
 ## Écrire une histoire en Shorts (S)
-- Autant de parties qu'il en faut pour finir l'histoire, 3 à 8, 72 à 82 mots chacune. Partie 1 : l'étrange en 4 secondes, puis une question. Les suivantes : on apprend quelque chose, et c'est pire ou plus touchant que prévu. La dernière : la réponse, et une image qui serre le cœur ou fait rire.
+- Autant de parties qu'il en faut pour finir l'histoire, 3 à 8, 100 à 125 mots chacune (voir « Longueur »). Partie 1 : l'étrange en 4 secondes, puis une question. Les suivantes : on apprend quelque chose, et c'est pire ou plus touchant que prévu. La dernière : la réponse, et une image qui serre le cœur ou fait rire.
 - Chaque partie doit se comprendre seule : sur une vidéo pour enfants, YouTube n'affiche ni écran de fin ni fiche, donc rien ne mène à la partie suivante sauf le titre.
 - `python3 scripts/ranger_histoires.py` jusqu'à BON.
 
@@ -46,7 +46,7 @@ L'agent 2 laisse une recette dans `Veille`. En faire une histoire de Pepper :
 - **Compter** les objets d'une partie à l'autre (cinq boutons ou sept ?).
 - **Comparer** aux images déjà faites dans `refs/` : un mur nu ne peut pas porter des dessins.
 - **Chaque partie** commence par une phrase qui dit l'enjeu à elle seule.
-- 72 à 82 mots par partie.
+- 100 à 125 mots par partie, 40 à 55 s.
 
 ## Tenir le monde
 Avant d'écrire : lire l'onglet `Monde`. Après : y ajouter chaque lieu, objet, personnage ou règle nouvelle, avec l'histoire où il apparaît. Une contradiction se corrige dans l'histoire, pas dans le monde.

@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """ranger_histoires.py histoires.json DOSSIER [PREMIER] : vérifie des histoires et les range, un sous-dossier par histoire complète.
-Entrée : liste de {date, titre, idee, pourquoi, sources[], personnages, parties[{titre, description, action, voix}]}, voix en anglais, 30 s par partie.
+Entrée : liste de {date, titre, idee, pourquoi, sources[], personnages, parties[{titre, description, action, voix}]}, voix en anglais, 30 à 90 s par partie, viser 40 à 55 (Rayen, 29/12/2026).
 Ou bien les lignes de la feuille « Search Stories » (liste de listes, mêmes colonnes que COLONNES) : tout le dossier est refait à partir de la feuille.
 Sortie : DOSSIER/NNN - Titre/idee.txt et Short N - Titre/{text.txt, plan.txt, subtitles.srt}, et à côté DOSSIER.tableau.json (lignes à ajouter à la feuille).
 PREMIER = numéro de la première histoire : 101 pour l'onglet « Search Stories », les 100 premières ayant déjà leur numéro.
-Refuse et explique si une partie dépasse 31 s, si un clip dépasse 8,5 s ou si un guillemet n'est pas fermé. Aucun accès réseau, aucun texte gardé dans le dépôt."""
-import sys, os, re, json, shutil, textwrap
+Refuse et explique si une partie dépasse 90 s, si un clip dépasse 8,5 s ou si un guillemet n'est pas fermé. Aucun accès réseau, aucun texte gardé dans le dépôt."""
+import sys, os, re, json, math, shutil, textwrap
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import voix
 
@@ -32,7 +32,8 @@ def temps(v):
     return R, round(D, 1)
 
 
-def clips(R, D, k=5):
+def clips(R, D, k=None):
+    k = k or max(5, math.ceil(D / 6.5))
     n = len(R)
     ok = [i for i in range(n) if i == 0 or not (R[i][2][0].islower() or re.match(SUITE, R[i][2]))]
     k = min(k, len(ok))
@@ -101,15 +102,15 @@ def main(src, dst, premier=1):
         vus.add(h['titre'].lower())
         os.makedirs(base)
         open(base + '/idee.txt', 'w', encoding='utf8').write(
-            f"{h['titre']}\n{h['date']}, {N} Shorts de 30 s\n\nIDEE\n{h['idee']}\n\nPOURQUOI CA MARCHE\n{h['pourquoi']}\n\n"
+            f"{h['titre']}\n{h['date']}, {N} Shorts\n\nIDEE\n{h['idee']}\n\nPOURQUOI CA MARCHE\n{h['pourquoi']}\n\n"
             f"PERSONNAGES\n{h['personnages']}\n\nVU ICI (pour comprendre, ne pas copier)\n" + '\n'.join(h['sources']) + '\n')
         for n, p in enumerate(h['parties'], 1):
             ou = f"{h['titre']} {n}/{N}"
             R, D = temps(p['voix'])
             K = clips(R, D)
             titre = f"{p['titre']} | {h['titre']} {n}/{N}"
-            if D > 31:
-                pb.append(f"{ou} : {D} s, trop long de {round((D - 30.5) * 3.3)} mots environ")
+            if D > 90:
+                pb.append(f"{ou} : {D} s, trop long de {round((D - 90) * 2.5)} mots environ")
             if p['voix'].count('"') % 2:
                 pb.append(f"{ou} : guillemet non fermé")
             if len(K) < 5 or max(b - a for a, b, _ in K) > 8.5:
