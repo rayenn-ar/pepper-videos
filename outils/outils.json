@@ -423,7 +423,7 @@
    "nom": "FLUX.2 klein 4B sur Cloudflare Workers AI (IMAGES seulement, aucun clip)",
    "modele": "FLUX.2 klein 4B (Black Forest Labs), le même que dans notre carnet Colab",
    "licence_modele": "Poids ouverts : Apache 2.0. Mais la page Cloudflare du modèle renvoie, sous « Terms and License », aux conditions de Black Forest Labs (bfl.ai/legal/terms-of-service), pas à Apache 2.0 : texte non lu.",
-   "commercial": "non confirmé",
+   "commercial": "oui, lu le 30/12/2026 : conditions BFL (01/08/2026), l'usage commercial de « your Output » est excepté de l'interdiction 1.3(e) ; contrat Cloudflare 2.5.1, « retain all right, title and interest » ; rien n'y interdit le commercial (2.2.1). Un seul compte, jamais de contournement de quota (2.2.1 c, e). Nouvelle version du contrat le 15/01/2027 : à relire.",
    "endroit": "https://developers.cloudflare.com/workers-ai/models/flux-2-klein-4b/",
    "conditions_endroit": "Lu le 30/12/2026, page « data usage » : « You own, and are responsible for, your Customer Content », images produites comprises ; pas d'entraînement sur notre contenu. Cette page ne dit rien de l'usage commercial et renvoie au contrat https://www.cloudflare.com/terms/, non lu (accès non accordé).",
    "quota": "10 000 « neurons » gratuits par jour, retour à 00:00 UTC (01:00 à Tunis). Au-delà, sur l'offre gratuite : erreur, pas de facture. Prix : 104,20 par image jusqu'à 1 mégapixel (1024x1024), plus 21,48 par mégapixel d'image de référence. Calcul, pas mesure, en 768x1344 : environ 95 images par jour sans référence, 79 avec une référence de 1 mégapixel, 67 avec deux.",
