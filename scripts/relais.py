@@ -107,8 +107,8 @@ def manque(S, i, but):
             if p.get('src') and not os.path.exists(f('clips', i, p['src'])):
                 P.append(f"clips/{i}/{p['src']}")
         t = sum(p['duree'] for p in M['plans'])
-        if not i.startswith('L-') and not 29.95 <= t <= 60:
-            P.append(f'entre 30 et 60 s (le montage en fait {t:.2f})')
+        if not i.startswith('L-') and not 29.95 <= t <= 90:
+            P.append(f'entre 30 et 90 s (le montage en fait {t:.2f})')
     if but == 'a_revoir' and d.get('etat') == 'a_juger':
         A = [a for a in lire('qualite/avis.json', []) if a['id'] == i and a.get('version') == version(i)]
         if not A or A[-1].get('verdict') != 'a_revoir' or not (A[-1].get('bloquant') or A[-1].get('genant')):

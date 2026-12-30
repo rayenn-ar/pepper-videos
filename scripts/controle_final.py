@@ -24,7 +24,7 @@ def controler(v, longue=False):
     taille = (int(im['width']), int(im['height']))
     if taille != ((1920, 1080) if longue else (1080, 1920)):
         fautes.append(f'taille {taille[0]}x{taille[1]}')
-    if not longue and not 10 <= duree <= 60:
+    if not longue and not 10 <= duree <= 90:
         fautes.append(f'durée {duree:.1f} s pour un Short')
     f = lancer('ffmpeg', '-hide_banner', '-i', v, '-an', '-vf', f'blackdetect=d=0.4:pix_th=0.06,freezedetect=n=0.0005:d={9 if longue else 3}', '-f', 'null', '-')
     if f.returncode:

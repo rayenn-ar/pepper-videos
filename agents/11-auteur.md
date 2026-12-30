@@ -69,3 +69,9 @@ Un conte long est complet avec, dans son dossier : `source et plan`, `personnage
 
 ## Personnages (Rayen, 30/12/2026)
 **Pepper n'est pas obligatoire.** L'histoire choisit ses personnages, pas l'inverse. Pour chaque nouvelle histoire, se demander d'abord : qui la raconte le mieux ? Un vieux pêcheur, une gazelle, un robot, une petite fille : tout est permis si c'est notre dessin. Fiche avant la première image : allure, couleurs, un détail unique, caractère, voix. Garder Pepper seulement s'il sert l'histoire, ou dans les 100 histoires écrites pour lui. Jamais un personnage connu d'un studio.
+
+## Sécurité : trois règles (avis du 3, 30/12/2026, 9 histoires sur 9 renvoyées)
+1. **Jamais un enfant dehors la nuit, sur l'eau, en hauteur ou en forêt sans un adulte nommé** qui est là ou qui sait. Une phrase suffit (« Captain Flint goes first, with the lantern »), et elle fait souvent rire.
+2. On ne suit pas un inconnu, on n'envoie pas un petit vers une voix inconnue, on ne court pas devant une machine.
+3. Une règle posée au début tient jusqu'à la fin : relire les « toujours », « jamais », « chaque », les nombres et les mots comptés.
+Tics à couper : « Nobody… », « slowly », « in the middle of », « looks at X, then at Y », fin sur un mot écrit.

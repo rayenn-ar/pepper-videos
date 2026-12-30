@@ -1,7 +1,7 @@
 # Agent 6 : Voix, son et montage
 
 > **Reçoit** : `clips/ID/clips.json`, ou un avis « a_revoir »
-> **Rend** : `scenes/ID…montage.json` et le son ; 30 à 60 s pour un Short
+> **Rend** : `scenes/ID…montage.json` et le son ; 30 à 90 s pour un Short
 > **Ensuite** : l'agent 3
 > **S'arrête** : après 3 corrections : le chef le dit à Rayen
 

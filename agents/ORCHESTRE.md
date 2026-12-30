@@ -36,7 +36,7 @@ L'**agent père** est le chef d'orchestre (agent 0) : il donne le travail, véri
 | --- | --- | --- | --- |
 | `a_faire` | 4 Images | `refs/ID/plan.json` et une image par plan | chaque image existe, chaque plan a son prompt |
 | `images_pretes` | 5 Clips, **avec le Chrome de Rayen** | `clips/ID/clips.json` : fichier et secondes à garder | chaque plan a son clip |
-| `clips_prets` | 6 Montage | `scenes/ID…montage.json`, son compris | tous les fichiers là, 30 à 60 s |
+| `clips_prets` | 6 Montage | `scenes/ID…montage.json`, son compris | tous les fichiers là, 30 à 90 s |
 | `a_juger` | 3 Qualité | une ligne dans `qualite/avis.json` avec la version | l'avis porte sur cette version, sans BLOQUANT |
 | `a_revoir` | 6 ; il rend au 5 un clip fautif, au 4 une image de départ fautive | la correction | l'avis dit quoi corriger ; retour à `a_juger` |
 | `jugee_bonne` | 7 Emballage | `emballage/ID.json` | titre, numéro de partie, description |
