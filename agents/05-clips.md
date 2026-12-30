@@ -22,3 +22,5 @@ Déclencheur : Rayen ouvre Chrome et dit « clips ». Commencer par `python3 scr
 - 29/12/2026 : un objet qui doit sortir d'un endroit précis (la laine sous la porte) : le faire avec nos images de départ et de fin, l'IA l'invente ailleurs.
 - 29/12/2026 : demander 4 à 4,6 s et n'en garder que la partie bonne, souvent les 2 à 3 premières secondes.
 - 29/12/2026 : donner l'image de début **et** l'image de fin à Wan : visage, patte et bouche jouent, le décor et l'oreille ne bougent pas. C'est la recette pour un mouvement comme les anciens reels.
+
+- **Avant tout outil nouveau** : `python3 scripts/outil_du_jour.py --droit ID`. « NON » : on ne le propose pas à Rayen, on ne le lance pas.

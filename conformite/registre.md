@@ -13,6 +13,7 @@ Tenu par l'agent 10. Une ligne = un fait, l'adresse lue, la date.
 | FLUX.2 klein 4B (images) | Oui, Apache 2.0 pour le modèle ; la page ne parle pas à part des images produites | https://huggingface.co/black-forest-labs/FLUX.2-klein-4B | 30/12/2026 |
 | RIFE (fluidité) | Oui, MIT, code et modèles | https://github.com/hzwer/Practical-RIFE | 30/12/2026 |
 | Real-ESRGAN (agrandir) | Oui, BSD 3-Clause | https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE | 30/12/2026 |
+| Kaggle (cartes gratuites) | **STOP** : « internal, personal, non-commercial use » ; la chaîne veut gagner de l'argent | https://www.kaggle.com/terms | 30/12/2026 |
 | Police Baloo 2 | Oui, SIL Open Font License 1.1 | `polices/OFL-Baloo2.txt` | 29/12/2026 |
 
 ## Vidéos d'autres chaînes : STOP

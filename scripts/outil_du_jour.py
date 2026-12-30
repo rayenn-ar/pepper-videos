@@ -80,5 +80,19 @@ def plan_de_secours(pris, duree=30.):
             'et noter dans outils/journal.md quel quota a manqué.')
 
 
+def droit(ids):
+    """--droit ID[,ID] : a-t-on le droit de s'en servir pour une chaîne qui gagne de l'argent ? Code 0 seulement si « oui » partout."""
+    O = {o['id']: o for o in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'outils', 'outils.json'), encoding='utf8'))['outils']}
+    bon = True
+    for i in ids.split(','):
+        o = O.get(i)
+        ok = bool(o) and o['commercial'] == 'oui' and o['etat'] != 'ecarte'
+        bon &= ok
+        print(('OUI  ' if ok else 'NON  ') + i + ('' if ok else ' : inconnu, le faire vérifier par l’agent 10' if not o else f" : commercial « {o['commercial']} », {o['etat']}. {o['notes'][:160]}"))
+    return 0 if bon else 1
+
+
 if __name__ == '__main__':
+    if '--droit' in sys.argv:
+        sys.exit(droit(sys.argv[sys.argv.index('--droit') + 1]))
     sys.exit(main(sys.argv[1:]))

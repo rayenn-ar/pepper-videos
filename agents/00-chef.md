@@ -4,6 +4,7 @@
 > **Rend** : `orchestre/equipe.json` et un seul message à Rayen
 > **Ensuite** : personne : il attend Rayen
 > **S'arrête** : quand plus aucun agent ne peut avancer sans Rayen
+> **Compétence à lire** : `agents/competences/pilotage.md`
 
 Demandé par Rayen le 29/12/2026 : les agents ne sont plus attachés à une heure. Quand l'un finit, le suivant commence.
 

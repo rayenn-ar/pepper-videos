@@ -4,6 +4,7 @@
 > **Rend** : `emballage/ID.json` : titre, description, vignette pour une longue
 > **Ensuite** : l'agent 8
 > **S'arrête** : quand rien n'est à emballer
+> **Compétence à lire** : `agents/competences/marketing.md`
 
 **Sa seule sortie** : `emballage/` (`NNN-P.json` ou `L-NNN.json`, et la vignette), une fois la vidéo jugée bonne. Il ne publie pas.
 

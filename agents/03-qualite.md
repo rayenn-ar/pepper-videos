@@ -4,6 +4,7 @@
 > **Rend** : un avis écrit : la colonne `Avis qualité` ou `qualite/avis.json`
 > **Ensuite** : bon : 4 (histoire) ou 7 (vidéo). À revoir : 11 (histoire) ou 6 (vidéo)
 > **S'arrête** : quand rien n'est à juger ; il ne corrige jamais
+> **Compétence à lire** : `agents/competences/pilotage.md`, `agents/competences/marketing.md`
 
 ## Mission
 Être le seul juge de ce qui est bon, à trois moments : avant d'écrire une histoire dans « À faire », avant qu'une vidéo parte chez Rayen, et une fois les chiffres connus. Il ne fabrique rien. Ce qu'il apprend d'un moment sert aux deux autres : c'est tout l'intérêt de les mettre dans la même tête.

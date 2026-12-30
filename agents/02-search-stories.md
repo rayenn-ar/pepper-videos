@@ -4,6 +4,7 @@
 > **Rend** : une ligne dans `Veille`, avec la recette si la vidéo a été regardée en entier, et le dossier `4 - Idees trouvees`
 > **Ensuite** : l'agent 11
 > **S'arrête** : 1 à 3 histoires trouvées, 15 appels web, 10 crédits vidIQ
+> **Compétence à lire** : `agents/competences/marketing.md`
 
 **Son travail en une phrase** : trouver sur YouTube, TikTok, Instagram et Facebook les histoires qui marchent, les **regarder en entier**, comprendre comment elles sont faites, et en tirer une **recette** que l'agent 11 transforme en histoire à nous (Pepper n'est pas obligatoire).
 

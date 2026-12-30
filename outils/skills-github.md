@@ -20,3 +20,6 @@ Lus en partie, **rien n'est installé**. Les idées utiles sont réécrites dans
 | calesthio/OpenMontage | AGPL 3.0 | Très complet, trop lourd à lire à chaque fois. Ne pas copier son code dans notre dépôt |
 
 Avant d'installer un skill : le lire en entier, scripts compris, puis le « ey » de Rayen.
+
+## Marketing et pilotage (30/12/2026)
+Lus en partie, réécrits dans `agents/competences/` : vyralcontent/content-skills (MIT), AgriciDaniel/claude-youtube (MIT), anthropics/knowledge-work-plugins (Apache 2.0). Regardé et laissé : coreyhaines31/marketingskills (MIT, bon mais fait pour vendre des logiciels), adityaarsharma/youtube-marketing-skills (demande des clés Google).

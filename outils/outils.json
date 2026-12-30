@@ -232,7 +232,7 @@
    "commercial": "oui",
    "endroit": "https://colab.research.google.com/github/rayenn-ar/pepper-videos/blob/main/colab/Pepper_modeles_libres.ipynb",
    "conditions_endroit": "Page relue le 29/12/2026. Gratuit : carte non garantie, limites variables et non publiées, 12 h au plus. Interdits sur le gratuit : contrôle à distance, contourner le carnet pour une interface web, comptes multiples. Notre carnet n'a ni interface web ni tunnel. Usage commercial des résultats : pas mentionné sur cette page.",
-   "quota": "Non publié. Mesuré le 29/12/2026 sur une carte T4 gratuite, sans refus pendant environ 1 h 10 : 18 images et 6 clips. Image 768x1344 en 20 à 25 s ; clip de 3 s en 480x832 en 6,7 min, clip de 2 s en 4,4 min ; agrandir 3 s en 1080x1920 : 30 s.",
+   "quota": "Non publié. Mesuré le 29/12/2026 sur une carte T4 gratuite, sans refus pendant environ 1 h 10 : 18 images et 6 clips. Image 768x1344 en 20 à 25 s ; clip de 3 s en 480x832 en 6,7 min, clip de 2 s en 4,4 min ; agrandir 3 s en 1080x1920 : 30 s. Le 30/12/2026 à 00:53 : carte coupée, « limites d'utilisation », après 57 images et 12 clips.",
    "clips_par_jour": 6,
    "carte_bancaire": false,
    "image_depart": true,
@@ -306,8 +306,8 @@
     "https://www.kaggle.com/docs/notebooks",
     "https://github.com/kayas881/WanGP-Kaggle"
    ],
-   "verifie_le": "2026-12-29",
-   "notes": "ÉCARTÉ : la chaîne doit gagner de l'argent et Kaggle interdit l'usage commercial. Techniquement c'était le meilleur quota gratuit : 17 à 28 clips par jour, à 9 à 15 minutes par clip (chiffre d'un dépôt, durée du clip non précisée). Vérification du téléphone : non confirmée."
+   "verifie_le": "2026-12-30",
+   "notes": "ÉCARTÉ : la chaîne doit gagner de l'argent et Kaggle interdit l'usage commercial. Techniquement c'était le meilleur quota gratuit : 17 à 28 clips par jour, à 9 à 15 minutes par clip (chiffre d'un dépôt, durée du clip non précisée). Vérification du téléphone : non confirmée. Relu le 30/12/2026 dans le Chrome de Rayen : toujours « internal, personal, non-commercial use ». Mesuré ce jour-là avant l'arrêt : moteur prêt en 21 s, 30 images en 12 min, 2 T4. Ne pas y revenir pour la chaîne."
   },
   {
    "id": "wan22-modal",
@@ -316,7 +316,7 @@
    "licence_modele": "Apache 2.0",
    "commercial": "non confirmé",
    "endroit": "https://modal.com",
-   "conditions_endroit": "Usage commercial non traité sur les pages lues. Fait pour être lancé par programme.",
+   "conditions_endroit": "Conditions lues le 30/12/2026 : « Customer's internal business », les résultats appartiennent au client. Moyen de paiement obligatoire, même pour le crédit offert.",
    "quota": "30 dollars de calcul par mois offerts, soit environ 8,8 h de RTX PRO 6000 à 3,39 dollars l'heure.",
    "clips_par_jour": null,
    "carte_bancaire": true,
@@ -333,7 +333,7 @@
     "https://modal.com/pricing",
     "https://modal.com/docs/guide/billing"
    ],
-   "verifie_le": "2026-12-29",
+   "verifie_le": "2026-12-30",
    "notes": "ÉCARTÉ : moyen de paiement obligatoire. Au-delà du crédit, l'usage est facturé. Si Rayen avait un jour une carte, ce serait la première option automatique à étudier, avec un plafond de dépense."
   },
   {

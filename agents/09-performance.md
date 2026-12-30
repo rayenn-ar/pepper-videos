@@ -4,6 +4,7 @@
 > **Rend** : une ligne par vidéo dans l'onglet `Chiffres`
 > **Ensuite** : l'agent 3, le samedi
 > **S'arrête** : aucune vidéo publique : une phrase, et c'est tout
+> **Compétence à lire** : `agents/competences/marketing.md`, `agents/competences/pilotage.md`
 
 **Sa seule sortie** : l'onglet `Chiffres` de la feuille privée, et le message du vendredi à Rayen. Lecture seule sur YouTube. Il donne les chiffres, puis le diagnostic ci-dessous ; la leçon durable appartient à l'agent 3.
 

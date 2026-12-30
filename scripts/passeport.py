@@ -2,11 +2,12 @@
 """passeport.py : prouve par quels agents une vidéo est passée. Les données restent en privé (DOSSIER), jamais dans ce dépôt.
 passeport.py DOSSIER nouveau ID "titre"
 passeport.py DOSSIER tampon ID ETAPE --par QUI --piece FICHIER [--note "..."]   refuse si l'étape d'avant manque, si la pièce manque, ou si le juge est le fabricant
+  pour l'étape « droits » : ajouter --outils ID[,ID] (les id de outils/outils.json)
 passeport.py DOSSIER voir [ID]          une ligne par vidéo
 passeport.py DOSSIER ecrire SORTIE      SORTIE/ID.txt pour chaque vidéo et SORTIE/SUIVI.txt
 passeport.py DOSSIER pret ID            code 0 seulement si la vidéo peut s'appeler PRET
 Une pièce qui change après son tampon casse le tampon, et tous ceux d'après."""
-import sys, os, json, hashlib, datetime
+import sys, os, json, hashlib, datetime, subprocess
 ETAPES = [  # clé, agent, ce qu'il fait, fabricant à ne pas confondre avec le juge
     ('texte', 11, "Auteur : le texte est écrit", None),
     ('avis_texte', 3, "Qualité : le texte est accepté", 'texte'),
@@ -73,6 +74,10 @@ def main(a):
             sys.exit(f"REFUS : il manque d'abord « {CLES[n]} » ({ETAPES[n][2]})")
         if not par or (k != 'ey' and not (piece and os.path.exists(piece))):
             sys.exit('REFUS : il faut --par et une --piece qui existe')
+        if k == 'droits':
+            ids = opt('--outils')
+            if not ids or subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'outil_du_jour.py'), '--droit', ids]).returncode:
+                sys.exit('REFUS : « droits » demande --outils ID[,ID], tous permis pour une chaîne qui gagne de l’argent')
         fab = ETAPES[c][3]
         if fab and v['tampons'][fab]['par'] == par:
             sys.exit('REFUS : celui qui a fabriqué ne juge pas')

@@ -4,6 +4,7 @@
 > **Rend** : une histoire « À juger » dans la feuille, et l'onglet `Monde` à jour
 > **Ensuite** : l'agent 3
 > **S'arrête** : 10 histoires S ou 6 histoires L en attente ; 2 corrections
+> **Compétence à lire** : `agents/competences/marketing.md`
 
 ## Ses sorties
 Les histoires, dans la feuille privée : `Search Stories` (ligne S) et `Histoires longues` (ligne L). Et l'onglet `Monde` : ce qui est vrai chez Pepper. Il écrit avec l'état **« À juger »**, jamais « À faire » : c'est l'agent 3 qui ouvre la porte.
