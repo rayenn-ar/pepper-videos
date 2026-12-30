@@ -38,3 +38,6 @@ Demandé par Rayen le 30/12/2026 : chaque jour, comprendre **quand** publier, **
 - Une vidéo pour enfants n'a ni notification ni commentaire : un abonné voit mal la suivante. Les **playlists** et les **séries** remplacent la cloche.
 - Le pays d'une chaîne n'est pas le pays de ses spectateurs. Le vrai chiffre d'Europe vient de nos statistiques (YouTube Studio, Audience, Zones géographiques), quand il y aura des vues.
 - Pas d'achat de vues, pas d'échange d'abonnements, pas de message à des inconnus.
+
+## Le registre des recommandations (audit, étape 3, 30/12/2026)
+Feuille privée, onglet `Recommandations` : constat, preuve, action, priorité, confiance, comment on mesure. Le 9 et le 12 ajoutent une ligne ; seul Rayen remplit « Décision ». Après l'action, le 9 écrit le résultat. Sans chiffre : confiance « Faible ». Jamais effacer une ligne, même refusée.

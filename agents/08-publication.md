@@ -29,3 +29,6 @@ Compte **@peppermysteryhill** (« Pepper's Mystery Hill »), transformé en comp
   5. « Partager », attendre « Votre reel a été partagé », rouvrir le reel pour vérifier, écrire le lien dans la feuille.
 - Instagram n'a pas de mode privé : une vidéo y va seulement quand elle est déjà publique sur YouTube, et que le « ey » de Rayen dit aussi Instagram pour cette vidéo.
 - Les 49 anciennes publications : il les archive depuis son téléphone, le site web ne sait que supprimer. Ne jamais supprimer.
+
+## Le calendrier et les approbations (audit, étape 3, 30/12/2026)
+Feuille privée, onglet `Calendrier` : une ligne par vidéo, date, heure de Tunis, état, case « Ey » par plateforme, case « Publiée ». Le 8 tient l'état et la case « Publiée ». Une case « Ey » cochée est une **demande** : le chef la répète à Rayen avec le titre exact, et rien ne sort sans son « ey » écrit dans la conversation. Une histoire ne commence que quand toutes ses parties sont prêtes.
