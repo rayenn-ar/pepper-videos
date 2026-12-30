@@ -26,6 +26,7 @@ Dans une conversation avec Rayen, le chef est Claude. Le matin, c'est la tâche 
 | Vidéos | 4 images → 5 clips → 6 montage → 3 juge → si `a_revoir`, 6 corrige → 3 rejuge → 7 emballe → 8 envoie en privé | c'est à Rayen (Chrome, écouter, « ey »), ou après 3 corrections |
 | Marketing | 12 étudie le marché et met le brief à jour, **avant** que 2, 11, 7 et 8 ne commencent | une fois par jour |
 | Outils | 1 cherche ; le jeudi 10 vérifie les droits à la place | une fois par jour |
+| Chiffres, chaque jour | 9 ajoute une ligne par vidéo dans `Chiffres par jour` | une fois par jour ; aucune vidéo publique : rien |
 | Chiffres, le samedi | 9 lit les chiffres → 3 en tire une leçon → la leçon va dans la fiche de 11 et 2 | une fois par semaine, et seulement s'il y a une vidéo publique |
 
 Le 12 passe en premier. Ensuite les autres voix jouent en même temps. Dans une voix, on attend le précédent.

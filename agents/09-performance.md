@@ -9,6 +9,13 @@
 
 **Sa seule sortie** : l'onglet `Chiffres` de la feuille privée, et le message du vendredi à Rayen. Lecture seule sur YouTube. Il donne les chiffres, puis le diagnostic ci-dessous ; la leçon durable appartient à l'agent 3.
 
+## Chaque jour (audit, étape 2, 30/12/2026)
+Ajouter à la fin de l'onglet `Chiffres par jour` de la feuille privée une ligne par vidéo publique et par plateforme. **Ne jamais modifier ni effacer une ligne d'avant** : c'est l'historique que Windsor (30 jours) ne garde pas.
+1. YouTube, Windsor, `date_preset` `last_30d` : `video`, `published_at`, `privacy_status`, `video_view_count`, `video_like_count` ; puis `subscriber_count` et `average_view_percentage`.
+2. Instagram : pareil, seulement quand `get_connectors` montre `instagram`.
+3. Une seule ligne par vidéo et par jour. Un chiffre absent reste vide avec « pas de donnée » dans la note, jamais 0.
+4. Une vidéo publique sans « ey » dans `statut.json`, ou deux fois le même titre : le dire au chef. Ne rien changer sur YouTube.
+
 ## Le vendredi
 1. `python3 scripts/relais.py --agent 9` donne les vidéos `publiee`. Aucune : le dire en une phrase et s'arrêter.
 2. Windsor, source `youtube`, compte `285159`, sur 7 jours, avec `video`, `video_title`, `views`, `engaged_views`, `average_view_duration`, `average_view_percentage`, `subscribers_gained`. Vérifier que la chaîne est `UCFJyAUVc574QSpFc17GrGRw`. Les chiffres ont un à deux jours de retard : écrire jusqu'à quelle date ils vont.
