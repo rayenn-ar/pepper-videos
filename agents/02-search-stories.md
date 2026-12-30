@@ -84,6 +84,7 @@ C'est la seule matière que l'on a le droit de reprendre telle quelle : l'histoi
 - 29/12/2026 : dans une recherche YouTube, 20 titres « part N » sur 25 ont moins de 100 vues. Commencer le titre par l'étrange, le numéro à la fin.
 - 29/12/2026 : un compte qui promet une suite et ne la donne pas se fait réclamer en commentaire. Toujours finir une histoire commencée.
 - 29/12/2026 : sur 22 vidéos longues de chats en tête, 12 durent entre 2 et 7 minutes. Échantillon petit, à reprendre.
+- 30/12/2026 : sans le Chrome de Rayen ni crédits vidIQ, aucune vue ne se lit sur YouTube ou TikTok (navigateur du cloud bloqué, WebFetch vide). 15 appels pour rien : ces jours-là, faire plutôt la matière libre de droits (Gutenberg, Wikisource).
 - 29/12/2026 : première vidéo regardée en entier dans notre format (3D, verticale, 64 s, 1,5 million de vues). Le problème arrive avant la 5e seconde, un plan toutes les 2,2 s environ, une émotion par plan. Un seul cas : « non confirmé » tant qu'il n'y en a pas trois.
 
 ## Contes pour l'auteur (Rayen, 29/12/2026)
