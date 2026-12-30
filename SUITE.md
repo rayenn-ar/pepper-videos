@@ -18,7 +18,8 @@ Lire ensuite : `agents/00-chef.md` (l'agent père), `agents/ORCHESTRE.md` (qui f
 - **001-2** : 10 images et leur plan sont dans `refs/001-2/`. Il faut 6 clips : ouvrir le Chrome de Rayen quand il dit « clips ».
 - **001-3** : 9 images de départ et leur plan sont dans `refs/001-3/`. Même chose : clips quand il dit « clips ».
 - **Histoires 101, 102, 103** : acceptées par l'agent 3 le 29/12/2026, « À faire ».
-- **Histoire 104** : première écrite à partir d'une recette de l'agent 2. « À juger ».
+- **Histoires 104 et 105** : acceptées par l'agent 3 le 30/12/2026, « À faire » (104 au 2e passage, 105 au 1er). Ses remarques pour l'agent 4 sont dans la colonne `Avis qualité`.
+- **101, 102, 103 dans la feuille** : encore l'ancien texte, 30 à 31 s par partie. Si une version longue existe sur le PC de Rayen, la recopier dans la feuille ; sinon l'agent 11 les allonge avant fabrication.
 
 ## Accords de Rayen
 Le chef ne fait rien de cette liste sans « oui » écrit ici, avec la date et ses mots.
@@ -49,3 +50,10 @@ Texte accepté par l'agent 3 le 29/12/2026, 5 min 20 ; `a_faire`, au tour de l'a
 - 101 à 104 se suivent par passeport, en privé sur le PC de Rayen (`0 - Suivi`), pas dans `statut.json`.
 - Pepper n'est pas obligatoire (fiches 2, 4, 11).
 - **Agent 12, marketing** (Rayen, 30/12/2026, 02:28) : étude chaque jour, brief lu par les autres. `agents/12-marketing.md`.
+
+## Passage du chef, 30/12/2026, 10:12
+- 12 : Royaume-Uni, 69 Shorts au total. Comédie en tête ; l'avance des 46 à 60 s ne tient plus ; rester sous 60 s.
+- 2 : rien trouvé, il ne lit pas les vues sans le Chrome de Rayen. Il reste 3 crédits vidIQ : demain, un seul de 12 ou 2 pourra chercher, si les crédits gratuits reviennent.
+- 1 : aucun nouvel endroit gratuit pour les clips. Cloudflare Workers AI pour les images : droit noté « oui » dans le registre par une autre session le même jour ; l'agent 10 relit jeudi. Il faudrait un compte, donc Rayen.
+- Vidéos : rien à faire sans le Chrome de Rayen. Aucun envoi en privé.
+- `ranger_histoires.py` accepte maintenant 30 à 90 s (il refusait plus de 31 s) ; fiche 11 mise à la même règle.
