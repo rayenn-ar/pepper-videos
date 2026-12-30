@@ -46,5 +46,5 @@ Texte d'un clip = **un geste + un mouvement de caméra + ce qui reste fixe**. Ne
 ## Limites
 - La carte gratuite n'est pas garantie et sa limite n'est pas publiée. Refus = `python3 scripts/outil_du_jour.py --panne wan22-colab`, et on passe à l'outil suivant. Jamais un deuxième compte.
 - Quand il saute, son oreille pliée se soulève un instant, puis retombe (plan 1 de l'essai).
-- La session efface tout quand elle se ferme.
+- **La session efface tout quand elle se ferme, et la carte gratuite peut être coupée sans prévenir** (30/12/2026, 00:53 : 57 images et 12 clips perdus, rien n'avait été téléchargé). Règle : `files.download` après chaque lot de 30 images et après chaque clip, jamais à la fin. Images de tous les Shorts d'abord : `monter` marche sans clip.
 - Dépôt public : n'y mettre le plan d'une histoire que lorsqu'on la fabrique.
