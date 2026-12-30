@@ -23,7 +23,7 @@ def plan(p, i, clips, base, tmp):
     n = round(p['duree'] * F)
     src = os.path.join(clips, p.get('src') or '-')
     reel = os.path.exists(src)
-    cle = hashlib.md5(('v3' + json.dumps(p, sort_keys=True) + f'{W}x{H}' + str(reel) + (str(os.path.getsize(src)) if reel else '')).encode()).hexdigest()[:10]
+    cle = hashlib.md5(('v3' + json.dumps(p, sort_keys=True) + f'{W}x{H}' + str(reel) + (str(os.path.getsize(src)) if reel else '') + (hashlib.md5(open(os.path.join(base, p['secours']), 'rb').read()).hexdigest() if p.get('secours') and os.path.exists(os.path.join(base, p['secours'])) else '')).encode()).hexdigest()[:10]
     out = f"{tmp}/{i:02d}_{cle}.mp4"
     if os.path.exists(out):
         return out, reel
