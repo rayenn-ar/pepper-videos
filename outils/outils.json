@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-29",
+ "mis_a_jour": "2026-12-30",
  "outils": [
   {
    "id": "google-flow",
@@ -397,8 +397,8 @@
    "licence_modele": "sans objet",
    "commercial": "non confirmé",
    "endroit": "https://lightning.ai",
-   "conditions_endroit": "Téléphone demandé contre les abus. Usage commercial et pays : non précisés sur la page des prix.",
-   "quota": "Aucun nombre d'heures de carte graphique gratuites affiché pour le plan gratuit ; seul un studio sans carte graphique est clairement gratuit.",
+   "conditions_endroit": "Conditions lues le 30/12/2026 (sans date de mise à jour) : usage limité à « solely for Customer's internal business purposes » (2.1) ; l'article 2.5(g)(iv) interdit « commercial activities and/or sales without Lightning AI's prior written consent ». Portée exacte à trancher par l'agent 10 si on y revient. Rien d'explicite sur la propriété des résultats.",
+   "quota": "Aide « Billing » lue le 30/12/2026 : crédits offerts UNE SEULE FOIS aux comptes gratuits éligibles, montant non indiqué, modifiable à tout moment. Les crédits mensuels (40) sont décrits seulement pour l'offre payante Pro.",
    "clips_par_jour": null,
    "carte_bancaire": false,
    "image_depart": null,
@@ -411,10 +411,93 @@
    "etat": "ecarte",
    "rang": 12,
    "sources": [
-    "https://lightning.ai/pricing"
+    "https://lightning.ai/docs/platform/overview/faq/billing",
+    "https://lightning.ai/legal/terms-and-conditions",
+    "https://lightning.ai/pricing (lue le 29/12/2026, non relue le 30/12/2026 : accès non accordé)"
    ],
-   "verifie_le": "2026-12-29",
-   "notes": "ÉCARTÉ : pas de quota gratuit de carte graphique confirmé. À revoir si la page change."
+   "verifie_le": "2026-12-30",
+   "notes": "ÉCARTÉ, confirmé le 30/12/2026 : le gratuit ne revient pas (don unique) et les conditions demandent un accord écrit pour des activités commerciales. À revoir seulement si ces deux points changent."
+  },
+  {
+   "id": "flux2-klein-cloudflare",
+   "nom": "FLUX.2 klein 4B sur Cloudflare Workers AI (IMAGES seulement, aucun clip)",
+   "modele": "FLUX.2 klein 4B (Black Forest Labs), le même que dans notre carnet Colab",
+   "licence_modele": "Poids ouverts : Apache 2.0. Mais la page Cloudflare du modèle renvoie, sous « Terms and License », aux conditions de Black Forest Labs (bfl.ai/legal/terms-of-service), pas à Apache 2.0 : texte non lu.",
+   "commercial": "non confirmé",
+   "endroit": "https://developers.cloudflare.com/workers-ai/models/flux-2-klein-4b/",
+   "conditions_endroit": "Lu le 30/12/2026, page « data usage » : « You own, and are responsible for, your Customer Content », images produites comprises ; pas d'entraînement sur notre contenu. Cette page ne dit rien de l'usage commercial et renvoie au contrat https://www.cloudflare.com/terms/, non lu (accès non accordé).",
+   "quota": "10 000 « neurons » gratuits par jour, retour à 00:00 UTC (01:00 à Tunis). Au-delà, sur l'offre gratuite : erreur, pas de facture. Prix : 104,20 par image jusqu'à 1 mégapixel (1024x1024), plus 21,48 par mégapixel d'image de référence. Calcul, pas mesure, en 768x1344 : environ 95 images par jour sans référence, 79 avec une référence de 1 mégapixel, 67 avec deux.",
+   "clips_par_jour": 0,
+   "carte_bancaire": null,
+   "image_depart": null,
+   "image_fin": null,
+   "duree_max_s": null,
+   "resolution": "768x1344 voulu ; tailles et nombre de références acceptés non confirmés",
+   "vertical": null,
+   "qui_lance": "claude",
+   "a_faire_une_fois": "Rien avant l'avis de l'agent 10. Ensuite : créer un compte Cloudflare gratuit et une clé limitée à Workers AI, tapée par Rayen, jamais dans le dépôt. S'arrêter si une carte bancaire est demandée.",
+   "etat": "a_tester",
+   "rang": 10,
+   "sources": [
+    "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+    "https://developers.cloudflare.com/workers-ai/models/flux-2-klein-4b/",
+    "https://developers.cloudflare.com/workers-ai/platform/data-usage/",
+    "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
+   ],
+   "verifie_le": "2026-12-30",
+   "notes": "En attente d'essai. Intérêt : faire les images ici et garder la carte Colab pour les clips. Gain modeste : les 57 images du 30/12/2026, à 20-25 s l'une, représentent environ 20 min de carte, soit 3 clips de 3 s. Ne remplace pas Colab pour le mouvement : aucun modèle vidéo sur la page des prix. clips_par_jour = 0 exprès, pour que outil_du_jour.py ne le propose jamais pour un clip. POUR L'AGENT 10 : 1) conditions Black Forest Labs : usage commercial des images, s'appliquent-elles chez Cloudflare, contenu pour enfants, mention IA ; 2) contrat Cloudflare : usage commercial sur l'offre gratuite, âge, pays. NON CONFIRMÉ aussi : carte bancaire à l'inscription, accès depuis la Tunisie et depuis la machine de Claude. Des messages du forum Cloudflare parlent de quota refusé alors que le compteur affiche 0 (titres vus, pas lus)."
+  },
+  {
+   "id": "sagemaker-studio-lab",
+   "nom": "Amazon SageMaker Studio Lab",
+   "modele": "au choix",
+   "licence_modele": "sans objet",
+   "commercial": "non confirmé",
+   "endroit": "Amazon SageMaker Studio Lab (AWS)",
+   "conditions_endroit": "Non lues.",
+   "quota": "Fermé aux nouveaux clients. Anciens comptes : 4 h de carte par 24 h.",
+   "clips_par_jour": null,
+   "carte_bancaire": null,
+   "image_depart": null,
+   "image_fin": null,
+   "duree_max_s": null,
+   "resolution": null,
+   "vertical": null,
+   "qui_lance": "rayen",
+   "a_faire_une_fois": "Rien.",
+   "etat": "ecarte",
+   "rang": 13,
+   "sources": [
+    "https://gpuperhour.com/blog/free-cloud-gpus-and-credits (cite la page AWS studio-lab-availability-change)"
+   ],
+   "verifie_le": "2026-12-30",
+   "notes": "ÉCARTÉ : plus d'inscription possible. Lu le 30/12/2026 dans un comparatif qui cite AWS ; page AWS non ouverte."
+  },
+  {
+   "id": "paperspace-gradient",
+   "nom": "Paperspace Gradient gratuit (DigitalOcean)",
+   "modele": "au choix",
+   "licence_modele": "sans objet",
+   "commercial": "non confirmé",
+   "endroit": "https://docs.digitalocean.com/products/paperspace/pricing/",
+   "conditions_endroit": "Non lues.",
+   "quota": "Carte M4000 de 8 Go, arrêt automatique après 6 h ; disponibilité réelle non confirmée.",
+   "clips_par_jour": null,
+   "carte_bancaire": null,
+   "image_depart": null,
+   "image_fin": null,
+   "duree_max_s": null,
+   "resolution": null,
+   "vertical": null,
+   "qui_lance": "rayen",
+   "a_faire_une_fois": "Rien.",
+   "etat": "ecarte",
+   "rang": 14,
+   "sources": [
+    "https://gpuperhour.com/blog/free-cloud-gpus-and-credits (cite la page de prix DigitalOcean)"
+   ],
+   "verifie_le": "2026-12-30",
+   "notes": "ÉCARTÉ : 8 Go et une carte ancienne, moins que la T4 (16 Go) pour laquelle notre carnet est réglé. Lu le 30/12/2026 dans un comparatif ; page officielle non ouverte, conditions non lues."
   }
  ],
  "groupes": {
