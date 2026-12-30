@@ -437,7 +437,7 @@
    "vertical": null,
    "qui_lance": "claude",
    "a_faire_une_fois": "Rien avant l'avis de l'agent 10. Ensuite : créer un compte Cloudflare gratuit et une clé limitée à Workers AI, tapée par Rayen, jamais dans le dépôt. S'arrêter si une carte bancaire est demandée.",
-   "etat": "a_tester",
+   "etat": "teste",
    "rang": 10,
    "sources": [
     "https://developers.cloudflare.com/workers-ai/platform/pricing/",
@@ -446,7 +446,7 @@
     "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
    ],
    "verifie_le": "2026-12-30",
-   "notes": "En attente d'essai. Intérêt : faire les images ici et garder la carte Colab pour les clips. Gain modeste : les 57 images du 30/12/2026, à 20-25 s l'une, représentent environ 20 min de carte, soit 3 clips de 3 s. Ne remplace pas Colab pour le mouvement : aucun modèle vidéo sur la page des prix. clips_par_jour = 0 exprès, pour que outil_du_jour.py ne le propose jamais pour un clip. POUR L'AGENT 10 : 1) conditions Black Forest Labs : usage commercial des images, s'appliquent-elles chez Cloudflare, contenu pour enfants, mention IA ; 2) contrat Cloudflare : usage commercial sur l'offre gratuite, âge, pays. NON CONFIRMÉ aussi : carte bancaire à l'inscription, accès depuis la Tunisie et depuis la machine de Claude. Des messages du forum Cloudflare parlent de quota refusé alors que le compteur affiche 0 (titres vus, pas lus)."
+   "notes": "Essayé le 30/12/2026 : 107 images en 768x1344 dans la journée avant la fin du quota, 5 à 10 s chacune, références sous 512x512. Trois personnages ensemble : corps mélangés, refaire une fois sur deux. Intérêt : faire les images ici et garder la carte Colab pour les clips. Gain modeste : les 57 images du 30/12/2026, à 20-25 s l'une, représentent environ 20 min de carte, soit 3 clips de 3 s. Ne remplace pas Colab pour le mouvement : aucun modèle vidéo sur la page des prix. clips_par_jour = 0 exprès, pour que outil_du_jour.py ne le propose jamais pour un clip. POUR L'AGENT 10 : 1) conditions Black Forest Labs : usage commercial des images, s'appliquent-elles chez Cloudflare, contenu pour enfants, mention IA ; 2) contrat Cloudflare : usage commercial sur l'offre gratuite, âge, pays. NON CONFIRMÉ aussi : carte bancaire à l'inscription, accès depuis la Tunisie et depuis la machine de Claude. Des messages du forum Cloudflare parlent de quota refusé alors que le compteur affiche 0 (titres vus, pas lus)."
   },
   {
    "id": "sagemaker-studio-lab",
