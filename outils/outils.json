@@ -2,6 +2,32 @@
  "mis_a_jour": "2026-12-30",
  "outils": [
   {
+   "id": "moteur-3d",
+   "nom": "Moteur 3D maison",
+   "modele": "three.js 0.170 + nos personnages",
+   "licence_modele": "three.js : MIT ; personnages et décors faits par nous",
+   "commercial": "oui",
+   "endroit": "moteur/",
+   "conditions_endroit": "Aucune : tourne dans la session Claude.",
+   "quota": "Sans limite. Mesuré le 30/12/2026 : environ 2 s de calcul par image sur 2 cœurs, un Short de 45 s à 24 images/s en 35 minutes.",
+   "clips_par_jour": 99,
+   "carte_bancaire": false,
+   "image_depart": true,
+   "image_fin": true,
+   "duree_max_s": 60,
+   "resolution": "1080x1920 (calculé en 810x1440 puis agrandi)",
+   "vertical": true,
+   "qui_lance": "Claude",
+   "a_faire_une_fois": "rien",
+   "etat": "teste",
+   "rang": 0,
+   "sources": [
+    "mesures du 30/12/2026 dans la session"
+   ],
+   "verifie_le": "2026-12-30",
+   "notes": "Premier choix pour tous les plans. A fait Lighthouse 2 et 3."
+  },
+  {
    "id": "google-flow",
    "nom": "Google Flow (Veo 3.1 Lite ou Omni 1.2 Flash)",
    "modele": "Veo 3.1 Lite et Omni 1.2 Flash (Google, pas open source)",

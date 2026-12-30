@@ -9,7 +9,7 @@ Un plan : {"duree": s, "src": "clip3.mp4", "de": s, "a": s, "zoom": 1.0, "x": 0.
 Chaque plan est un fichier à part, gardé dans _plans/ : changer un plan ne refait que celui-là."""
 import sys, os, json, subprocess, hashlib, re
 
-F, W, H = 30, 1080, 1920
+F, W, H = int(os.environ.get('IPS', '30')), 1080, 1920
 ENC = ['-an', '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-r', str(F), '-video_track_timescale', '15360']
 
 
@@ -40,7 +40,7 @@ def plan(p, i, clips, base, tmp):
         # ralenti : images intermédiaires calculées, sinon le mouvement saccade
         # même chose pour un clip à 16 images/s (Wan) joué à vitesse normale
         ips = eval(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-show_entries', 'stream=r_frame_rate', '-of', 'csv=p=0', src], capture_output=True, text=True).stdout.strip().strip(',') or '30', {'__builtins__': {}})
-        vit += f",minterpolate=fps={F}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1" if ips / k < 23 else f",fps={F}"
+        vit += f",minterpolate=fps={F}:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:vsbmc=1" if ips / k < 22 else f",fps={F}"
         ent = ['-ss', str(p['de']), '-t', str(p['a'] - p['de'] + .3), '-i', src]   # un peu de marge : l'interpolation mange les dernières images
         vf = f"{vit},{cadre}{lent}{fin},unsharp=5:5:0.4:5:5:0,tpad=stop_mode=clone:stop_duration=1,format=yuv420p"
     else:

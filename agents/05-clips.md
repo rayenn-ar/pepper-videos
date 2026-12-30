@@ -3,18 +3,45 @@
 > **Reçoit** : `refs/ID/plan.json`, et l'accord permanent de Rayen (SUITE.md)
 > **Rend** : `clips/ID/` et `clips.json`
 > **Ensuite** : l'agent 6
-> **S'arrête** : plus de crédit nulle part (PLAN C), ou le Chrome fermé
+> **S'arrête** : jamais pour un quota : il passe à l'outil suivant, et le moteur 3D n'en a pas
 
 **Sa sortie** : `clips/ID/` avec `clips.json`, et le compte de ce qu'il a consommé (`outils/usage.json`, une ligne dans `outils/journal.md`). Il ne choisit pas l'outil : `outils/PROTOCOLE.md` le fait.
 
 Déclencheur : Rayen ouvre Chrome et dit « clips ». Commencer par `python3 scripts/relais.py --agent 5` ; prendre les images et les prompts de `refs/ID/plan.json`, sans les réécrire. Regarder chaque clip en planche, noter dans `clips.json` le fichier et les secondes à garder (modèle : `clips/001-1/clips.json`), puis `relais.py passer ID clips_prets --agent 5`. Un plan impossible à animer revient au 4 : `passer ID a_faire --agent 5`, avec la raison dans `clips.json`.
 
 - Short : 5 à 6 clips, et un essai raté en plus à prévoir. Vidéo longue : seulement les plans marqués CLIP dans `plan.txt` (2 par chapitre), le reste est une image avec un lent travelling.
-- **Libre et gratuit d'abord** (demande de Rayen, 29/12/2026) : notre carnet Colab, mode d'emploi dans `colab/LISEZMOI.md`. Il fait les images et le mouvement au même endroit. Flow et MiniMax ne servent plus qu'en secours.
+- **Libre et gratuit d'abord** : le moteur 3D, puis la liste « Quel outil » plus bas. Carnet Colab : `colab/LISEZMOI.md`.
 - **Il travaille avec Rayen** : Colab, Google Flow et Hugging Face passent par son Chrome (le connecteur Hugging Face de Claude ne lance pas de clip). Pour tous les plans de Pepper, Wan d'abord : il garde l'oreille pliée, Flow la redresse. Après 10:00, quand les crédits Flow reviennent ; éviter 15:00 à 18:00.
 - Télécharger chaque clip **dès qu'il est prêt** : un onglet rechargé perd le clip.
 - Avant de le ranger, le mettre à côté de son image de départ : même poil, même couleur, même oreille pliée, même décor. Sinon le refaire, une fois ; après deux échecs, garder l'image du moteur.
 - Prompt : un seul plan continu, une action, l'émotion du visage, le vent, un lent travelling avant, « No text, nobody speaks ».
+
+## La qualité à tenir, ou mieux (demande de Rayen, 30/12/2026)
+Son modèle : le clip du chaton devant le phare (4 s, 24 images/s). Un plan part au montage seulement s'il coche **les six** :
+1. **Quelque chose bouge fort du début à la fin** : écharpe dans le vent, lumière qui tourne, vague, flamme. Des yeux qui clignent ne comptent pas.
+2. **Le corps entier joue** au moins une fois par plan de personnage : il se retourne, bondit, recule, s'assoit, lève la patte.
+3. **La caméra reste calme** : fixe ou lent mouvement ; c'est le sujet qui bouge.
+4. **La lumière vit** : elle passe, tourne ou change pendant le plan.
+5. **24 images par seconde vraies** : aucune image inventée entre deux (elles font des fantômes sur les paupières).
+6. **Le personnage ne change pas** : même oreille pliée, même écharpe, mêmes couleurs.
+
+Il en manque un : refaire le plan une fois, puis passer à l'outil suivant. L'agent 3 refuse une vidéo où plus d'un plan sur cinq manque le point 1 ou le point 2.
+
+## Quel outil, et quoi faire quand les crédits sont finis
+Descendre la liste ; dès qu'un outil est épuisé ou en panne, le noter dans `outils/usage.json` et prendre le suivant **sans attendre Rayen**. La fabrication ne s'arrête jamais : le moteur 3D n'a pas de quota.
+
+| Rang | Outil | Sert à | Par jour | Qui clique |
+| --- | --- | --- | --- | --- |
+| 1 | Moteur 3D maison (`moteur/`) | Tous les plans d'une histoire | Sans limite | Claude |
+| 2 | Google Flow | Les 1 à 5 grands moments | 50 crédits | Rayen : Claude prépare l'image et le texte |
+| 3 | Colab, Wan 2.2 | Mouvement souple, image de début et de fin | Environ 6 clips | Rayen lance le carnet |
+| 4 | Wan 2.2 sur Hugging Face | Pareil, si Colab refuse | 5 clips | Rayen |
+| 5 | MiniMax H3 par vidIQ | Réparer un plan raté | 1 clip | Claude |
+| 6 | Dreamina, Krea, PixVerse | Essais, jamais publiés tant que les droits ne sont pas confirmés | 1 à 2 clips | Rayen |
+
+- Les crédits qui expirent le soir même passent d'abord, sur un plan qui a déjà son image et son texte.
+- Jamais d'achat, jamais de crédit payant, jamais un deuxième compte pour avoir plus de quota.
+- Un nouvel outil gratuit trouvé par l'agent 1 est essayé sur **un** plan, comparé au même plan du moteur, et n'entre dans la liste que s'il fait au moins aussi bien.
 
 ## Ce qui a été appris
 - 29/12/2026 : un événement demandé « après deux secondes » arrive presque tout de suite (0,4 s). Le retarder au montage, pas dans le prompt.

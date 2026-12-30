@@ -85,3 +85,6 @@ Si un avis du moment 1 est démenti par les chiffres, le dire franchement et cor
 
 ## Ce qui a été appris
 - 29/12/2026 : clip 1 du Short 001-1 noté « prêt » alors que Pepper y devient un chat gris réaliste, au poil long. L'image de départ montrait notre Pepper bleu en peluche. Personne ne les avait mis côte à côte.
+
+## Le mouvement (30/12/2026, demande de Rayen)
+Pour chaque vidéo, compter les plans où quelque chose bouge fort et ceux où le corps entier joue (les six points de `agents/05-clips.md`). Plus d'un plan sur cinq sans l'un des deux : « à refaire », avec les secondes exactes.
