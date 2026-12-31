@@ -56,3 +56,6 @@ Descendre la liste ; dès qu'un outil est épuisé ou en panne, le noter dans `o
 - Le minimum est le rendu de « Seven Blue Buttons » (image cinema FLUX.2, vraie fourrure, lumiere douce). Une video dont l'image est en dessous n'est pas publiee.
 - Le rendu brut du moteur 3D est en dessous : il sert au cadrage et au mouvement, plus a l'image finale.
 - Une image cinema ne reste jamais fixe : `moteur/vivant.py` la fait vivre (yeux qui clignent, tete, souffle, oreilles, echarpe au vent, flamme, brume, lumiere qui tourne), 24 images/s, environ 0,4 s de calcul par image.
+
+## Couverture obligatoire (demande de Rayen, 31/12)
+Chaque Short a sa couverture : `moteur/couv.py ID` → nom de l'histoire + « PART n / N », une couleur par histoire, texte dans la zone 3:4 du milieu (grille Instagram). Instagram : `cover_url`. YouTube : miniature. Aucun Short ne part sans elle.
