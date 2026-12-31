@@ -11,7 +11,8 @@ et DOSSIER/B - Histoires completes/... pour une histoire en une seule vidéo, pu
 « ranger_veille.py veille.json --lignes » imprime les lignes à écrire dans la feuille.
 Aucune vidéo n'est téléchargée. Refuse une fiche incomplète."""
 import sys, os, re, json, html, shutil
-OU = {'youtube.com': 'YouTube', 'youtu.be': 'YouTube', 'tiktok.com': 'TikTok', 'instagram.com': 'Instagram', 'facebook.com': 'Facebook', 'fb.watch': 'Facebook'}
+OU = {'youtube.com': 'YouTube', 'youtu.be': 'YouTube', 'tiktok.com': 'TikTok', 'instagram.com': 'Instagram', 'facebook.com': 'Facebook', 'fb.watch': 'Facebook',
+      'archive.org': 'Livre ancien', 'gutenberg.org': 'Livre ancien', 'wikisource.org': 'Livre ancien', 'surlalunefairytales.com': 'Livre ancien'}   # un conte libre de droits a aussi sa ligne dans « Veille »
 RANG = {'parties': 'A - Histoires en plusieurs parties', 'complete': 'B - Histoires completes'}
 COLONNES = ['Date', 'Où', 'Chaîne', 'Histoire ou série', 'Parties', 'Vues par partie', "Liens, dans l'ordre", 'Ressort', 'Comment chaque partie finit', "Ce qu'on en apprend", 'Servi pour', "Comment c'est fait (regardé en entier)", "Recette pour l'auteur"]
 
@@ -36,7 +37,7 @@ def controle(h, k):
     L = [p.get('lien', '') for p in h.get('parties', [])]
     for i, l in enumerate(L, 1):
         if not re.match(r'https://', l) or not any(d in l for d in OU):
-            P.append(f'partie {i} : lien YouTube, TikTok, Instagram ou Facebook')
+            P.append(f'partie {i} : lien YouTube, TikTok, Instagram, Facebook ou livre ancien (archive.org, Gutenberg, Wikisource, SurLaLune)')
         if not h['parties'][i - 1].get('titre'):
             P.append(f'partie {i} : titre')
     if bool(h.get('analyse')) != bool(h.get('recette')):
@@ -109,7 +110,7 @@ def main(src, D):
         for t, c in (("POURQUOI ÇA MARCHE", 'ressort'), ("COMMENT CHAQUE PARTIE FINIT", 'fins'), ("CE QUE NOUS EN APPRENONS", 'appris'), ("COMMENT C'EST FAIT", 'analyse'), ("SERVI POUR", 'servi')):
             if h.get(c):
                 fiche += ['', t, h[c]]
-        fiche += ['', "Vidéo d'une autre chaîne : à regarder et à étudier, pas à télécharger ni à republier."]
+        fiche += ['', "Conte ancien : la date et l'auteur sont dans la fiche ; écrire notre texte à nous." if ou == 'Livre ancien' else "Vidéo d'une autre chaîne : à regarder et à étudier, pas à télécharger ni à republier."]
         open(os.path.join(S, '0 - Fiche.txt'), 'w', encoding='utf-8-sig', newline='\r\n').write('\n'.join(fiche) + '\n')
         if h.get('recette'):
             open(os.path.join(S, '0 - Recette.txt'), 'w', encoding='utf-8-sig', newline='\r\n').write(f"RECETTE tirée de : {h['serie']}, {h['chaine']}\n\n{h['recette']}\n")

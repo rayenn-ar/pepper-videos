@@ -86,6 +86,7 @@ C'est la seule matière que l'on a le droit de reprendre telle quelle : l'histoi
 - 29/12/2026 : sur 22 vidéos longues de chats en tête, 12 durent entre 2 et 7 minutes. Échantillon petit, à reprendre.
 - 30/12/2026 : sans le Chrome de Rayen ni crédits vidIQ, aucune vue ne se lit sur YouTube ou TikTok (navigateur du cloud bloqué, WebFetch vide). 15 appels pour rien : ces jours-là, faire plutôt la matière libre de droits (Gutenberg, Wikisource).
 - 29/12/2026 : première vidéo regardée en entier dans notre format (3D, verticale, 64 s, 1,5 million de vues). Le problème arrive avant la 5e seconde, un plan toutes les 2,2 s environ, une émotion par plan. Un seul cas : « non confirmé » tant qu'il n'y en a pas trois.
+- 31/12/2026 : pour lire un livre ancien, archive.org s'ouvre avec WebFetch, en texte entier : la page de titre donne la date, puis `offset` avance dans le livre (100 000 caractères à la fois). Le terminal n'a pas accès à Gutenberg. Un conte se range aussi avec `ranger_veille.py`, qui accepte maintenant archive.org, Gutenberg, Wikisource et SurLaLune.
 
 ## Contes pour l'auteur (Rayen, 29/12/2026)
 Une fois par semaine, proposer à l'agent 11 cinq contes anciens connus, courts ou longs : titre, recueil, siècle, lien vers une page qui le prouve, pourquoi un enfant resterait, ce qu'il faut adoucir. Vérifier que le texte est libre de droits. Il apporte la source, il n'écrit pas.
