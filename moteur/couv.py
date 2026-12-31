@@ -3,9 +3,9 @@ import sys,subprocess,glob
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 import numpy as np
 H={'001':("THE LIGHTHOUSE|THAT WOKE UP",8,(226,60,52)),'101':("THE COAT|WITH NO BUTTONS",3,(42,112,214)),'102':("THE MONSTER|IN THE FOGHORN",3,(232,138,20))}
-D={'101-1':190,'001-2':0,'102-2':150,'102-3':200,'101-3':60}
+D={'001-5':90,'101-1':190,'001-2':0,'102-2':150,'102-3':200,'101-3':60}
 # source : (video ou image, seconde, centre x, haut y, zoom)
-S={'001-1':('001-1v',28),'001-2':('001-2',20.5),'001-3':('001-3',34),'001-4':('001-4',13.2),'101-1':('101-1',37),'101-2':('101-2',25),'101-3':('101-3',34),'102-1':('102-1',40),'102-2':('img/e6.png',None),'102-3':('img/f7.png',None)}
+S={'001-5':('img/x7b.png',None),'001-1':('001-1v',28),'001-2':('001-2',20.5),'001-3':('001-3',34),'001-4':('001-4',13.2),'101-1':('101-1',37),'101-2':('101-2',25),'101-3':('101-3',34),'102-1':('102-1',40),'102-2':('img/e6.png',None),'102-3':('img/f7.png',None)}
 F=lambda t:ImageFont.truetype('couv/Lilita.ttf',t)
 def fond(i,t=None):
     s,q=S.get(i,(i,None));q=t if t is not None else q

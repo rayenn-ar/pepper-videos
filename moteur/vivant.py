@@ -57,7 +57,7 @@ def rends(img,out,dur,scene,cam,graine=1):
         dx=cv2.remap(D.x,mx/Q-.5,my/Q-.5,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE);dy=cv2.remap(D.y,mx/Q-.5,my/Q-.5,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
         im=im.astype(np.float32);F=cv2.remap(im,mx+dx,my+dy,cv2.INTER_LANCZOS4,borderMode=cv2.BORDER_REFLECT_101)
         if 'brume' in o:
-            f,v,y0,c=o['brume'];q=br[:, int((t*v)%512):][:,:512];B=cv2.resize(cv2.GaussianBlur(q,(0,0),2),(W,H),interpolation=cv2.INTER_CUBIC);B=np.clip(B*1.5-.45,0,1)*ss(oy/H,y0,y0+.45)*f;F=F*(1-B[...,None])+np.array(c[::-1],np.float32)*B[...,None]
+            f,v,y0,c=o['brume'];u=(t*v*.25)%512;q=cv2.getRectSubPix(br,(112,256),(56+u,128));B=cv2.resize(cv2.GaussianBlur(q,(0,0),2),(W,H),interpolation=cv2.INTER_CUBIC);B=np.clip(B*1.5-.45,0,1)*ss(oy/H,y0,y0+.45)*f;F=F*(1-B[...,None])+np.array(c[::-1],np.float32)*B[...,None]
         for g in o.get('grains',[]): g.trace(F,t,o.get('vent',0.))
         if 'post' in o:F=o['post'](F,mx,my)
         F=F*vg[...,None]*o.get('lum',1.)+nz.normal(0,1.1,(H//2,W//2)).astype(np.float32).repeat(2,0).repeat(2,1)[...,None]
