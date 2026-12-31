@@ -51,3 +51,8 @@ Descendre la liste ; dès qu'un outil est épuisé ou en panne, le noter dans `o
 - 29/12/2026 : donner l'image de début **et** l'image de fin à Wan : visage, patte et bouche jouent, le décor et l'oreille ne bougent pas. C'est la recette pour un mouvement comme les anciens reels.
 
 - **Avant tout outil nouveau** : `python3 scripts/outil_du_jour.py --droit ID`. « NON » : on ne le propose pas à Rayen, on ne le lance pas.
+
+## Niveau minimum d'image (demande de Rayen, 30/12/2026)
+- Le minimum est le rendu de « Seven Blue Buttons » (image cinema FLUX.2, vraie fourrure, lumiere douce). Une video dont l'image est en dessous n'est pas publiee.
+- Le rendu brut du moteur 3D est en dessous : il sert au cadrage et au mouvement, plus a l'image finale.
+- Une image cinema ne reste jamais fixe : `moteur/vivant.py` la fait vivre (yeux qui clignent, tete, souffle, oreilles, echarpe au vent, flamme, brume, lumiere qui tourne), 24 images/s, environ 0,4 s de calcul par image.
