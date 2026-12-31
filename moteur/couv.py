@@ -23,3 +23,7 @@ def couv(i,t=None):
     I.save(f'img/couv/{i}.jpg',quality=92)
 if __name__=='__main__':
     for a in sys.argv[1:]:i,_,t=a.partition('@');couv(i,float(t) if t else None)
+def badge(i):
+    h,n=i.split('-')[0],int(i.split('-')[1]);_,N,co=H[h];I=Image.new('RGBA',(1080,1920));d=ImageDraw.Draw(I);d.rounded_rectangle((350,190,730,300),50,fill=co+(255,),outline=(255,255,255,255),width=6);texte(d,540,244,f'PART {n} / {N}',F(74),(255,255,255),4,tuple(int(v*.45) for v in co));I.save(f'couv/b_{i}.png')
+if __name__=='__main__':
+    for a in sys.argv[1:]:badge(a.partition('@')[0])

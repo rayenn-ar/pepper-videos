@@ -59,3 +59,6 @@ Descendre la liste ; dès qu'un outil est épuisé ou en panne, le noter dans `o
 
 ## Couverture obligatoire (demande de Rayen, 31/12)
 Chaque Short a sa couverture : `moteur/couv.py ID` → nom de l'histoire + « PART n / N », une couleur par histoire, texte dans la zone 3:4 du milieu (grille Instagram). Instagram : `cover_url`. YouTube : miniature. Aucun Short ne part sans elle.
+
+## Fond vert Gemini (31/12)
+Pour un vrai geste (bras qui se lève, pas, sortie d'eau) : demander à Gemini 1) la même image VIDE, 2) la même image sur fond vert #00FF00. `moteur/dec.py` (classe Vert) détoure, sépare le bras, fait marcher. Plus aucun découpage à la main.
