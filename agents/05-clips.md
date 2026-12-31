@@ -75,3 +75,10 @@ Le mouvement passe avant tout. Pour chaque plan :
 **Modèle à suivre** : la course dans l'escalier du 31/12. Trois images Gemini (scène, fond vert, décor vide) ; chaque personnage est un calque à part ; on plie le personnage seul (`plie`), jamais le décor ; bonds, lanterne qui balance, ailes, caméra qui monte avec eux. Demander à Gemini la pose en pleine action, vue de dos ou de face selon le sens de la course.
 
 **Premier verdict de l'Arbitre (31/12, 001-5 : 47/100)** : le défaut vient de la recette « belle image + zoom avant ». Donc, avant de demander une image : quel verbe joue le personnage ? Pas de verbe, pas de plan. Le premier plan est le plus fort de la vidéo. Jamais deux avancées de caméra de suite.
+
+## Leçons de la PART 5 du phare (47 → 75/100)
+- Une roue, une manivelle, une cloche, un bateau : calque rigide sur un décor vide reconstruit, jamais une déformation de l'image.
+- Un personnage qui n'est pas encore révélé reste une silhouette (visage illisible, contour de lune), dans TOUS les plans d'avant.
+- Les bruitages vont dans `sons_main.json` : le montage réécrit `sons.json`.
+- Pas de clignement collé sur les gros yeux : il se voit.
+- Alterner les caméras (avance, recule, suit) avant le rendu, pas après.

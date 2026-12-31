@@ -91,5 +91,66 @@
    "5,6 s, plan 3, et 28,9 s, plan 11, scenes/001-1-30s.sons.json [6] : l'étincelle et le dernier boum n'accompagnent aucun geste visible (les yeux s'ouvrent vers 6,1 s ; le boum tombe sur les derniers mots). Lus comme de la musique, donc pas comptés comme décalés. Tous les autres bruitages sont à moins de 0,3 s d'un geste visible."
   ],
   "son": "non vérifié, à écouter par Rayen"
+ },
+ {
+  "id": "001-5",
+  "date": "2026-12-31",
+  "version": "0713db10d5",
+  "juge": 13,
+  "tour": 2,
+  "note": 65,
+  "verdict": "a_revoir",
+  "bloquant": [
+   "20,3-23,9 s, plans 11 et 12 [4, 6] : visage montré en clair alors qu'il doit rester dans l'ombre."
+  ],
+  "genant": [
+   "35,0-42,75 s, plans 18 à 21 [4, 6] : décor abîmé derrière la manivelle, roues qui fondent.",
+   "6,0-8,7 s et 26,2-27,4 s, plans 4 et 14 [6] : cloche sans bruitage dans sons.json, traits noirs, poteau coupé.",
+   "8,7-14,3 s, plans 5 à 7 [4, 6] : les amis sont en haut avant de monter ; Pepper change d'aspect dans l'escalier."
+  ],
+  "mineur": [
+   "0,6-1,1 s et 28-29,5 s, plans 1 et 15 [6] : gouttes d'eau en forme de bâtons."
+  ],
+  "son": "non vérifié, à écouter par Rayen"
+ },
+ {
+  "id": "001-5",
+  "date": "2026-12-31",
+  "version": "b916b380f9",
+  "juge": 13,
+  "tour": "2, verification",
+  "note": 70,
+  "verdict": "a_revoir",
+  "bloquant": [
+   "21,4-23,9 s, plan 12 [6] : visage encore lisible (un oeil, nez, bouche) alors qu'il doit rester dans l'ombre."
+  ],
+  "genant": [
+   "6,0-8,7 s et 26,2-27,4 s, plans 4 et 14 [6] : une seule note de cloche, à 8,47 s ; aucune au plan 14.",
+   "40,5-42,75 s, plan 21 [6] : rectangle clair collé à la poignée, barreaux cassés.",
+   "8,7-14,3 s, plans 5 à 7 : les amis sont en haut avant de monter (connu, non corrigé)."
+  ],
+  "mineur": [
+   "6,4 et 8,2 s, plan 4 [6] : crochet brisé, léger décalage du poteau."
+  ],
+  "son": "non vérifié, à écouter par Rayen"
+ },
+ {
+  "id": "001-5",
+  "date": "2026-12-31",
+  "version": "1827d333f3",
+  "juge": 13,
+  "tour": "2, verification 2",
+  "note": 75,
+  "verdict": "bon",
+  "bloquant": [],
+  "genant": [
+   "8,7-14,3 s, plans 5 à 7 : les amis sont en haut avant de monter (connu, non corrigé).",
+   "40,5-42,75 s, plan 21 [6] : rectangle clair collé à la poignée, barreaux cassés."
+  ],
+  "mineur": [
+   "6,3-8,4 s, plan 4 [6] : crochet brisé, léger décalage du poteau.",
+   "21,4-23,9 s, plan 12 [6] : yeux à peine devinables sur un écran très lumineux."
+  ],
+  "son": "cloches mesurées dans le mp4 ; à écouter par Rayen"
  }
 ]
