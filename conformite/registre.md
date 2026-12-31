@@ -44,3 +44,4 @@ Le nom du conte, l'auteur, l'année et le lien sont dans la feuille privée, ong
 | Histoire | Publié avant 1929 | Vérifié le |
 | --- | --- | --- |
 | L-001 | Oui, 1898, auteur mort en 1904 | 29/12/2026 |
+| L-002 | Oui, 1894 | 31/12/2026 |
