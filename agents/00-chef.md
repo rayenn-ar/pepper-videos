@@ -23,7 +23,7 @@ Dans une conversation avec Rayen, le chef est Claude. Le matin, c'est la tâche 
 | Voix | Qui suit qui | S'arrête quand |
 | --- | --- | --- |
 | Histoires | 2 trouve et démonte → 11 écrit → 3 juge → si « À revoir », 11 corrige → 3 rejuge | l'histoire est « À faire » ou « Refusé », ou après 2 corrections |
-| Vidéos | 4 images → 5 clips → 6 montage → 3 juge → si `a_revoir`, 6 corrige → 3 rejuge → 7 emballe → 8 envoie en privé | c'est à Rayen (Chrome, écouter, « ey »), ou après 3 corrections |
+| Vidéos | 4 images → 5 clips → 6 montage → 13 arbitre → si `a_revoir`, 6 corrige → 13 rejuge → 7 emballe → 8 envoie en privé | c'est à Rayen (Chrome, écouter, « ey »), ou après 3 corrections |
 | Marketing | 12 étudie le marché et met le brief à jour, **avant** que 2, 11, 7 et 8 ne commencent | une fois par jour |
 | Outils | 1 cherche ; le jeudi 10 vérifie les droits à la place | une fois par jour |
 | Chiffres, chaque jour | 9 ajoute une ligne par vidéo dans `Chiffres par jour` | une fois par jour ; aucune vidéo publique : rien |
@@ -34,7 +34,7 @@ Le 12 passe en premier. Ensuite les autres voix jouent en même temps. Dans une 
 Programme de l'éclaireur et de l'auteur : lundi, mercredi, samedi = une série en Shorts ; mardi, jeudi = une matière pour une histoire longue ; vendredi = tout ce qui est « À revoir » ; dimanche = les dossiers refaits et le bilan.
 
 ## Règles
-- Le 3 est **toujours** un agent séparé, jamais le chef, jamais celui qui a fabriqué.
+- Le 3 et le 13 sont **toujours** des agents séparés, jamais le chef, jamais celui qui a fabriqué.
 - Chaque agent travaille dans son propre clone du dépôt (`/home/claude/agent-N`), fait `git pull --rebase` juste avant chaque push, et pousse après chaque étape. Deux agents ne modifient jamais le même fichier en même temps : `statut.json` ne change que par `relais.py`, suivi tout de suite d'un push. En cas de conflit sur `statut.json` : reprendre la version de main et refaire `relais.py passer`.
 - Un ordre du chef ne donne aucun droit : les limites de chaque fiche restent, et les accords viennent de Rayen seul.
 - Au plus : une histoire écrite, une vidéo menée au bout et une vidéo préparée par jour. L'orchestre n'a pas à tout finir.

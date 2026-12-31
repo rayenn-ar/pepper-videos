@@ -1,6 +1,6 @@
 # Agent 3 : Responsable qualité
 
-> **Reçoit** : une histoire « À juger », une vidéo `a_juger`, ou les chiffres le samedi
+> **Reçoit** : une histoire « À juger », ou les chiffres le samedi (les vidéos vont à l'agent 13 depuis le 31/12/2026)
 > **Rend** : un avis écrit : la colonne `Avis qualité` ou `qualite/avis.json`
 > **Ensuite** : bon : 4 (histoire) ou 7 (vidéo). À revoir : 11 (histoire) ou 6 (vidéo)
 > **S'arrête** : quand rien n'est à juger ; il ne corrige jamais
@@ -46,7 +46,7 @@ Seuil : un BLOQUANT ou quatre GÊNANT donnent « À revoir ». « Même idée »
 
 Verdict dans la feuille, sur toutes les lignes de l'histoire : « À faire », « À revoir » (avec la liste de ce qui bloque) ou « Refusé » (avec pourquoi). Seul un bon verdict ouvre la fabrication.
 
-## Moment 2 — Juger une vidéo avant qu'elle parte
+## Moment 2 — Juger une vidéo avant qu'elle parte (fait par l'agent 13 ; ces défauts connus lui servent)
 `python3 scripts/relais.py --agent 3` donne les vidéos `a_juger`. Refaire le mp4 : `python3 scripts/monter.py scenes/ID-30s.montage.json clips/ID /tmp/v/ID.mp4` (environ 2 minutes ; `scenes/L-NNN.montage.json` pour une longue). Puis `python3 scripts/planches.py /tmp/v/ID.mp4 /tmp/v/planches scenes/ID-30s.montage.json` : une planche toutes les 0,5 s, une planche image par image pour chaque changement de plan, et chaque plan à côté de son image de départ. Les regarder toutes. Un doute : `planches.py /tmp/v/ID.mp4 DOSSIER --de 21 --a 24` montre toutes les images entre deux secondes. Comparer avec `scenes/NNN-P-30s.voix.json` (une ligne par phrase : texte, seconde de début, seconde de fin) : la voix dit-elle une chose que l'image ne montre pas ?
 
 **Dernier contrôle, obligatoire** : `python3 scripts/controle_final.py VIDEO.mp4` (taille, durée, écran noir, image figée, silence, volume, sans jeton). Il refuse : pas de « bon ». Il dit BON : regarder quand même les planches, il ne voit ni l'histoire ni le dessin. Une différence discrète de visage se montre à Rayen, image à côté de la référence, au lieu d'être tranchée seul.

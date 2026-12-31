@@ -11,14 +11,15 @@ L'**agent père** est le chef d'orchestre (agent 0) : il donne le travail, véri
 2. **Une seule vérité par chose.** Une histoire : son état dans la feuille privée. Une vidéo : son état dans `statut.json`, qui ne change que par `scripts/relais.py`.
 3. **On commence par `python3 scripts/relais.py --agent N`, on finit par `relais.py passer ID ETAT --agent N`.** Le script dit à qui le tour, et refuse si ce n'est pas le bon agent, si la pièce manque, ou si l'avis porte sur une ancienne version.
 
-## Le chef et les 12 rôles
+## Le chef et les 13 rôles
 | N° | Rôle | Reçoit | Sa sortie, à lui seul | Il ne fait jamais |
 | --- | --- | --- | --- | --- |
 | 0 | **Chef d'orchestre** | l'état de tout | `orchestre/`, un message à Rayen | fabriquer, juger |
 | 1 | Chercheur d'outils | `outils/journal.md` | `outils/outils.json` | un clip pour la chaîne |
 | 2 | Éclaireur et analyste | YouTube, TikTok, Instagram, Facebook, contes anciens | feuille, onglet `Veille` (l'analyse et la recette), et le dossier `4 - Idees trouvees` | écrire une histoire, télécharger une vidéo |
 | 11 | Auteur et gardien du monde | `Veille`, `Monde` | feuille, onglets `Search Stories`, `Histoires longues` et `Monde` | dire que son histoire est bonne |
-| 3 | Responsable qualité | histoires « À juger », vidéos `a_juger`, `Chiffres` | colonne `Avis qualité`, `qualite/` | corriger |
+| 3 | Responsable qualité | histoires « À juger », `Chiffres` | colonne `Avis qualité`, `qualite/lecons.md` | corriger |
+| 13 | **Arbitre** | vidéos `a_juger` | `qualite/avis.json` et le verdict noté sur 100 | corriger, juger un texte |
 | 10 | Conformité | `outils.json`, sources des contes | `conformite/registre.md` | juger le goût |
 | 4 | Images de départ | une vidéo `a_faire` | `refs/ID/` et `plan.json` | animer |
 | 5 | Clips | `refs/ID/plan.json` | `clips/ID/` et `clips.json`, `outils/usage.json` | choisir l'outil à la main |
@@ -37,7 +38,7 @@ L'**agent père** est le chef d'orchestre (agent 0) : il donne le travail, véri
 | `a_faire` | 4 Images | `refs/ID/plan.json` et une image par plan | chaque image existe, chaque plan a son prompt |
 | `images_pretes` | 5 Clips, **avec le Chrome de Rayen** | `clips/ID/clips.json` : fichier et secondes à garder | chaque plan a son clip |
 | `clips_prets` | 6 Montage | `scenes/ID…montage.json`, son compris | tous les fichiers là, 30 à 90 s |
-| `a_juger` | 3 Qualité | une ligne dans `qualite/avis.json` avec la version | l'avis porte sur cette version, sans BLOQUANT |
+| `a_juger` | 13 Arbitre | une ligne dans `qualite/avis.json` avec la version | l'avis porte sur cette version, sans BLOQUANT |
 | `a_revoir` | 6 ; il rend au 5 un clip fautif, au 4 une image de départ fautive | la correction | l'avis dit quoi corriger ; retour à `a_juger` |
 | `jugee_bonne` | 7 Emballage | `emballage/ID.json` | titre, numéro de partie, description |
 | `emballee` | 8 Publication | la vidéo sur YouTube, en privé | la partie d'avant est partie, une par jour |

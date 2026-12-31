@@ -19,7 +19,7 @@ ETATS = {
     'a_faire':           (4, "une image de départ par plan et refs/ID/plan.json", ['images_pretes'], 'À faire', ''),
     'images_pretes':     (5, "un clip par plan et clips/ID/clips.json", ['clips_prets', 'a_faire'], 'Clips à lancer', 'son Chrome ouvert'),
     'clips_prets':       (6, "voix, son, montage dans scenes/", ['a_juger', 'images_pretes'], 'Clips reçus', ''),
-    'a_juger':           (3, "regarder la vidéo entière et écrire dans qualite/avis.json", ['jugee_bonne', 'a_revoir'], 'Clips reçus', ''),
+    'a_juger':           (13, "mesurer (scripts/arbitre.py), regarder la vidéo entière et écrire dans qualite/avis.json", ['jugee_bonne', 'a_revoir'], 'Clips reçus', ''),
     'a_revoir':          (6, "corriger le montage, ou rendre le plan fautif au 5 (clip) ou au 4 (image de départ)", ['a_juger', 'images_pretes', 'a_faire'], 'Clips reçus', ''),
     'jugee_bonne':       (7, "titre, description et vignette dans emballage/", ['emballee'], 'Clips reçus', ''),
     'emballee':          (8, "envoyer sur YouTube en privé", ['privee'], 'Clips reçus', ''),

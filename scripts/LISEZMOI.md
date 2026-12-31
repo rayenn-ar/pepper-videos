@@ -9,6 +9,7 @@
 | `etude_video.js` | 2 | regarder une vidéo entière dans le navigateur, sans la télécharger |
 | `ranger_veille.py` | 2 | la veille → la feuille et le dossier `4 - Idees trouvees` |
 | `ranger_histoires.py`, `ranger_longue.py` | 11 | vérifier une histoire et la ranger |
+| `arbitre.py` | 13 | mouvement vrai de chaque plan, caméra, rythme, son, et planches du mouvement |
 | `planches.py` | 3 et 6 | toutes les images d'une vidéo, à regarder |
 | `controle_final.py` | 3 | dernier contrôle technique, puis range la vidéo prête dans le dossier de son histoire |
 | `preparer.sh` | 4 et 6 | installer le moteur et les voix dans une session neuve |

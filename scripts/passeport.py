@@ -16,7 +16,7 @@ ETAPES = [  # clé, agent, ce qu'il fait, fabricant à ne pas confondre avec le 
     ('clips', 5, "Clips : le mouvement est fait", None),
     ('montage', 6, "Montage : voix, son, sous-titres", None),
     ('controle', 'machine', "Contrôle technique : taille, noir, son", None),
-    ('avis_video', 3, "Qualité : la vidéo entière est regardée", 'montage'),
+    ('avis_video', 13, "Arbitre : la vidéo entière est mesurée et regardée", 'montage'),
     ('emballage', 7, "Emballage : titre et description", None),
     ('prive', 8, "Publication : envoyée en privé, ou rangée chez Rayen", None),
     ('ey', 'Rayen', "Rayen a dit « ey » pour cette vidéo", None),

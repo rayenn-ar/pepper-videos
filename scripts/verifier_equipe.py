@@ -5,7 +5,7 @@ import re, os, sys, glob, json
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 P, F = [], sorted(glob.glob('agents/[0-9]*.md'))
 N = {int(os.path.basename(p)[:2]): open(p, encoding='utf8').read() for p in F}
-for k in range(13):
+for k in range(14):
     if k not in N:
         P.append(f'agent {k} : pas de fiche')
 O = open('agents/ORCHESTRE.md', encoding='utf8').read()
