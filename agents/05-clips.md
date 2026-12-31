@@ -62,3 +62,12 @@ Chaque Short a sa couverture : `moteur/couv.py ID` → nom de l'histoire + « PA
 
 ## Fond vert Gemini (31/12)
 Pour un vrai geste (bras qui se lève, pas, sortie d'eau) : demander à Gemini 1) la même image VIDE, 2) la même image sur fond vert #00FF00. `moteur/dec.py` (classe Vert) détoure, sépare le bras, fait marcher. Plus aucun découpage à la main.
+
+## RÈGLE PRINCIPALE : tout est cinématique (Rayen, 31/12)
+Le mouvement passe avant tout. Pour chaque plan :
+- **Le personnage agit** (court, tire, tombe, se retourne) : fond vert + décor vide. Une image qui respire seulement : 1 plan sur 5 au plus.
+- **La caméra a une raison** : elle suit, elle découvre, elle recule de surprise. Jamais le même mouvement deux fois de suite.
+- **Trois profondeurs** : quelque chose passe devant (herbe, brume, bord de porte), le personnage, le décor qui glisse moins vite.
+- **Taille de plan qui change** à chaque coupe : large, moyen, gros plan, détail.
+- **1,2 à 3,5 s par plan**, plus court quand ça monte ; 14 à 20 plans par Short.
+- Le moment fort : ralenti ou silence d'une demi-seconde, puis choc (secousse, lumière, son).

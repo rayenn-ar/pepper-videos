@@ -75,3 +75,14 @@ Un conte long est complet avec, dans son dossier : `source et plan`, `personnage
 2. On ne suit pas un inconnu, on n'envoie pas un petit vers une voix inconnue, on ne court pas devant une machine.
 3. Une règle posée au début tient jusqu'à la fin : relire les « toujours », « jamais », « chaque », les nombres et les mots comptés.
 Tics à couper : « Nobody… », « slowly », « in the middle of », « looks at X, then at Y », fin sur un mot écrit.
+
+## Tension d'abord (Rayen, 31/12 : « trodhom mochaw9in »)
+Nos textes étaient jolis mais calmes. Aucune partie ne part en voix sans ces six points :
+1. **Phrase 1 = danger ou mystère**, 12 mots au plus, qui se comprend seule.
+2. **Quelqu'un veut quelque chose, quelque chose l'en empêche.**
+3. **Une horloge** : dans une heure, avant le lever du soleil, dix minutes.
+4. **Ça empire deux fois** : premier essai raté, deuxième essai raté.
+5. **On voit des actions** (tirer, courir, rattraper, tomber), pas des états. Une phrase = un mouvement que l'image peut jouer.
+6. **Dernière phrase = question ouverte ou image choc.** Jamais une fin tranquille, sauf la dernière partie.
+Garder l'humour et le cœur. Chaque règle de sécurité tient toujours. Le 3 relit avant la voix : qui est où, qui sait quoi, objets sans danger à imiter (pas de tissu sur une lampe, pas d'allumette).
+Essai du 31/12 : Gemini comme relecteur raccourcit et aplatit les phrases ; l'agent 3 trouve les vrais trous. Donc écriture ici, relecture par le 3.
