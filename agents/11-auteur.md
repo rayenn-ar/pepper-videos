@@ -4,7 +4,7 @@
 > **Rend** : une histoire « À juger » dans la feuille, et l'onglet `Monde` à jour
 > **Ensuite** : l'agent 3
 > **S'arrête** : 10 histoires S ou 6 histoires L en attente ; 2 corrections
-> **Compétence à lire** : `agents/competences/marketing.md`
+> **Compétences à lire** : `agents/competences/storycraft/SKILL.md` + `references/forms.md` §5 (méthode d'histoire, accord de Rayen le 31/12), puis `agents/competences/marketing.md`
 > **Avant de commencer** : son paragraphe dans `croissance/BRIEF.md` (agent 12)
 
 ## Ses sorties
@@ -86,3 +86,6 @@ Nos textes étaient jolis mais calmes. Aucune partie ne part en voix sans ces si
 6. **Dernière phrase = question ouverte ou image choc.** Jamais une fin tranquille, sauf la dernière partie.
 Garder l'humour et le cœur. Chaque règle de sécurité tient toujours. Le 3 relit avant la voix : qui est où, qui sait quoi, objets sans danger à imiter (pas de tissu sur une lampe, pas d'allumette).
 Essai du 31/12 : Gemini comme relecteur raccourcit et aplatit les phrases ; l'agent 3 trouve les vrais trous. Donc écriture ici, relecture par le 3.
+
+## Réécriture des histoires non filmées (oui de Rayen, 31/12 13:58)
+5 histoires par jour, dans l'ordre 002 → 100, sauf celles déjà en vidéo. Pour chacune, avant d'écrire : qui veut quoi, l'obstacle, ce qu'il peut perdre, l'horloge, le secret (vrai), 2 indices posés tôt, la dernière image. Lien entre deux scènes : « donc » ou « mais », jamais « et puis ». Nos règles de sécurité et de longueur priment sur Storycraft. Le 3 juge avant la voix.
