@@ -8,7 +8,7 @@ class Calque:
         for x,y,rx,ry in hors:cv2.ellipse(m,(x,y),(rx,ry),0,0,360,cv2.GC_BGD,-1)
         cv2.grabCut(S,m,None,np.zeros((1,65)),np.zeros((1,65)),6,cv2.GC_INIT_WITH_MASK);k=np.isin(m,(1,3)).astype(np.uint8);k=cv2.morphologyEx(k,cv2.MORPH_OPEN,np.ones((3,3)))
         n,l,st,_=cv2.connectedComponentsWithStats(k);k=(l==1+st[1:,4].argmax()).astype(np.uint8);k=cv2.morphologyEx(k,cv2.MORPH_CLOSE,np.ones((9,9)));s.k=k if coupe is None else k*coupe(*np.mgrid[0:SH,0:SW][::-1]).astype(np.uint8);k=s.k
-        s.m=cv2.GaussianBlur(cv2.erode(k,np.ones((3,3))).astype(np.float32),(0,0),1.2);s.src=S.astype(np.float32);g=cv2.dilate(k,np.ones((25,25)));[cv2.ellipse(g,(x,y),(rx,ry),0,0,360,1,-1) for x,y,rx,ry in trou];P=cv2.resize(S,None,fx=.25,fy=.25,interpolation=cv2.INTER_AREA);f=cv2.inpaint(P,cv2.resize(g,(P.shape[1],P.shape[0]),interpolation=cv2.INTER_NEAREST),5,cv2.INPAINT_TELEA);f=cv2.resize(f,(SW,SH),interpolation=cv2.INTER_CUBIC).astype(np.float32)
+        s.m=cv2.GaussianBlur(cv2.erode(k,np.ones((3,3))).astype(np.float32),(0,0),1.2);s.src=S.astype(np.float32);g=cv2.dilate(k,np.ones((25,25)));g[:850]=cv2.dilate(k,np.ones((9,9)))[:850];[cv2.ellipse(g,(x,y),(rx,ry),0,0,360,1,-1) for x,y,rx,ry in trou];P=cv2.resize(S,None,fx=.25,fy=.25,interpolation=cv2.INTER_AREA);f=cv2.inpaint(P,cv2.resize(g,(P.shape[1],P.shape[0]),interpolation=cv2.INTER_NEAREST),5,cv2.INPAINT_TELEA);f=cv2.resize(f,(SW,SH),interpolation=cv2.INTER_CUBIC).astype(np.float32)
         s.g=g;s.fond=f
     def fini(s,sources=((-300,10),(-330,-60),(180,30))):
         """bouche le trou : basse frequence reconstruite + vrai grain pris a cote (jamais dans le personnage)"""
