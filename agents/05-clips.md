@@ -73,3 +73,5 @@ Le mouvement passe avant tout. Pour chaque plan :
 - Le moment fort : ralenti ou silence d'une demi-seconde, puis choc (secousse, lumière, son).
 
 **Modèle à suivre** : la course dans l'escalier du 31/12. Trois images Gemini (scène, fond vert, décor vide) ; chaque personnage est un calque à part ; on plie le personnage seul (`plie`), jamais le décor ; bonds, lanterne qui balance, ailes, caméra qui monte avec eux. Demander à Gemini la pose en pleine action, vue de dos ou de face selon le sens de la course.
+
+**Premier verdict de l'Arbitre (31/12, 001-5 : 47/100)** : le défaut vient de la recette « belle image + zoom avant ». Donc, avant de demander une image : quel verbe joue le personnage ? Pas de verbe, pas de plan. Le premier plan est le plus fort de la vidéo. Jamais deux avancées de caméra de suite.

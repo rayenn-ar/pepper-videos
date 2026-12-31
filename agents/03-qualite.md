@@ -90,5 +90,5 @@ Si un avis du moment 1 est démenti par les chiffres, le dire franchement et cor
 Pour chaque vidéo, compter les plans où quelque chose bouge fort et ceux où le corps entier joue (les six points de `agents/05-clips.md`). Plus d'un plan sur cinq sans l'un des deux : « à refaire », avec les secondes exactes.
 
 ## Style accepte par Rayen le 31/12/2026
-- « Image cinema mise en mouvement » (moteur/vivant.py et moteur/calque.py) est accepte : la regle « pas plus d'un plan sur cinq sans mouvement fort ou corps entier » ne s'applique pas a ce style.
+- « Image cinéma mise en mouvement » : style accepté, mais la dispense de mouvement est ANNULÉE (Rayen, 31/12 13:50 et 14:38). La règle « 1 plan FAIBLE sur 5 au plus » vaut pour tout ; c'est l'agent 13 qui la mesure.
 - Reste bloquant : une action dite par la voix (marcher, lever, enlever) doit se voir a l'image.
