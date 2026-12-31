@@ -57,3 +57,13 @@ Texte accepté par l'agent 3 le 29/12/2026, 5 min 20 ; `a_faire`, au tour de l'a
 - 1 : aucun nouvel endroit gratuit pour les clips. Cloudflare Workers AI pour les images : droit noté « oui » dans le registre par une autre session le même jour ; l'agent 10 relit jeudi. Il faudrait un compte, donc Rayen.
 - Vidéos : rien à faire sans le Chrome de Rayen. Aucun envoi en privé.
 - `ranger_histoires.py` accepte maintenant 30 à 90 s (il refusait plus de 31 s) ; fiche 11 mise à la même règle.
+
+## Passage du chef, 31/12/2026, 10:12
+- 12 : l'heure de publication. 50 heures exactes relevées ; les sources se contredisent. On garde 17:00 (non prouvé). Premier test proposé : la première image. Les quatre Shorts du 30/12, sortis en moins de 3 heures, ne comptent dans aucun test d'heure.
+- 2, 11, 3 : L-002 écrite (6 min 42, 7 chapitres) et acceptée, 0 bloquant, 3 gênants à régler à l'image et au montage (colonne `Avis qualité`). Mise **en pause** par le chef, comme L-001 : l'ordre de Rayen du 29/12 met les longues après 101 à 104 et les 100 histoires. Avant sa voix : corriger à la main qui parle (`voix.py` se trompe sur plusieurs répliques). Deux contes en réserve dans `Veille`.
+- 9 : chiffres du jour notés. **Hors Calendrier et sans « ey » noté** : YouTube MQu_ewM6wQY et Instagram DhlWhh5MagM, sorties le 30/12 au soir. Demandé à Rayen si c'est lui ; ne rien changer avant sa réponse.
+- 10 : 6 pages officielles sur 7 refusées sans autorisation (Cloudflare, Black Forest Labs, FAQ Colab, licence LTX 2.3, deux pages YouTube). À relire quand Rayen est là ; Cloudflare avant le 15/01/2027.
+- À faire par l'agent 1 : `outil_du_jour.py N` propose des outils sans regarder leur droit (Google Flow, LTX 2.3, WAMU), alors que `--droit` les refuse. En attendant, toujours passer `--droit ID`.
+- `statut.json` est en retard : 001-2, 001-3 et 001-4 sont publiées (voir le Calendrier de la feuille), les vidéos se suivent par passeport en privé. À remettre d'accord par la session qui tient les passeports.
+- Vidéos : rien à faire ici. Aucun envoi en privé. Une autre session tient 101 à 104 et les envois de 17:00.
+- Zip envoyé : dossiers `1` et `4` seulement. Pas le dossier `2` : la feuille a encore l'ancien texte de 101 à 103, il aurait pu écraser une version plus longue sur le PC.
