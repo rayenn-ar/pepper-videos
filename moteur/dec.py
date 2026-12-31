@@ -1,10 +1,10 @@
 """dec.py : fond vert (Gemini) -> personnage detoure, bras separe si besoin ; se pose sur le decor vide (Gemini aussi)."""
 from vivant import *
 class Vert:
-    def __init__(s,vert,decor,bras=None,epaule=(0,0),teinte=(1,1,1),pied=None):
+    def __init__(s,vert,decor,bras=None,epaule=(0,0),teinte=(1,1,1),pied=None,tout=False):
         s.pied=pied
         S=cv2.imread(vert).astype(np.float32);b,g,r=S[...,0],S[...,1],S[...,2];e=g-np.maximum(r,b);a=1-np.clip((e-18)/150,0,1);a=np.clip((a-.12)/.80,0,1)
-        k=(a>.5).astype(np.uint8);n,l,st,_=cv2.connectedComponentsWithStats(k);big=cv2.dilate((l==1+st[1:,4].argmax()).astype(np.uint8),np.ones((9,9)));a=a*big
+        k=(a>.5).astype(np.uint8);n,l,st,_=cv2.connectedComponentsWithStats(k);big=cv2.dilate((l==1+st[1:,4].argmax()).astype(np.uint8),np.ones((9,9)));a=a*(big if not tout else cv2.dilate(np.isin(l,1+np.where(st[1:,4]>900)[0]).astype(np.uint8),np.ones((9,9))))
         S[...,1]=np.minimum(g,np.maximum(r,b)*.55+(r+b)*.25);s.src=S*np.array(teinte,np.float32);s.a=a.astype(np.float32);s.fond=cv2.imread(decor).astype(np.float32);s.ep=epaule
         s.m=None if bras is None else s.a*cv2.GaussianBlur(cv2.fillPoly(np.zeros((SH,SW),np.float32),[np.array(bras)],1),(0,0),1.)
         s.corps=s.a if bras is None else s.a*(1-cv2.fillPoly(np.zeros((SH,SW),np.float32),[np.array(bras)],1))

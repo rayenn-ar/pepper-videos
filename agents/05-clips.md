@@ -71,3 +71,5 @@ Le mouvement passe avant tout. Pour chaque plan :
 - **Taille de plan qui change** à chaque coupe : large, moyen, gros plan, détail.
 - **1,2 à 3,5 s par plan**, plus court quand ça monte ; 14 à 20 plans par Short.
 - Le moment fort : ralenti ou silence d'une demi-seconde, puis choc (secousse, lumière, son).
+
+**Modèle à suivre** : la course dans l'escalier du 31/12. Trois images Gemini (scène, fond vert, décor vide) ; chaque personnage est un calque à part ; on plie le personnage seul (`plie`), jamais le décor ; bonds, lanterne qui balance, ailes, caméra qui monte avec eux. Demander à Gemini la pose en pleine action, vue de dos ou de face selon le sens de la course.
