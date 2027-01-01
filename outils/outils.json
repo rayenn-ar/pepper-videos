@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2026-12-30",
+ "mis_a_jour": "2027-01-01",
  "outils": [
   {
    "id": "moteur-3d",
@@ -525,6 +525,89 @@
    ],
    "verifie_le": "2026-12-30",
    "notes": "ÉCARTÉ : 8 Go et une carte ancienne, moins que la T4 (16 Go) pour laquelle notre carnet est réglé. Lu le 30/12/2026 dans un comparatif ; page officielle non ouverte, conditions non lues."
+  },
+  {
+   "id": "real-esrgan-processeur",
+   "nom": "Real-ESRGAN sans carte graphique (APRÈS LE CLIP : agrandir, aucun clip)",
+   "modele": "realesr-animevideov3 et realesr-general-x4v3",
+   "licence_modele": "BSD 3-Clause pour le dépôt (registre, 30/12/2026). Que cette licence couvre aussi ces deux fichiers de poids : non confirmé, aucune page lue ne le dit mot pour mot.",
+   "commercial": "non confirmé",
+   "endroit": "La session Claude, 2 cœurs, avec onnxruntime",
+   "conditions_endroit": "Aucune : calcul local. Les deux fichiers (2,5 et 4,9 Mo) viennent des versions publiées sur GitHub.",
+   "quota": "Sans limite. Mesuré le 01/01/2027 sur clips/001-1/clip2.mp4 (480x832, 16 images/s, 73 images) vers 1080x1920 : animevideov3 3,3 s par image, 53 s de calcul par seconde de vidéo ; general-x4v3 5,5 s par image, 87 s par seconde de vidéo. Calcul pour 30 s à 16 images/s : 27 min et 44 min.",
+   "resolution": "480x832 vers 1080x1920 (x4 puis réduit)",
+   "qui_lance": "claude",
+   "a_faire_une_fois": "rien",
+   "etat": "teste",
+   "rang": null,
+   "sources": [
+    "https://github.com/xinntao/Real-ESRGAN/releases",
+    "https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE (lu le 30/12/2026, registre)",
+    "Essai du 01/01/2027"
+   ],
+   "notes": "Essai du 01/01/2027, 16 images réparties, comparé à l'agrandissement simple de ffmpeg (Lanczos, 0,6 s par seconde de vidéo). Visage, oreille pliée, yeux et écharpe ne changent pas ; couleurs presque identiques ; pas plus de scintillement dans le ciel. animevideov3 : contours et moustaches nets, bruit de compression parti, mais la maille du bout de l'écharpe est lissée. general-x4v3 : fourrure plus détaillée, poils du bord un peu durs, un peu plus sombre. Conseil : animevideov3 par défaut, general-x4v3 pour un gros plan de fourrure. Utile pour les clips en 480p seulement. Intérêt : ne plus dépendre de la carte Colab pour agrandir. Le script d'essai n'est pas dans le dépôt : lire le .pth sans torch, le convertir en ONNX, lancer image par image.",
+   "clips_par_jour": 0,
+   "carte_bancaire": false,
+   "image_depart": false,
+   "image_fin": false,
+   "duree_max_s": null,
+   "vertical": true,
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "rife-processeur",
+   "nom": "RIFE sans carte graphique (APRÈS LE CLIP : fluidité, aucun clip)",
+   "modele": "Practical-RIFE 4.25 (conseillé par l’auteur pour la plupart des scènes), 4.25 lite ou 4.26 ; version ncnn avec « -g -1 » pour le processeur",
+   "licence_modele": "MIT, code et modèles (« The content of these links is under the same MIT license as this project »). Version ncnn : MIT, sans phrase à part pour les poids.",
+   "commercial": "non confirmé",
+   "endroit": "La session Claude, ou Colab (déjà dans notre carnet)",
+   "conditions_endroit": "Aucune : calcul local.",
+   "quota": "Sans limite. Vitesse sur processeur : non confirmé, aucune page lue ne la donne.",
+   "resolution": "celle du clip",
+   "qui_lance": "claude",
+   "a_faire_une_fois": "Ouvrir GitHub (dépôt hzwer/Practical-RIFE ou nihui/rife-ncnn-vulkan) ou huggingface.co à la session, pour prendre les poids.",
+   "etat": "a_tester",
+   "rang": null,
+   "sources": [
+    "https://github.com/hzwer/Pratical-RIFE",
+    "https://github.com/nihui/rife-ncnn-vulkan",
+    "https://huggingface.co/daydreamlive/RIFE/blob/main/README.md",
+    "https://pypi.org/project/rife-ncnn-vulkan-python-tntwise/"
+   ],
+   "notes": "En attente d'essai : poids hors d'atteinte le 01/01/2027 (GitHub et Hugging Face refusés à la session, non contournés). Le paquet PyPI rife-ncnn-vulkan-python-tntwise n'a pas de poids, et sa page signale six fichiers ajoutés bien après la sortie, signe possible de compromission : ne pas l'utiliser. À comparer avec minterpolate de ffmpeg sur clip2.mp4, à 0,3 s, où minterpolate dédouble les yeux.",
+   "clips_par_jour": 0,
+   "carte_bancaire": false,
+   "image_depart": false,
+   "image_fin": false,
+   "duree_max_s": null,
+   "vertical": true,
+   "verifie_le": "2027-01-01"
+  },
+  {
+   "id": "t-nerve-processeur",
+   "nom": "T-NERVE (APRÈS LE CLIP : agrandir x2 en regardant 13 images, aucun clip)",
+   "modele": "Phips/T-NERVE, versions OTF, perceptual ou natural, ONNX de 7,4 Mo",
+   "licence_modele": "Apache 2.0 pour OTF, perceptual et natural. Les deux versions « anime GAN » : recherche et usage personnel seulement, INTERDITES pour nous.",
+   "commercial": "non confirmé",
+   "endroit": "La session Claude, avec onnxruntime",
+   "conditions_endroit": "Aucune : calcul local.",
+   "quota": "Sans limite. L'auteur donne environ 30 images/s en 720p sur une RTX 3060. Vitesse sur processeur : non confirmé.",
+   "resolution": "x2 : 480x832 vers 960x1664, puis 1080x1920",
+   "qui_lance": "claude",
+   "a_faire_une_fois": "Ouvrir huggingface.co à la session.",
+   "etat": "a_tester",
+   "rang": null,
+   "sources": [
+    "https://huggingface.co/Phips/T-NERVE"
+   ],
+   "notes": "En attente d'essai : huggingface.co refusé à la session le 01/01/2027, non contourné. Intérêt : il regarde 13 images à la fois, donc moins de scintillement en principe. Real-ESRGAN n'en ajoute pas sur notre clip : pas urgent.",
+   "clips_par_jour": 0,
+   "carte_bancaire": false,
+   "image_depart": false,
+   "image_fin": false,
+   "duree_max_s": null,
+   "vertical": true,
+   "verifie_le": "2027-01-01"
   }
  ],
  "groupes": {

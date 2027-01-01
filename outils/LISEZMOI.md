@@ -7,7 +7,7 @@
 - `modele`, `licence_modele`, `commercial` : `oui`, `non` ou `non confirmé`.
 - `endroit`, `conditions_endroit` : où il tourne, et ce que disent ses conditions sur l'usage commercial et automatique.
 - `quota` : ce qui est gratuit, et quand cela revient.
-- `clips_par_jour` : estimation prudente pour des clips de 5 s ; `null` si inconnue.
+- `clips_par_jour` : estimation prudente pour des clips de 5 s ; `null` si inconnue. `0` : outil d'image ou d'après-clip, jamais proposé pour faire un clip.
 - `carte_bancaire` : `true` ou `false`.
 - `image_depart`, `image_fin`, `duree_max_s`, `resolution`, `vertical`.
 - `qui_lance` : `claude`, `rayen` ou `les deux`.

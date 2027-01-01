@@ -1,7 +1,7 @@
 {
  "1": {
-  "date": "2026-12-30",
-  "livre": "aucun nouvel endroit gratuit pour les clips ; Cloudflare à faire vérifier par le 10 (images seulement)"
+  "date": "2027-01-01",
+  "livre": "Liste du jour réparée (droit vérifié). Real-ESRGAN essayé sans carte graphique : 53 s de calcul par seconde de vidéo, bon sur 16 images. minterpolate dédouble les yeux sur un geste rapide : à voir par l'agent 6"
  },
  "2": {
   "date": "2026-12-31",
