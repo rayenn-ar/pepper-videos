@@ -152,5 +152,25 @@
    "21,4-23,9 s, plan 12 [6] : yeux à peine devinables sur un écran très lumineux."
   ],
   "son": "cloches mesurées dans le mp4 ; à écouter par Rayen"
+ },
+ {
+  "id": "001-6",
+  "date": "2027-01-01",
+  "version": "4268b65544",
+  "juge": 13,
+  "tour": 1,
+  "note": 74,
+  "verdict": "a_revoir",
+  "bloquant": [
+   "14,9-28,8 s, plans 7, 8, 9, 11 et 12 [6] : un élément que la vidéo doit garder caché est lisible trop tôt (détail dans le verdict privé)."
+  ],
+  "genant": [
+   "46,3-48,1 s, plan 20 [6] : une partie du personnage se déforme et se coupe net.",
+   "14,9-28,8 s, plans 7, 8, 11 et 12 [4, 6] : un accessoire change d'aspect d'un plan à l'autre ; mur ondulé au plan 11."
+  ],
+  "mineur": [
+   "35,2-38,4 s, plan 15 [6] : points et bord verts du détourage."
+  ],
+  "son": "mesuré, à écouter par Rayen"
  }
 ]
