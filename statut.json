@@ -103,28 +103,32 @@
     "2027-01-01 : registre remis a jour a la main (il etait arrete au 29/12), accord permanent de Rayen du 30/12 15:12"
    ],
    "etat": "emballee",
-   "youtube": null
+   "youtube": null,
+   "pause": "envoi deja programme par la session principale (2 au 5 janvier) ; ne pas envoyer une deuxieme fois"
   },
   "001-6": {
    "trace": [
     "2027-01-01 : registre remis a jour a la main (il etait arrete au 29/12), accord permanent de Rayen du 30/12 15:12"
    ],
    "etat": "emballee",
-   "youtube": null
+   "youtube": null,
+   "pause": "envoi deja programme par la session principale (2 au 5 janvier) ; ne pas envoyer une deuxieme fois"
   },
   "001-7": {
    "trace": [
     "2027-01-01 : registre remis a jour a la main (il etait arrete au 29/12), accord permanent de Rayen du 30/12 15:12"
    ],
    "etat": "emballee",
-   "youtube": null
+   "youtube": null,
+   "pause": "envoi deja programme par la session principale (2 au 5 janvier) ; ne pas envoyer une deuxieme fois"
   },
   "001-8": {
    "trace": [
     "2027-01-01 : registre remis a jour a la main (il etait arrete au 29/12), accord permanent de Rayen du 30/12 15:12"
    ],
    "etat": "emballee",
-   "youtube": null
+   "youtube": null,
+   "pause": "envoi deja programme par la session principale (2 au 5 janvier) ; ne pas envoyer une deuxieme fois"
   }
  },
  "dernier_envoi": "2026-12-29",
