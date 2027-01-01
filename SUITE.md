@@ -63,7 +63,16 @@ Texte accepté par l'agent 3 le 29/12/2026, 5 min 20 ; `a_faire`, au tour de l'a
 - 2, 11, 3 : L-002 écrite (6 min 42, 7 chapitres) et acceptée, 0 bloquant, 3 gênants à régler à l'image et au montage (colonne `Avis qualité`). Mise **en pause** par le chef, comme L-001 : l'ordre de Rayen du 29/12 met les longues après 101 à 104 et les 100 histoires. Avant sa voix : corriger à la main qui parle (`voix.py` se trompe sur plusieurs répliques). Deux contes en réserve dans `Veille`.
 - 9 : chiffres du jour notés. **Hors Calendrier et sans « ey » noté** : YouTube MQu_ewM6wQY et Instagram DhlWhh5MagM, sorties le 30/12 au soir. Demandé à Rayen si c'est lui ; ne rien changer avant sa réponse.
 - 10 : 6 pages officielles sur 7 refusées sans autorisation (Cloudflare, Black Forest Labs, FAQ Colab, licence LTX 2.3, deux pages YouTube). À relire quand Rayen est là ; Cloudflare avant le 15/01/2027.
-- À faire par l'agent 1 : `outil_du_jour.py N` propose des outils sans regarder leur droit (Google Flow, LTX 2.3, WAMU), alors que `--droit` les refuse. En attendant, toujours passer `--droit ID`.
+- Réglé le 01/01/2027 par l'agent 1 : `outil_du_jour.py N` proposait des outils sans regarder leur droit (Google Flow, LTX 2.3, WAMU), alors que `--droit` les refuse.
 - `statut.json` est en retard : 001-2, 001-3 et 001-4 sont publiées (voir le Calendrier de la feuille), les vidéos se suivent par passeport en privé. À remettre d'accord par la session qui tient les passeports.
 - Vidéos : rien à faire ici. Aucun envoi en privé. Une autre session tient 101 à 104 et les envois de 17:00.
 - Zip envoyé : dossiers `1` et `4` seulement. Pas le dossier `2` : la feuille a encore l'ancien texte de 101 à 103, il aurait pu écraser une version plus longue sur le PC.
+
+## Passage du chef, 01/01/2027, 10:12
+- 9 : chiffres de la semaine dans `Chiffres`. Pepper, 6 Shorts : 34 vues YouTube, 937 Instagram. **Toujours sans réponse de Rayen** : YouTube MQu_ewM6wQY (hors Calendrier, 967 vues, 6 la veille) et Instagram DhlWhh5MagM. Les compter à part, ne rien changer.
+- 12 : « nous ». 95 % des vues Instagram viennent de non-abonnés, presque tout se joue le premier jour, l'effet de l'heure ne se voit pas. Test de la première image précisé (6 identifiants dans le brief), pas commencé : attend Rayen.
+- 1 : `outil_du_jour.py` ne propose plus que des outils permis. Real-ESRGAN essayé sans carte graphique : 53 s de calcul par seconde de vidéo ; licence des fichiers de poids à trancher par l'agent 10, jeudi.
+- À faire par l'agent 6 : `monter.py` ajoute des images avec `minterpolate` aux clips sous 22 images/s, et les yeux se dédoublent sur un geste rapide (vu sur `clips/001-1/clip2.mp4` vers 0,3 s). En attendant, regarder ces images-là.
+- Histoires : rien « À revoir », rien « À juger » dans la feuille. Une autre session réécrit les 100 histoires (012 à 016 le 02/01) et tient la fabrication, 102 et 001-5 : ne pas le refaire ici.
+- 001-5 : cette autre session doit la programmer le 02/01 à 9:10 pour le 05/01 ; la feuille n'a pas de « ey » pour elle. Demandé à Rayen.
+- Aucun envoi en privé, pas de zip : aucune histoire ni idée nouvelle.
