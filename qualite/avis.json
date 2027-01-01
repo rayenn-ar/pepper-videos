@@ -191,5 +191,62 @@
    "46,8-48,1 s, plan 20 [6] : petit bord coupé net."
   ],
   "son": "non vérifié, à écouter par Rayen"
+ },
+ {
+  "id": "001-7",
+  "date": "2027-01-01",
+  "version": "1cd81dddfb",
+  "juge": 13,
+  "tour": 1,
+  "note": 71,
+  "verdict": "a_revoir",
+  "bloquant": [],
+  "genant": [
+   "35,5-37,5 s, plan 20 [6] : le décor se tord autour de l'objet qui balance.",
+   "38,0-38,3 s, plan 21 [4, 6] : personnage aplati puis retourné en miroir.",
+   "48,75-50,7 s, plan 27 [4, 6] : oreille pliée de Pepper dressée de dos.",
+   "41,3-42,6 s et 50,7-53,0 s, plans 23 et 28 [4, 6] : pattes arrière déformées pendant la course.",
+   "13,2-39,0 s [4, 6] : accessoires qui apparaissent et disparaissent d'un plan à l'autre."
+  ],
+  "mineur": [
+   "23,0-24,7 s, plan 14 [6] : marche de face qui glisse."
+  ],
+  "son": "mesuré, à écouter par Rayen"
+ },
+ {
+  "id": "001-7",
+  "date": "2027-01-01",
+  "version": "d851e2efae",
+  "juge": 13,
+  "tour": 2,
+  "note": 76,
+  "verdict": "bon",
+  "bloquant": [],
+  "genant": [
+   "37,5-39,0 s, plan 21 [6] : un geste dit par la voix ne se voit pas."
+  ],
+  "mineur": [
+   "35,0-37,5 s, plan 20 [6] : taches grises et bord clair du détourage."
+  ],
+  "son": "mesuré, à écouter par Rayen"
+ },
+ {
+  "id": "001-8",
+  "date": "2027-01-01",
+  "version": "a771da9822",
+  "juge": 13,
+  "tour": 1,
+  "note": 77,
+  "verdict": "bon",
+  "bloquant": [],
+  "genant": [
+   "0-1,7 s, plan 1 [4, 6] : un mouvement dit par la voix ne se voit pas.",
+   "43,9-47,5 s, plans 25 et 26 [6] : un objet rigide se plie.",
+   "17,0-19,0 s, plan 10 [6] : un personnage manque dans le plan."
+  ],
+  "mineur": [
+   "35,0-35,7 s, plan 20 [4, 6] : un personnage flotte avant de se poser."
+  ],
+  "son": "mesuré, à écouter par Rayen"
  }
 ]
