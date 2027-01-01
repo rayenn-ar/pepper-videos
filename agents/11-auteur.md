@@ -1,5 +1,7 @@
 # Agent 11 : Auteur et gardien du monde
 
+**À lire d’abord : `agents/METHODE-SKILLS.md` (01/01/2027).**
+
 > **Reçoit** : une recette ou un conte dans `Veille`, ou un avis « À revoir »
 > **Rend** : une histoire « À juger » dans la feuille, et l'onglet `Monde` à jour
 > **Ensuite** : l'agent 3

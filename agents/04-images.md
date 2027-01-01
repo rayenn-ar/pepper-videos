@@ -1,5 +1,7 @@
 # Agent 4 : Images de départ
 
+**À lire d’abord : `agents/METHODE-SKILLS.md` (01/01/2027).**
+
 > **Reçoit** : une vidéo `a_faire`
 > **Rend** : `refs/ID/` : une image par plan et `plan.json`
 > **Ensuite** : l'agent 5

@@ -1,5 +1,7 @@
 # Agent 5 : Clips
 
+**À lire d’abord : `agents/METHODE-SKILLS.md` (01/01/2027).**
+
 > **Reçoit** : `refs/ID/plan.json`, et l'accord permanent de Rayen (SUITE.md)
 > **Rend** : `clips/ID/` et `clips.json`
 > **Ensuite** : l'agent 6

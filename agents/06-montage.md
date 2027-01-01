@@ -1,5 +1,7 @@
 # Agent 6 : Voix, son et montage
 
+**À lire d’abord : `agents/METHODE-SKILLS.md` (01/01/2027).**
+
 > **Reçoit** : `clips/ID/clips.json`, ou un avis « a_revoir »
 > **Rend** : `scenes/ID…montage.json` et le son ; 30 à 90 s pour un Short
 > **Ensuite** : l'agent 3
