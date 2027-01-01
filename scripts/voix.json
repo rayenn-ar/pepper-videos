@@ -94,11 +94,10 @@
  "First Pig": {
   "en": {
    "mix": {
-    "am_puck": 0.6,
-    "af_bella": 0.4
+    "am_puck": 1.0
    },
-   "demi": 3.5,
-   "vitesse": 1.08
+   "demi": 1.0,
+   "vitesse": 1.0
   }
  },
  "Second Pig": {
