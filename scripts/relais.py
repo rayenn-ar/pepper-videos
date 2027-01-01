@@ -186,7 +186,7 @@ def montre(S, seul=None):
         if P and len(vu.get('a_faire', []) + vu.get('images_pretes', [])) < 2:
             d = max(P)
             print(f"\nMoins de deux Shorts d'avance avant les clips : ajouter la partie après {d} (relais.py nouveau ...).")
-        att = vu.get('privee', [])
+        att = [i for i in vu.get('privee', []) if not (V.get(i) or {}).get('programmee')]
         if len(att) >= 4:
             print(f"\n{len(att)} vidéos attendent le « ey » de Rayen : ne plus en envoyer, les lui rappeler.")
     return 0

@@ -18,3 +18,6 @@ Commencer par `python3 scripts/relais.py --agent 6`. Prendre dans `clips/ID/clip
 4. Regarder les planches (`scripts/planches.py`) avant de passer la main, pour ne pas faire perdre un tour à l'agent 3.
 
 Envoi par ce dépôt : 99 Mo au plus par fichier. `monter.py` limite le débit d'une vidéo 16:9 pour tenir jusqu'à 5 min 30.
+
+## Depuis le 01/01/2027 : le montage refuse les bruits fabriqués
+À partir de 103, 104 et 201, `monte.py` s'arrête s'il n'y a pas de `bruits.json` (vrais bruits posés à la main sur leur image). `son.py` ne sert plus qu'aux anciennes vidéos.
