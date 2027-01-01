@@ -33,6 +33,13 @@ Base : 69 Shorts (dont 36 de chaînes du Royaume-Uni) et 20 vidéos longues qui 
 | Dimanche | vidéo longue, **10:00** | dimanche matin : conseil commun de Buffer et vidIQ. Pas de longue prête : un Short à **12:00** |
 **En été**, l'Europe avance d'une heure et pas la Tunisie : tout avancer d'une heure (16:00, 11:00, 09:00).
 
+## Décision du calendrier (01/01/2027, Rayen : « on publie selon ce que l'agent marketing décide »)
+- **L'agent 12 fixe les dates et les heures**, les agents 0 et 8 les suivent. Détail dans la feuille privée, onglet Calendrier.
+- Une histoire est **finie en entier avant sa première partie**, puis une partie par jour, du mardi au vendredi, 17:00 à Tunis. Jamais deux Shorts à moins de 6 heures.
+- 001-5 à 001-8 sur YouTube : du 05 au 08/01, 17:00 (pas d'un coup). Une nouvelle histoire commence le 12/01.
+- vidIQ relu le 01/01 (données du 28/12) : le week-end est au-dessus de la semaine, 17:00 est un peu sous l'habitude en semaine. Écarts de quelques pour cent : on garde 17:00 tant que nos vidéos restent sous quelques centaines de vues, puis test contre 10:00.
+- Une vidéo sous 80/100 chez l'Arbitre fait glisser la date ; on ne sort rien d'inachevé.
+
 ## Le test en cours
 Aucun n'a commencé. **Proposé, en attente de Rayen : la première image**, pas l'heure. « Si la première image montre un visage et un problème, alors moins de gens passent tout de suite, parce qu'on comprend sans le son. » Le contraire est possible : voir le point 6 plus haut.
 - **Avec** (un visage qui montre une émotion, au moins un tiers de l'image, et le problème visible) : 001-6, 001-8, 103-3. **Sans** (l'objet ou le lieu étrange, aucun visage) : 001-7, 103-2, 104-1. Leurs images sont encore à faire ou à refaire, et elles sont toutes prévues à 17:00. On alterne pour ne pas comparer une histoire à une autre.
