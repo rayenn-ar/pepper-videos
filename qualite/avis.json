@@ -248,5 +248,38 @@
    "35,0-35,7 s, plan 20 [4, 6] : un personnage flotte avant de se poser."
   ],
   "son": "mesuré, à écouter par Rayen"
+ },
+ {
+  "id": "001-7",
+  "date": "2027-01-01",
+  "version": "c8bda24e6a",
+  "juge": 13,
+  "tour": "vérification des plans changés",
+  "note": 78,
+  "verdict": "bon",
+  "bloquant": [],
+  "genant": [],
+  "mineur": [
+   "35,0-37,5 s, plan 20 [6] : léger bord clair du détourage."
+  ],
+  "son": "à écouter par Rayen"
+ },
+ {
+  "id": "001-8",
+  "date": "2027-01-01",
+  "version": "3dd264cd1c",
+  "juge": 13,
+  "tour": "vérification des plans changés",
+  "note": 79,
+  "verdict": "bon",
+  "bloquant": [],
+  "genant": [
+   "17,0-19,0 s et 35,0-36,9 s, plans 10 et 20 [6] : position d'un décor incohérente avec le plan 1."
+  ],
+  "mineur": [
+   "0,9-1,6 s, plan 1 [6] : détourage flou.",
+   "44,1 s, plan 25 [6] : objet rigide encore un peu courbe un instant."
+  ],
+  "son": "à écouter par Rayen"
  }
 ]
