@@ -3,9 +3,9 @@ import sys,subprocess,glob
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 import numpy as np
 H={'001':("THE LIGHTHOUSE|THAT WOKE UP",8,(226,60,52)),'101':("THE COAT|WITH NO BUTTONS",3,(42,112,214)),'102':("THE MONSTER|IN THE FOGHORN",3,(232,138,20))}
-D={'001-5':90,'101-1':190,'001-2':0,'102-2':150,'102-3':200,'101-3':60}
+D={'001-8':430,'001-7':190,'001-6':40,'001-5':90,'101-1':190,'001-2':0,'102-2':150,'102-3':200,'101-3':60}
 # source : (video ou image, seconde, centre x, haut y, zoom)
-S={'001-5':('img/x7b.png',None),'001-1':('001-1v',28),'001-2':('001-2',20.5),'001-3':('001-3',34),'001-4':('001-4',13.2),'101-1':('101-1',37),'101-2':('101-2',25),'101-3':('101-3',34),'102-1':('102-1',40),'102-2':('img/e6.png',None),'102-3':('img/f7.png',None)}
+S={'001-8':('img/w5.png',None),'001-7':('couv/c7.png',None),'001-6':('img/y3.png',None),'001-5':('img/x7b.png',None),'001-1':('001-1v',28),'001-2':('001-2',20.5),'001-3':('001-3',34),'001-4':('001-4',13.2),'101-1':('101-1',37),'101-2':('101-2',25),'101-3':('101-3',34),'102-1':('102-1',40),'102-2':('img/e6.png',None),'102-3':('img/f7.png',None)}
 F=lambda t:ImageFont.truetype('couv/Lilita.ttf',t)
 def fond(i,t=None):
     s,q=S.get(i,(i,None));q=t if t is not None else q
@@ -24,6 +24,6 @@ def couv(i,t=None):
 if __name__=='__main__':
     for a in sys.argv[1:]:i,_,t=a.partition('@');couv(i,float(t) if t else None)
 def badge(i):
-    h,n=i.split('-')[0],int(i.split('-')[1]);_,N,co=H[h];I=Image.new('RGBA',(1080,1920));d=ImageDraw.Draw(I);d.rounded_rectangle((350,190,730,300),50,fill=co+(255,),outline=(255,255,255,255),width=6);texte(d,540,244,f'PART {n} / {N}',F(74),(255,255,255),4,tuple(int(v*.45) for v in co));I.save(f'couv/b_{i}.png')
+    h,n=i.split('-')[0],int(i.split('-')[1]);_,N,co=H[h];I=Image.new('RGBA',(1080,1920));d=ImageDraw.Draw(I);d.rounded_rectangle((350,395,730,505),50,fill=co+(255,),outline=(255,255,255,255),width=6);texte(d,540,449,f'PART {n} / {N}',F(74),(255,255,255),4,tuple(int(v*.45) for v in co));I.save(f'couv/b_{i}.png')
 if __name__=='__main__':
     for a in sys.argv[1:]:badge(a.partition('@')[0])

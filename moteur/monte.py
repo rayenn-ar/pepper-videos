@@ -1,7 +1,7 @@
 """monte.py 101-1 ... : voix + images + clips -> Short fini (IMG = dossier des images et clips)"""
 import json,os,sys,re,subprocess
 IMG=os.path.abspath(os.environ.get('IMG','img'));S='/home/claude/pepper-videos/scripts'
-TITRE={'001-2':'The Footprints That Only Go Up','001-3':'The Loose Step','001-4':'The Box of Thirty Letters','001-5':'The Boat in the Dark','001-6':'The Face in the Shadow','001-7':'The Longest Path','001-8':'Three Flashes in the Night','101-1':'Seven Blue Buttons','101-2':'The Light in the Window','101-3':'It Was Already On','102-1':'It Growls at Night','102-2':'Mostly Fur','102-3':"When You're Frightened, Purr",'103-1':"What's Under the Hat",'103-2':'One More Night','103-3':'Terribly Out of Tune','104-1':'Pepper Caught the Moon','104-2':'Who Broke the Moon','104-3':'One Each'}
+TITRE={'001-2':'The Footprints That Only Go Up','001-3':'The Loose Step','001-4':'The Box of Thirty Letters','001-5':'The Boat in the Dark','001-6':'The Face in the Shadow','001-7':'The Longest Path','001-8':'Three Flashes Before Sunrise','101-1':'Seven Blue Buttons','101-2':'The Light in the Window','101-3':'It Was Already On','102-1':'It Growls at Night','102-2':'Mostly Fur','102-3':"When You're Frightened, Purr"}
 BR={'001-2':[(0,'goutte',.5),(9,'pas',.5),(10,'souffle',.3),(12,'etincelle',.3)],'001-3':[(3,'pas',.4),(4,'grince',.8),(6,'grince',.4),(11,'frotte',.4)],'001-4':[(0,'frotte',.4),(4,'frotte',.4),(12,'souffle',.7)],
 '001-5':[(1,'souffle',.4),(4,'grince',.6),(9,'grince',.5),(10,'etincelle',.6),(11,'etincelle',.6)],'001-6':[(0,'etincelle',.4),(8,'frotte',.3)],'001-7':[(2,'pas',.5),(6,'frotte',.3),(8,'etincelle',.3)],'001-8':[(1,'etincelle',.5),(2,'grince',.5),(5,'etincelle',.6),(6,'pas',.5)],
 '101-1':[(0,'etincelle',.4),(3,'clac',.25),(9,'etincelle',.5),(14,'boum',.4),(15,'pas',.5),(16,'clac',.4),(18,'souffle',.5)],'101-2':[(2,'pas',.6),(4,'souffle',.4),(6,'frotte',.5),(11,'etincelle',.3)],'101-3':[(0,'etincelle',.3),(3,'frotte',.5),(7,'etincelle',.4),(11,'pas',.5),(15,'etincelle',.6)],
@@ -59,13 +59,18 @@ for o in sys.argv[1:]:
             z=list(z);z[g]=re.sub(r"^(\W*)(.*?)(\W*)$",r"\1*\2*\3",z[g]);X.append([round(a,2),round(b,2),' '.join(z)]);a=b
     acc=[];t=0;i=0
     while t<D-.5: acc.append([round(t,2),min(5.2,D-t),AC[i%4],.9]);t+=4.6;i+=1
-    json.dump(dict(duree=D,ambiance=dict(vent=.13,mer=.08 if o[:3]!='101' else .0),accords=acc,cloches=[[round(s['fin'],2),[74,77,81,86][n%4],.06] for n,s in enumerate(R) if n%3==1 and s['fin']<D-1],bruitages=[[max(0,round(R[n]['debut']-.15,2)),b,g] for n,b,g in BR[o]]),open(f'{o}/sons.json','w'))
+    json.dump(dict(duree=D,ambiance=dict(vent=.13,mer=.08 if o[:3] in('001','102') else .0),accords=acc,cloches=[[round(s['fin'],2),[74,77,81,86][n%4],.06] for n,s in enumerate(R) if n%3==1 and s['fin']<D-1],bruitages=[[max(0,round(R[n]['debut']-.15,2)),b,g] for n,b,g in BR.get(o,[])]),open(f'{o}/sons.json','w'))
     if os.path.exists(f'{o}/sons_main.json'):
         q=json.load(open(f'{o}/sons.json'));q.update(json.load(open(f'{o}/sons_main.json')));json.dump(q,open(f'{o}/sons.json','w'))
-    subprocess.run([sys.executable,S+'/son.py',f'{o}/v.wav',f'{o}/sons.json',f'{o}/mix.wav'],check=True)
+    if os.path.exists(f'{o}/bruits.json'):  # vrais bruits : [fichier, t du pic, gain, options, avant, apres]
+        from mixeur import mixe
+        mixe([(f'{o}/v.wav',0,D,0,1.)],D,json.load(open(f'{o}/bruits.json')),f'{o}/mix.wav')
+    elif int(o[:3])>=201 or o[:3] in('103','104'): sys.exit(f'{o} : bruits.json manque ; pas de bruits fabriques par le code (Rayen, 01/01/2027)')
+    else:
+        subprocess.run([sys.executable,S+'/son.py',f'{o}/v.wav',f'{o}/sons.json',f'{o}/mix.wav'],check=True)
     if o in FREDON: fredonne(f'{o}/mix.wav',FREDON[o])
     subprocess.run(['ffmpeg','-v','error','-y','-i',f'{o}/mix.wav','-af','loudnorm=I=-15:TP=-1.5:LRA=11','-ar','48000','-b:a','192k',f'{o}/son.mp3'],check=True)
     json.dump(dict(son='son.mp3',police='Baloo 2 ExtraBold',plans=P,textes=X),open(f'{o}/montage.json','w'),ensure_ascii=False,indent=1)
-    out=f'{o}/{TITRE[o]}.mp4';subprocess.run([sys.executable,S+'/monter.py',f'{o}/montage.json',IMG,out],check=True,stdout=subprocess.DEVNULL)
+    out=f'{o}/{TITRE.get(o,'essai')}.mp4';subprocess.run([sys.executable,S+'/monter.py',f'{o}/montage.json',IMG,out],check=True,stdout=subprocess.DEVNULL)
     open(f'{o}/clips_utilises.txt','w').write('\n'.join(p['src'] for p in P if 'src' in p))
     print(o,round(D,1),'s',len(P),'plans',sum('src' in p for p in P),'clips');subprocess.run([sys.executable,S+'/controle_final.py',out])
