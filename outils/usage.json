@@ -9,5 +9,11 @@
    "google-flow",
    "vidiq-h3"
   ]
+ },
+ "2027-01-01": {
+  "faits": {
+   "wan22-rapide-hf": 2
+  },
+  "panne": []
  }
 }
