@@ -2,6 +2,7 @@
 """outil_du_jour.py N            : avec quels outils faire N clips aujourd'hui, du meilleur au dernier secours.
 outil_du_jour.py --note ID N     : note que N clips ont été faits aujourd'hui avec l'outil ID.
 outil_du_jour.py --panne ID      : met l'outil de côté pour aujourd'hui (crédit fini, site fermé).
+outil_du_jour.py --droit ID[,ID] : a-t-on le droit de s'en servir ? La liste du jour ne propose que des outils qui ont « OUI » ici.
 À appeler avant chaque clip et après chaque clip : protocole dans outils/PROTOCOLE.md.
 Lit outils/outils.json, écrit outils/usage.json (un compteur par jour, 30 jours gardés)."""
 import sys, os, json, datetime
@@ -12,6 +13,11 @@ JOUR = str((datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(ho
 def lire(nom, defaut):
     f = os.path.join(R, nom)
     return json.load(open(f, encoding='utf8')) if os.path.exists(f) else defaut
+
+
+def permis(o):
+    """La seule règle de droit du script : elle sert à --droit et à la liste du jour. C'est l'agent 10 qui change « commercial »."""
+    return o['commercial'] == 'oui' and o['etat'] != 'ecarte'
 
 
 def main(a):
@@ -34,8 +40,12 @@ def main(a):
     besoin = int(a[0]) if a else 5
     # un outil validé passe toujours avant un outil seulement essayé ; les autres ne servent pas pour la chaîne
     ordre = {'valide': 0, 'teste': 1}
-    choix = sorted((o for o in outils.values() if o['etat'] in ordre and o['id'] not in jour['panne']
-                    and datetime.date.fromisoformat(JOUR).weekday() not in o.get('jours_sans', [])),   # crédit déjà pris par un autre agent ces jours-là
+    libres = [o for o in outils.values() if o['etat'] in (*ordre, 'a_tester') and o['id'] not in jour['panne']
+              and datetime.date.fromisoformat(JOUR).weekday() not in o.get('jours_sans', [])]   # crédit déjà pris par un autre agent ces jours-là
+    sans_droit = [o['id'] for o in libres if not permis(o)]
+    if sans_droit:
+        print("Écartés, pas de « oui » pour l'usage commercial (--droit dit NON) : " + ', '.join(sans_droit))
+    choix = sorted((o for o in libres if o['etat'] in ordre and permis(o)),
                    key=lambda o: (ordre[o['etat']], 99 if o.get('rang') is None else o['rang']))
     reste = besoin
     pris = []
@@ -60,7 +70,7 @@ def main(a):
             reste -= n
     if reste > 0:
         print(f"Il manque {reste} clip(s). À essayer ensuite :")
-        for o in sorted((o for o in outils.values() if o['etat'] == 'a_tester'), key=lambda o: 99 if o.get('rang') is None else o['rang'])[:3]:
+        for o in sorted((o for o in outils.values() if o['etat'] == 'a_tester' and permis(o)), key=lambda o: 99 if o.get('rang') is None else o['rang'])[:3]:
             print(f"   {o['nom']}  (à préparer : {o.get('a_faire_une_fois') or 'rien'})")
         print(plan_de_secours(pris))
     return 1 if reste > 0 else 0
@@ -86,7 +96,7 @@ def droit(ids):
     bon = True
     for i in ids.split(','):
         o = O.get(i)
-        ok = bool(o) and o['commercial'] == 'oui' and o['etat'] != 'ecarte'
+        ok = bool(o) and permis(o)
         bon &= ok
         print(('OUI  ' if ok else 'NON  ') + i + ('' if ok else ' : inconnu, le faire vérifier par l’agent 10' if not o else f" : commercial « {o['commercial']} », {o['etat']}. {o['notes'][:160]}"))
     return 0 if bon else 1
