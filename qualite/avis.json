@@ -172,5 +172,24 @@
    "35,2-38,4 s, plan 15 [6] : points et bord verts du détourage."
   ],
   "son": "mesuré, à écouter par Rayen"
+ },
+ {
+  "id": "001-6",
+  "date": "2027-01-01",
+  "version": "ef72d143a0",
+  "juge": 13,
+  "tour": 2,
+  "note": 78,
+  "verdict": "bon",
+  "bloquant": [],
+  "genant": [
+   "16,5 s, plan 7 [6] : un accessoire apparaît d'un coup.",
+   "21-26,9 s, plans 9 et 11 [6] : bords gris autour de la silhouette."
+  ],
+  "mineur": [
+   "35,2-38,4 s, plan 15 [6] : points verts du détourage.",
+   "46,8-48,1 s, plan 20 [6] : petit bord coupé net."
+  ],
+  "son": "non vérifié, à écouter par Rayen"
  }
 ]
