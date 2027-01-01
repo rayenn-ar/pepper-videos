@@ -1,7 +1,7 @@
 # Brief de croissance
 
-Tenu par l'agent 12. Dernière étude : **31/12/2026** (l'heure). Chaque agent lit son paragraphe avant de travailler.
-Base : 69 Shorts (dont 36 de chaînes du Royaume-Uni) et 20 vidéos longues qui ont marché (vidIQ), dont 50 avec leur heure exacte de publication, quatre sources sur l'heure, une étude Ofcom sur les enfants britanniques, nos chiffres : trop peu de vidéos pour juger. **Tout ceci est une piste, pas une règle.**
+Tenu par l'agent 12. Dernière étude : **01/01/2027** (nos propres chiffres). Chaque agent lit son paragraphe avant de travailler.
+Base : 69 Shorts (dont 36 de chaînes du Royaume-Uni) et 20 vidéos longues qui ont marché (vidIQ), dont 50 avec leur heure exacte de publication, quatre sources sur l'heure, une étude Ofcom sur les enfants britanniques, et nos 6 Shorts publics (sans la vidéo hors Calendrier) : trop peu pour juger. **Tout ceci est une piste, pas une règle.**
 
 ## Ce qu'on sait
 1. **Les recueils longs du soir marchent pour de petites chaînes.** Une chaîne de 2 800 abonnés, un lapin toujours le même, 39 minutes : 119 000 vues, 200 fois son habitude. Une autre de 3 600 abonnés, 69 minutes de contes : 120 000 vues. Les plus de 35 minutes ont la médiane la plus haute de notre relevé.
@@ -16,6 +16,14 @@ Base : 69 Shorts (dont 36 de chaînes du Royaume-Uni) et 20 vidéos longues qui 
    - Ofcom (701 enfants britanniques de 8 à 14 ans, octobre 2025 à mars 2026) : 47 % de leur temps en ligne entre 15 h et 21 h, 43 minutes de plus par jour le week-end. Moins de 8 ans et télévision : pas mesurés.
 5. **Pas de cloche ni de commentaire** chez nous : la série et la playlist font revenir.
 
+## Nos chiffres, au 01/01/2027 (6 Shorts sur Instagram ; détail par vidéo dans la feuille privée)
+1. **YouTube ne dit encore rien** : 34 vues pour les 6 Shorts ensemble, de 1 à 11 chacun. Ni heure, ni titre, ni image à juger là-dessus. Instagram : 937 vues pour les mêmes 6.
+2. **Presque personne ne nous connaît** : 95 % des vues Instagram viennent de gens qui ne nous suivent pas (1 044 sur 1 094, 7 reels dont celui hors Calendrier). Une partie 2 est donc souvent la première chose qu'ils voient de nous.
+3. **Tout se joue le premier jour** : entre le 1er relevé (16 à 20 h après la sortie) et le lendemain, les vues montent de 3 à 6 % pour 4 vidéos, de 15 % pour la 5e. Inutile d'attendre 7 jours sur Instagram : lire au **2e relevé, vers 41 h**.
+4. **L'heure ne se voit pas** : deux Shorts sortis à 17:00, relevés au même âge (17 h), ont fait 162 et 62 vues. À heure égale, l'écart est déjà de 2,6 fois. Il faudrait que l'heure triple presque les vues pour se voir avec 3 vidéos contre 3.
+5. **Passent tout de suite** (partis avant 3 secondes, définition d'Instagram) : de 38 à 63 %, milieu 43 % (6 vidéos). La moins bonne n'a touché que 48 comptes : sa vraie valeur est entre 49 et 75 %. Elle est sortie le soir du 31 décembre, avec la nouvelle couverture : trois causes possibles, aucune prouvée.
+6. **« Il faut un visage » n'est pas confirmé chez nous** : 001-1 s'ouvre sur un phare et un chaton de dos, sans visage, et fait partie des deux meilleures (1 seule vidéo vérifiée, d'après notre fichier de montage). Les vraies premières images des 5 autres ne sont pas dans le dépôt. La couverture n'est pas la première image (vu sur 001-1).
+
 ## Quand publier (heure de Tunis)
 | Jour | Short | Pourquoi |
 | --- | --- | --- |
@@ -26,18 +34,23 @@ Base : 69 Shorts (dont 36 de chaînes du Royaume-Uni) et 20 vidéos longues qui 
 **En été**, l'Europe avance d'une heure et pas la Tunisie : tout avancer d'une heure (16:00, 11:00, 09:00).
 
 ## Le test en cours
-Aucun. **On garde les heures du tableau** : une heure fixe rend les vidéos comparables.
-**Premier test proposé : la première image**, pas l'heure (l'écart dû à l'heure est trop petit pour se voir sur 6 vidéos). « Si la première image montre un visage et un problème, alors moins de gens passent tout de suite, parce qu'on comprend sans le son. » 3 vidéos avec, 3 sans, même heure. Point de départ : la part de gens qui passent tout de suite sur Instagram, dans la feuille privée (1 seule vidéo).
-**L'heure ensuite** : 17:00 contre **10:00**, et non plus 19:30 : 17:00 et 19:30 sont dans la même zone chez Ofcom et chez vidIQ, on n'y apprendrait rien. Seul un gros écart compterait.
+Aucun n'a commencé. **Proposé, en attente de Rayen : la première image**, pas l'heure. « Si la première image montre un visage et un problème, alors moins de gens passent tout de suite, parce qu'on comprend sans le son. » Le contraire est possible : voir le point 6 plus haut.
+- **Avec** (un visage qui montre une émotion, au moins un tiers de l'image, et le problème visible) : 001-6, 001-8, 103-3. **Sans** (l'objet ou le lieu étrange, aucun visage) : 001-7, 103-2, 104-1. Leurs images sont encore à faire ou à refaire, et elles sont toutes prévues à 17:00. On alterne pour ne pas comparer une histoire à une autre.
+- Tout le reste pareil : durée, couverture, heure. Noter ce que montre la seconde 0 de chaque vidéo.
+- Lire au 2e relevé (environ 41 h), sur Instagram seulement tant que YouTube reste sous 100 vues par vidéo.
+- **Ce que 3 contre 3 peut voir** : un écart d'environ 20 points, pas moins (calcul sur la dispersion de nos 6 vidéos). Plus petit : « on ne sait pas », et on continue jusqu'à 6 contre 6 (environ 15 points).
+- Point de départ sans test : 101-3, 102-1, 102-2, 102-3 et 001-5, toutes à 17:00 du 01 au 05/01. Le 02 et le 03 sont un week-end : on les laisse à 17:00, même si le tableau dit 12:00.
+
+**L'heure ensuite** : 17:00 contre **10:00**, seulement quand une vidéo ordinaire dépassera quelques centaines de vues. Avant, le hasard couvre tout.
 Les quatre Shorts du 30/12 (15:12, 15:22, 17:00, 18:09) ne comptent dans **aucun** test d'heure : sortis en moins de trois heures, ils ont pu se gêner.
 
 ## Pour chaque agent
 - **2, éclaireur** : chercher des sauvetages, des amitiés étranges, des choses perdues puis retrouvées.
-- **11, auteur** : un petit en danger ou perdu dès la première phrase, puis le mystère. Ajouter **un gag visuel** par partie : la comédie est le type le plus fréquent chez les chaînes britanniques (16 vidéos sur 36, de 10 chaînes ; piste). Une même série garde le même héros, et peut garder une petite situation qui revient ; jamais deux vidéos presque pareilles. Rester sous 60 s.
-- **4, images** : première image = un visage et un problème, compris sans le son. C'est le premier test proposé.
+- **11, auteur** : **chaque partie se comprend seule dès les 3 premières secondes** : qui, et quoi d'étrange, sans « la dernière fois » (95 % des vues viennent de gens qui ne nous suivent pas). Un petit en danger ou perdu dès la première phrase, puis le mystère. Ajouter **un gag visuel** par partie : la comédie est le type le plus fréquent chez les chaînes britanniques (16 vidéos sur 36, de 10 chaînes ; piste). Une même série garde le même héros, et peut garder une petite situation qui revient ; jamais deux vidéos presque pareilles. Rester sous 60 s.
+- **4, images** : première image comprise sans le son et sans avoir vu la partie d'avant. Visage ou objet étrange : pas tranché ; si Rayen accepte le test, suivre la liste « avec / sans » ci-dessus. Garder une copie de l'image de la seconde 0.
 - **7, emballage** : une playlist par histoire, nommée comme l'histoire. Titre : qui, et quoi d'étrange. Pour une longue : la durée et « Bedtime Story » dans le titre quand c'est vrai.
 - **8, publication** : les heures du tableau ; jamais deux Shorts à moins de 6 heures (pas tenu le 30/12 : deux à 10 minutes d'écart) ; toutes les parties d'une histoire à la suite, un jour après l'autre.
-- **9, performance** : noter l'heure de publication (la feuille `Chiffres par jour` n'a que la date ; l'heure est dans `Calendrier`), les pays, et « regardé % ». Sans eux le test ne vaut rien.
+- **9, performance** : l'heure est notée depuis le 01/01, merci. Il manque **la durée totale de chaque vidéo** : sans elle, 7 s et 13 s regardées sur Instagram ne se comparent pas (regardé % = durée moyenne / durée totale). Ajouter aussi vues d'abonnés et de non-abonnés (Windsor : `views_followers`, `views_non_followers`). Comparer les vidéos **au même âge**, jamais le même jour.
 - **0, chef** : une vidéo longue par semaine compte autant que six Shorts : un recueil de nos histoires finies, puis les contes arabes.
 
 ## Europe
