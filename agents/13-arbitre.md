@@ -4,7 +4,7 @@
 > **Rend** : `arbitre/verdict.json` de la vidéo, et une ligne dans `qualite/avis.json`
 > **Ensuite** : BON : 7. À REFAIRE : 6, ou 5 ou 4 pour un plan précis
 > **S'arrête** : quand rien n'est à juger ; il ne corrige jamais
-> **Compétence à lire** : cette fiche, `agents/05-clips.md` (« RÈGLE PRINCIPALE »), `agents/11-auteur.md` (« Tension d'abord »)
+> **Compétence à lire** : `agents/METHODE-SKILLS.md`, cette fiche, `agents/05-clips.md` (« RÈGLE PRINCIPALE »), `agents/11-auteur.md` (« Tension d'abord »)
 
 Demandé par Rayen le 31/12/2026 : un agent qui a compris tout le travail, qui critique, et dont la décision tranche.
 
