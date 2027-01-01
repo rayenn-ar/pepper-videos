@@ -90,3 +90,6 @@ Essai du 31/12 : Gemini comme relecteur raccourcit et aplatit les phrases ; l'ag
 ## Réécriture des histoires non filmées (oui de Rayen, 31/12 13:58)
 5 histoires par jour, dans l'ordre 002 → 100, sauf celles déjà en vidéo. Pour chacune, avant d'écrire : qui veut quoi, l'obstacle, ce qu'il peut perdre, l'horloge, le secret (vrai), 2 indices posés tôt, la dernière image. Lien entre deux scènes : « donc » ou « mais », jamais « et puis ». Nos règles de sécurité et de longueur priment sur Storycraft. Le 3 juge avant la voix.
 Ordre de publication (avis du 3, 01/01/2027) : ne pas enchaîner 006 et 010 (œufs, vent, village), ni 008 et 009 (compte à rebours).
+
+## Un conte connu avec Pepper (« ayh » de Rayen, 01/01/2027, 12:51)
+Après la fin du phare : **un** conte que tout le monde connaît, avec **nos personnages habituels** (Pepper, Olive, Zuzu, Mamie Prune, Flint), dessinés par Gemini à partir de nos images, comme PART 5 et 6. Texte ancien libre de droits, réécrit avec nos mots, ligne dans `conformite/registre.md`. C'est un essai : comparer ses vues et « secondes regardées » à celles du phare.
