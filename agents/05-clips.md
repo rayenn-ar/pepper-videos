@@ -97,3 +97,7 @@ Mesuré sur 001-7 et 001-8 : la bouche suivait une horloge fixe, sans lien avec 
 ## Correction du 01/01/2027 au soir (Rayen : « les caractères ma yet7arkouch »)
 Plier une image, même avec plusieurs poses, ne remplace pas une animation. **Chaque plan où un personnage agit passe d'abord par un vrai générateur** (Wan 2.2 sur Hugging Face, puis Colab). Le moteur maison ne sert plus qu'aux décors, aux gros plans calmes et aux raccords.
 Recette essayée, 2 clips réussis sur 2 : image de départ = personnage Gemini posé sur le décor Gemini (720x1248) ; texte = suite de gestes simples (« turns, stomps, leans back, throws his body forward ») + « Snappy, weighty, expressive cartoon acting. Static camera. » ; 4,6 s, 6 pas. Coller l'image : cliquer l'icône « coller », puis la zone « Coller depuis le presse-papiers », et vérifier qu'elle s'affiche avant de lancer.
+
+## Coller l'image dans Wan (corrigé le 01/01/2027, 18:00)
+Retirer l'ancienne image, `cp(url)`, icône « coller », attendre 2 s, **un seul** clic dans la zone, puis attendre 15 à 20 s : l'envoi est lent, l'image finit par s'afficher. Ne pas recliquer. Le fichier téléchargé arrive 5 à 10 s après le clic.
+Gemini gratuit : 3 images d'affilée le 01/01, puis limite (heure de retour écrite dans la page). Openverse sans compte : limite par jour ; une recherche par bruit, pas de relance.
