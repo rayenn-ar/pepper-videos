@@ -1,7 +1,7 @@
 # L'orchestre
 
 Deux lignes, qui ne se mélangent pas :
-- **Ligne S, histoires en Shorts** : une histoire complète découpée en parties de 30 s, 9:16. Il y en a déjà 100 (6 parties chacune), plus celles de l'onglet `Search Stories`. Le nombre de parties est libre : ce qu'il faut pour que l'histoire soit finie.
+- **Ligne S, histoires en Shorts** : une histoire complète découpée en parties de 30 à 60 s, 9:16. Il y en a déjà 100 (6 parties chacune), plus celles de l'onglet `Search Stories`. Le nombre de parties est libre : ce qu'il faut pour que l'histoire soit finie.
 - **Ligne L, vidéos longues** : une histoire complète en une seule vidéo, 16:9, 3 à 8 minutes. Une autre histoire, pas un collage des Shorts.
 
 L'**agent père** est le chef d'orchestre (agent 0) : il donne le travail, vérifie la pièce et appelle le suivant. Les autres ne se parlent pas : chacun laisse sa pièce dans la feuille privée ou dans ce dépôt, et un script la vérifie.

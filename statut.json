@@ -28,21 +28,103 @@
    "instagram": "DhizxuHMm00"
   },
   "001-2": {
-   "etat": "images_pretes",
-   "youtube": null,
+   "etat": "publiee",
+   "youtube": "9G6UiZXPWME",
    "ancienne_version_3D": "branche envoi-2, a ne pas envoyer",
    "trace": [
-    "2026-12-29 agent 4 : images_pretes"
-   ],
-   "pause": "ancien texte ; à refaire avec la VERSION LONGUE (Rayen, 29/12 23:46)"
+    "2026-12-29 agent 4 : images_pretes",
+    "2027-01-01 : registre remis a jour a la main (il etait arrete au 29/12), accord permanent de Rayen du 30/12 15:12"
+   ]
   },
   "001-3": {
-   "etat": "images_pretes",
-   "youtube": null,
+   "etat": "publiee",
+   "youtube": "d_gxlD3CKy4",
    "trace": [
-    "2026-12-29 agent 4 : images_pretes"
+    "2026-12-29 agent 4 : images_pretes",
+    "2027-01-01 : registre remis a jour a la main (il etait arrete au 29/12), accord permanent de Rayen du 30/12 15:12"
+   ]
+  },
+  "001-4": {
+   "trace": [
+    "2027-01-01 : registre remis a jour a la main (il etait arrete au 29/12), accord permanent de Rayen du 30/12 15:12"
    ],
-   "pause": "ancien texte ; à refaire avec la VERSION LONGUE (Rayen, 29/12 23:46)"
+   "etat": "publiee",
+   "youtube": "v80PIXTk2KQ"
+  },
+  "101-1": {
+   "trace": [
+    "2027-01-01 : registre remis a jour a la main (il etait arrete au 29/12), accord permanent de Rayen du 30/12 15:12"
+   ],
+   "etat": "publiee",
+   "youtube": "DD2dKBi0yiI"
+  },
+  "101-2": {
+   "trace": [
+    "2027-01-01 : registre remis a jour a la main (il etait arrete au 29/12), accord permanent de Rayen du 30/12 15:12"
+   ],
+   "etat": "publiee",
+   "youtube": "1QpzrhWWtqA",
+   "instagram": "DhnnCGWxRsD"
+  },
+  "101-3": {
+   "trace": [
+    "2027-01-01 : registre remis a jour a la main (il etait arrete au 29/12), accord permanent de Rayen du 30/12 15:12"
+   ],
+   "etat": "privee",
+   "youtube": "dT-PhOPGuQ4",
+   "programmee": true
+  },
+  "102-1": {
+   "trace": [
+    "2027-01-01 : registre remis a jour a la main (il etait arrete au 29/12), accord permanent de Rayen du 30/12 15:12"
+   ],
+   "etat": "privee",
+   "youtube": "4o8IpNx-gKU",
+   "programmee": true
+  },
+  "102-2": {
+   "trace": [
+    "2027-01-01 : registre remis a jour a la main (il etait arrete au 29/12), accord permanent de Rayen du 30/12 15:12"
+   ],
+   "etat": "privee",
+   "youtube": "xmUUCp6Igx4",
+   "programmee": true
+  },
+  "102-3": {
+   "trace": [
+    "2027-01-01 : registre remis a jour a la main (il etait arrete au 29/12), accord permanent de Rayen du 30/12 15:12"
+   ],
+   "etat": "privee",
+   "youtube": "oXN-LGUoguY",
+   "programmee": true
+  },
+  "001-5": {
+   "trace": [
+    "2027-01-01 : registre remis a jour a la main (il etait arrete au 29/12), accord permanent de Rayen du 30/12 15:12"
+   ],
+   "etat": "emballee",
+   "youtube": null
+  },
+  "001-6": {
+   "trace": [
+    "2027-01-01 : registre remis a jour a la main (il etait arrete au 29/12), accord permanent de Rayen du 30/12 15:12"
+   ],
+   "etat": "emballee",
+   "youtube": null
+  },
+  "001-7": {
+   "trace": [
+    "2027-01-01 : registre remis a jour a la main (il etait arrete au 29/12), accord permanent de Rayen du 30/12 15:12"
+   ],
+   "etat": "emballee",
+   "youtube": null
+  },
+  "001-8": {
+   "trace": [
+    "2027-01-01 : registre remis a jour a la main (il etait arrete au 29/12), accord permanent de Rayen du 30/12 15:12"
+   ],
+   "etat": "emballee",
+   "youtube": null
   }
  },
  "dernier_envoi": "2026-12-29",

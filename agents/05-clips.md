@@ -82,3 +82,12 @@ Le mouvement passe avant tout. Pour chaque plan :
 - Les bruitages vont dans `sons_main.json` : le montage réécrit `sons.json`.
 - Pas de clignement collé sur les gros yeux : il se voit.
 - Alterner les caméras (avance, recule, suit) avant le rendu, pas après.
+
+## Mouvement synchronisé (demande de Rayen, 01/01/2027) : obligatoire dès l'histoire suivante
+Mesuré sur 001-7 et 001-8 : la bouche suivait une horloge fixe, sans lien avec la voix (corrélation proche de 0), et chaque plan pliait une seule image.
+1. **Une seule horloge** : `moteur/synchro.py`. La bouche lit la vraie voix ; les pas et les chocs écrivent eux-mêmes leur bruit. Aucun bruitage posé à la main.
+2. **De vraies poses** : par action, 3 dessins au moins (élan, geste, réaction), et 3 bouches (fermée, mi-ouverte, ouverte) pour qui parle en gros plan. Plier l'image sert au poil, au tissu et au souffle, jamais à faire le geste.
+3. **Élan, impact, retour** : 3 à 5 images d'élan, 2 images de geste, puis un petit retour. Pas de balancement régulier en sinus sur un corps.
+4. **Un moment par phrase** : le geste tombe sur le mot fort.
+5. Moins de plans, mieux joués : 12 à 16 plans pour 35 à 45 s.
+6. Les 2 ou 3 plus grands moments passent d'abord par un vrai générateur de clip gratuit (Google Flow, Wan), le moteur fait le reste.

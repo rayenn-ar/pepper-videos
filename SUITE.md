@@ -5,7 +5,7 @@ Lire ensuite : `agents/00-chef.md` (l'agent père), `agents/ORCHESTRE.md` (qui f
 **Plan en attente du « ey » de Rayen : `PLAN.md`.**
 
 ## Règles
-- Deux lignes : histoires en Shorts de 30 s, et vidéos longues 16:9. En anglais.
+- Deux lignes : histoires en Shorts de 30 à 60 s, et vidéos longues 16:9. En anglais.
 - Rien ne devient public sans le « ey » du propriétaire pour cette vidéo précise.
 - Pas de vidéos d'autres chaînes, ni téléchargées ni republiées (`conformite/registre.md`). Mots de passe jamais demandés ni tapés.
 - Les textes des histoires restent dans la feuille Claude privée « Pepper: suivi des 600 Shorts » et dans le dossier `yt_shorts` de son Bureau, jamais dans ce dépôt public.

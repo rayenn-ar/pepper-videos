@@ -24,13 +24,15 @@ Lire une fois : `agents/ORCHESTRE.md`, `METHODE.md`, les fiches 3, 5, 6 et 11, `
 | Quoi | Points | Plein si |
 | --- | --- | --- |
 | Accroche, 0 à 3 s | 20 | ça bouge fort, un danger ou un mystère, compris sans le son |
-| Mouvement | 25 | les personnages agissent ; plans FAIBLES : 1 sur 5 au plus |
-| Caméra et rythme | 15 | tailles et mouvements qui changent, rien de plus de 4,2 s sans raison |
-| Image | 15 | niveau cinéma, Pepper reste Pepper, pas de déformation |
-| Histoire | 15 | l'action dite se voit, la tension monte, la fin accroche |
-| Son | 10 | volume, bruitages au bon moment (à confirmer par l'oreille de Rayen) |
+| Mouvement | 20 | vraies poses différentes (élan, geste, réaction), pas une image pliée ; plans FAIBLES : 1 sur 5 au plus |
+| **Synchronisation** | 15 | la bouche s'ouvre avec la voix et se ferme aux silences ; pas, choc et cloche tombent sur leur bruit (1 image d'écart au plus) ; le geste arrive sur le mot qui le dit |
+| Caméra et rythme | 10 | tailles et mouvements qui changent, rien de plus de 4,2 s sans raison |
+| Image | 15 | niveau cinéma, le personnage reste le même, pas de déformation |
+| Histoire | 12 | l'action dite se voit, la tension monte, la fin accroche |
+| Son | 8 | volume, bruitages au bon moment (à confirmer par l'oreille de Rayen) |
 
-**BON : 75 ou plus, et aucun bloquant.** Bloquants : histoire incompréhensible, Pepper méconnaissable, danger à imiter, règle de la chaîne cassée, moins de 10 sur 25 en mouvement, moins de 10 sur 20 en accroche.
+**BON : 80 ou plus, et aucun bloquant** (Rayen, 01/01/2027). Les parties 5 à 8 de l'histoire 001, jugées avec l'ancienne grille (75), sortent telles quelles ; la nouvelle grille commence à l'histoire suivante.
+Bloquants : histoire incompréhensible, personnage méconnaissable, danger à imiter, règle de la chaîne cassée, moins de 10 sur 20 en mouvement, moins de 9 sur 15 en synchronisation, moins de 10 sur 20 en accroche, ou un **seul** plan changé après l'avis : l'avis ne vaut que pour le fichier jugé.
 
 ## Ce qu'il écrit
 `verdict.json` : note, détail par ligne, « l'enfant part à … s », puis **trois corrections au plus**, classées par points gagnés : seconde, plan, ce qui ne va pas, ce qu'on doit voir à la place (une action filmable), l'agent. Trois, pas quinze : on corrige ce qui compte. Une phrase aussi sur ce qui marche et doit être gardé.
