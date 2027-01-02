@@ -20,12 +20,12 @@
    "qui_lance": "Claude",
    "a_faire_une_fois": "rien",
    "etat": "teste",
-   "rang": 0,
+   "rang": 100,
    "sources": [
     "mesures du 30/12/2026 dans la session"
    ],
    "verifie_le": "2026-12-30",
-   "notes": "Premier choix pour tous les plans. A fait Lighthouse 2 et 3."
+   "notes": "Dernier secours pour les clips depuis la correction de Rayen du 01/01/2027 au soir : un plan où un personnage agit passe d'abord par Wan (Hugging Face, puis Colab). Reste l'outil des décors, des gros plans calmes et des raccords. A fait Lighthouse 2 et 3."
   },
   {
    "id": "google-flow",
@@ -277,7 +277,7 @@
    "qui_lance": "les deux",
    "a_faire_une_fois": "Rien : compte Google de Rayen déjà connecté dans son Chrome.",
    "etat": "teste",
-   "rang": 0,
+   "rang": 2,
    "sources": [
     "https://research.google.com/colaboratory/faq.html",
     "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B",

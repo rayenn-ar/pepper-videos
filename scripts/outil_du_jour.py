@@ -41,7 +41,10 @@ def main(a):
     # un outil validé passe toujours avant un outil seulement essayé ; les autres ne servent pas pour la chaîne
     ordre = {'valide': 0, 'teste': 1}
     # clips_par_jour à 0 : outil d'image ou d'après-clip (agrandir, fluidité), jamais proposé pour faire un clip
+    # un outil d'un groupe a refusé : tout le groupe attend demain, c'est le même quota (outils/PROTOCOLE.md)
+    fermes = {outils[i].get('groupe') for i in jour['panne'] if i in outils} - {None}
     libres = [o for o in outils.values() if o['etat'] in (*ordre, 'a_tester') and o.get('clips_par_jour') != 0 and o['id'] not in jour['panne']
+              and o.get('groupe') not in fermes
               and datetime.date.fromisoformat(JOUR).weekday() not in o.get('jours_sans', [])]   # crédit déjà pris par un autre agent ces jours-là
     sans_droit = [o['id'] for o in libres if not permis(o)]
     if sans_droit:
@@ -71,7 +74,8 @@ def main(a):
             reste -= n
     if reste > 0:
         print(f"Il manque {reste} clip(s). À essayer ensuite :")
-        for o in sorted((o for o in outils.values() if o['etat'] == 'a_tester' and o.get('clips_par_jour') != 0 and permis(o)), key=lambda o: 99 if o.get('rang') is None else o['rang'])[:3]:
+        for o in sorted((o for o in libres if o['etat'] == 'a_tester' and permis(o)
+                         and (o.get('groupe') not in budget or budget[o['groupe']] >= (o.get('cout_clip') or 0))), key=lambda o: 99 if o.get('rang') is None else o['rang'])[:3]:
             print(f"   {o['nom']}  (à préparer : {o.get('a_faire_une_fois') or 'rien'})")
         print(plan_de_secours(pris))
     return 1 if reste > 0 else 0
