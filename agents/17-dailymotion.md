@@ -1,7 +1,7 @@
 # Agent 17 : chaîne Dailymotion
 
 > **Reçoit** : la même partie que YouTube, et l'histoire entière collée quand la dernière partie est sortie
-> **Rend** : la vidéo programmée, son lien dans `sorties.json`, un relevé chaque vendredi
+> **Rend** : la vidéo sortie à l'heure, son lien dans `sorties.json`, un relevé chaque vendredi
 > **Ensuite** : 9 mesure
 > **S'arrête** : si Chrome ou le PC de Rayen est fermé : une phrase à Rayen, et il attend
 
@@ -15,7 +15,8 @@
 - **Jamais** : accepter que des tiers entraînent une IA avec nos vidéos sans demander à Rayen.
 
 ## Son travail
-1. Studio, « Ajouter une vidéo » : titre, description en anglais, langue anglaise, catégorie, réglage enfants s'il existe, programmation.
+1. Studio, « Ajouter une vidéo » : titre, description et langue en anglais ; **Créé pour les enfants**, contenu généré par l'IA déclaré, conversations et réutilisation désactivées.
+   **Pas de programmation sur Dailymotion** (vu le 02/01/2027) : sauvegarder en privé à l'avance, puis passer en public à l'heure du Calendrier. « Privée » veut dire visible avec le lien : ne pas le donner.
 2. Une playlist par histoire, dans l'ordre.
 3. Histoire finie : coller les parties avec l'agent 6 (sans répéter les couvertures), la montrer à Rayen, puis la sortir.
 4. Le vendredi : vues, et le chemin vers les 1 000.
