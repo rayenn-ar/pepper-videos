@@ -140,6 +140,10 @@
    "dailymotion": {
     "etat": "programmee",
     "lien": "https://www.dailymotion.com/video/xcaj71y"
+   },
+   "rumble": {
+    "etat": "programmee",
+    "lien": "https://rumble.com/v7l0wl6-mostly-fur-the-monster-in-the-foghorn-23.html"
    }
   },
   "102-3": {
@@ -150,6 +154,10 @@
    "instagram": {
     "etat": "programmee",
     "lien": null
+   },
+   "dailymotion": {
+    "etat": "programmee",
+    "lien": "https://www.dailymotion.com/video/xcaj8vm"
    }
   }
  }
