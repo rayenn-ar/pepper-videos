@@ -37,3 +37,18 @@ Lus sur GitHub, rien d'installé. Idées réécrites avec nos mots ; ce sont des
 - Un bruit se pose sur son pic, à l'image exacte du contact.
 
 Limite : ces conseils se contredisent parfois avec nos chiffres (un short avec bandes floues a bien tourné chez nous). Nos mesures passent devant.
+
+## Skills YouTube et Instagram lus le 02/01/2027
+Lus sans rien installer ni lancer : `Jakeschincariol/youtube-agent-skill` (11 skills), `Jakeschincariol/instagram-agent-skill` (13, dont 4 lus en entier), et des parties de `AgriciDaniel/claude-youtube` et `social-media-skills/skills`. Licence MIT.
+
+| Idée gardée | Où |
+| --- | --- |
+| Un audit finit par **une** correction, pas vingt | 14, 15, 16, 17 |
+| Comparer une vidéo à la **médiane de sa chaîne**, pas aux vues brutes | 14, 9 |
+| Mots forts dans les 40 premiers caractères ; couverture et titre disent deux choses différentes | 14, 7 |
+| Zone sûre d'Instagram, couverture définitive, grille 3:4 | 15, 6, 7 |
+| Peu de vues = début raté ; des vues sans abonnés = profil | 15 |
+| Dernière phrase qui renvoie à la première, pour la relecture en boucle | 11 (déjà dans sa fiche) |
+| La régularité compte plus que le nombre | 12 (déjà dans le brief) |
+
+Refusé : les notes automatiques d'accroche et de titre (`hookscore.py`, `title.py`), faites pour des vidéos où quelqu'un parle à la caméra ; leur auteur dit lui-même qu'elles séparent mal ses succès de ses échecs. Refusés aussi : réponses aux commentaires et messages privés (chaîne pour enfants), et les chiffres sans source de ces guides. Aucun de ces skills ne parle de Rumble ni de Dailymotion : les fiches 16 et 17 viennent de nos propres recherches.

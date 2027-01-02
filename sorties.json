@@ -1,0 +1,144 @@
+{
+ "plateformes": [
+  "youtube",
+  "instagram",
+  "rumble",
+  "dailymotion"
+ ],
+ "partout": [
+  "102",
+  "201",
+  "202",
+  "203",
+  "204",
+  "205",
+  "206"
+ ],
+ "exceptions": {},
+ "videos": {
+  "001-1": {
+   "youtube": {
+    "etat": "publiee",
+    "lien": "d5jXWgghYFg"
+   },
+   "instagram": {
+    "etat": "publiee",
+    "lien": null
+   }
+  },
+  "001-2": {
+   "youtube": {
+    "etat": "publiee",
+    "lien": "9G6UiZXPWME"
+   },
+   "instagram": {
+    "etat": "publiee",
+    "lien": null
+   }
+  },
+  "001-3": {
+   "youtube": {
+    "etat": "publiee",
+    "lien": "d_gxlD3CKy4"
+   },
+   "instagram": {
+    "etat": "publiee",
+    "lien": null
+   }
+  },
+  "001-4": {
+   "youtube": {
+    "etat": "publiee",
+    "lien": "v80PIXTk2KQ"
+   },
+   "instagram": {
+    "etat": "publiee",
+    "lien": null
+   }
+  },
+  "001-5": {
+   "instagram": {
+    "etat": "publiee",
+    "lien": null
+   }
+  },
+  "001-6": {
+   "instagram": {
+    "etat": "publiee",
+    "lien": null
+   }
+  },
+  "001-7": {
+   "instagram": {
+    "etat": "publiee",
+    "lien": null
+   }
+  },
+  "001-8": {
+   "instagram": {
+    "etat": "publiee",
+    "lien": null
+   }
+  },
+  "101-1": {
+   "youtube": {
+    "etat": "publiee",
+    "lien": "DD2dKBi0yiI"
+   },
+   "instagram": {
+    "etat": "publiee",
+    "lien": null
+   }
+  },
+  "101-2": {
+   "youtube": {
+    "etat": "publiee",
+    "lien": "1QpzrhWWtqA"
+   },
+   "instagram": {
+    "etat": "publiee",
+    "lien": null
+   }
+  },
+  "101-3": {
+   "youtube": {
+    "etat": "publiee",
+    "lien": "dT-PhOPGuQ4"
+   },
+   "instagram": {
+    "etat": "publiee",
+    "lien": null
+   }
+  },
+  "102-1": {
+   "youtube": {
+    "etat": "programmee",
+    "lien": "4o8IpNx-gKU"
+   },
+   "instagram": {
+    "etat": "programmee",
+    "lien": null
+   }
+  },
+  "102-2": {
+   "youtube": {
+    "etat": "programmee",
+    "lien": "xmUUCp6Igx4"
+   },
+   "instagram": {
+    "etat": "programmee",
+    "lien": null
+   }
+  },
+  "102-3": {
+   "youtube": {
+    "etat": "programmee",
+    "lien": "oXN-LGUoguY"
+   },
+   "instagram": {
+    "etat": "programmee",
+    "lien": null
+   }
+  }
+ }
+}

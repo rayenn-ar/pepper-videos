@@ -45,3 +45,6 @@ Court, en tunisien : ce qui est fini aujourd'hui, ce qui attend Rayen (une ou de
 ## Le passeport (Rayen, 30/12/2026)
 Chaque vidéo a un passeport : 12 étapes, un tampon par agent, avec la pièce et son empreinte. `python3 scripts/passeport.py`. Il refuse de sauter une étape, refuse que le fabricant juge, et casse le tampon si la pièce change après. Une vidéo ne s'appelle `PRET - ...` que si `passeport.py DOSSIER pret ID` répond PRET. Données et feuilles : en privé, dans `yt_shorts/0 - Suivi`, jamais ici.
 Les agents 0, 1, 2 et 12 n'ont pas de tampon : ils servent toutes les vidéos à la fois (ordre, outils, idées).
+
+## Après chaque sortie (02/01/2027)
+`python3 scripts/sorties.py` : chaque partie doit être sur toutes les chaînes actives, dans le même ordre. Une ligne « À FAIRE » va au régisseur (8), qui la donne à l'agent de la chaîne (14 à 17). Rumble et Dailymotion demandent le Chrome de Rayen : s'il est fermé, le dire une fois, sans insister.

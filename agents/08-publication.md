@@ -33,8 +33,18 @@ Compte **@peppermysteryhill** (« Pepper's Mystery Hill »), transformé en comp
 ## Le calendrier et les approbations (audit, étape 3, 30/12/2026)
 Feuille privée, onglet `Calendrier` : une ligne par vidéo, date, heure de Tunis, état, case « Ey » par plateforme, case « Publiée ». Le 8 tient l'état et la case « Publiée ». Une case « Ey » cochée est une **demande** : le chef la répète à Rayen avec le titre exact, et rien ne sort sans son « ey » écrit dans la conversation. Une histoire ne commence que quand toutes ses parties sont prêtes.
 
-## Rumble et Dailymotion (ouverts le 02/01/2027)
-Ordre de Rayen (02/01/2027) : sur ces deux chaînes, seulement les histoires **nouvelles**, pas encore sorties sur YouTube ni Instagram. On commence donc à Three Little Pigs ; rien de l'histoire 001 ni de Foghorn n'y va.
-- Rumble : https://rumble.com/c/PepperMysteryHill. Envoi par son Chrome. Licence **non exclusive** (l'exclusive peut réclamer la vidéo sur YouTube). Le compte doit d'abord être vérifié par téléphone, par Rayen.
-- Dailymotion : https://www.dailymotion.com/user/peppermysteryhill. Envoi par son Chrome. Publicité : au moins 1 minute par vidéo et 1 000 vues, selon un blog, à confirmer : y mettre l'histoire entière collée.
-- Facebook et TikTok : en attente, Rayen prépare d'autres comptes.
+## Un agent par chaîne (02/01/2027)
+Ordre de Rayen : « el videos yahebto b nafs l tartib 3la les chaines l kol », et un agent au rôle clair pour chaque chaîne.
+
+| Chaîne | Agent | État |
+| --- | --- | --- |
+| YouTube | `14-youtube.md` | active |
+| Instagram | `15-instagram.md` | active |
+| Rumble | `16-rumble.md` | active, par le Chrome de Rayen |
+| Dailymotion | `17-dailymotion.md` | active, par le Chrome de Rayen |
+| TikTok, Facebook | `18-tiktok-facebook.md` | en sommeil |
+
+**Le 8 devient le régisseur** : il donne la même partie aux 14, 15, 16 et 17, dans le même ordre et au même moment, puis lance `python3 scripts/sorties.py`. Il ne rend la main que quand la partie est sur toutes les chaînes actives. `sorties.py` refuse une partie 2 si la partie 1 n'y est pas.
+- Partout, à partir de **Foghorn (102)**. Les histoires 001 et 101 restent sur YouTube et Instagram seulement : Rayen ne veut que du nouveau sur Rumble et Dailymotion.
+- Une chaîne en panne ne bloque pas les autres : elle rattrape ensuite, dans l'ordre, et le 8 le dit à Rayen.
+- Les heures viennent toujours de l'agent 12. Un agent de chaîne propose, le 12 décide.

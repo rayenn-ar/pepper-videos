@@ -41,3 +41,6 @@ Demandé par Rayen le 30/12/2026 : chaque jour, comprendre **quand** publier, **
 
 ## Le registre des recommandations (audit, étape 3, 30/12/2026)
 Feuille privée, onglet `Recommandations` : constat, preuve, action, priorité, confiance, comment on mesure. Le 9 et le 12 ajoutent une ligne ; seul Rayen remplit « Décision ». Après l'action, le 9 écrit le résultat. Sans chiffre : confiance « Faible ». Jamais effacer une ligne, même refusée.
+
+## Les agents de chaîne (02/01/2027)
+Chaque vendredi, 14, 15, 16 et 17 rendent **un** constat et **une** proposition. Le 12 en choisit un seul à essayer dans la semaine, sur une seule chaîne, et garde le reste pareil. Il reste seul à fixer les heures ; une heure peut changer sur une chaîne, l'ordre des parties jamais.

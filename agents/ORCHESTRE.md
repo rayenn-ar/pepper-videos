@@ -11,7 +11,7 @@ L'**agent père** est le chef d'orchestre (agent 0) : il donne le travail, véri
 2. **Une seule vérité par chose.** Une histoire : son état dans la feuille privée. Une vidéo : son état dans `statut.json`, qui ne change que par `scripts/relais.py`.
 3. **On commence par `python3 scripts/relais.py --agent N`, on finit par `relais.py passer ID ETAT --agent N`.** Le script dit à qui le tour, et refuse si ce n'est pas le bon agent, si la pièce manque, ou si l'avis porte sur une ancienne version.
 
-## Le chef et les 13 rôles
+## Le chef et les rôles
 | N° | Rôle | Reçoit | Sa sortie, à lui seul | Il ne fait jamais |
 | --- | --- | --- | --- | --- |
 | 0 | **Chef d'orchestre** | l'état de tout | `orchestre/`, un message à Rayen | fabriquer, juger |
@@ -25,7 +25,12 @@ L'**agent père** est le chef d'orchestre (agent 0) : il donne le travail, véri
 | 5 | Clips | `refs/ID/plan.json` | `clips/ID/` et `clips.json`, `outils/usage.json` | choisir l'outil à la main |
 | 6 | Voix, son et montage | `clips/ID/clips.json`, le texte | `scenes/`, `sons/` | juger le résultat |
 | 7 | Emballage | une vidéo `jugee_bonne` | `emballage/ID.json` et la vignette | publier |
-| 8 | Publication | une vidéo `emballee` | YouTube en privé, puis public après le « ey » | rendre public sans le « ey » de Rayen |
+| 8 | Publication, **régisseur des chaînes** | une vidéo `emballee` | la même partie donnée aux 14 à 17, `sorties.json` complet | laisser une chaîne en retard sans le dire |
+| 14 | Chaîne YouTube | la partie et sa date | la vidéo sur YouTube, son relevé | changer l'ordre ou l'heure |
+| 15 | Compte Instagram | la partie et sa date | le reel, son relevé | supprimer une publication |
+| 16 | Chaîne Rumble | la partie et sa date, le Chrome de Rayen | la vidéo sur Rumble, son relevé | donner l'exclusivité |
+| 17 | Chaîne Dailymotion | la partie et sa date, puis l'histoire entière | la vidéo sur Dailymotion, son relevé | publier une version non vue par Rayen |
+| 18, 19 | TikTok, Facebook | rien pour l'instant | rien | se réveiller sans Rayen |
 | 12 | Marketing et croissance | `Chiffres`, `Veille`, `qualite/lecons.md`, le marché | `croissance/` : le brief, l'étude du jour | écrire une règle (c'est le 3), publier |
 | 9 | Performance | Windsor | feuille, onglet `Chiffres` | en tirer une règle (c'est le 3) |
 
