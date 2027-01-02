@@ -1,5 +1,5 @@
 {
- "mis_a_jour": "2027-01-01",
+ "mis_a_jour": "2027-01-02",
  "outils": [
   {
    "id": "moteur-3d",
@@ -77,10 +77,11 @@
    "rang": 9,
    "sources": [
     "vidiq_generation_models_list, 29/12/2026",
-    "https://vidiq.com/terms/"
+    "https://vidiq.com/terms/",
+    "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/VIDEO_PROMPT_WRITING_GUIDE_base_en.md"
    ],
    "verifie_le": "2026-12-29",
-   "notes": "C'est l'outil du pilote validé par Rayen. Claude le lance et récupère le fichier seul : à garder pour réparer le clip raté du jour.",
+   "notes": "C'est l'outil du pilote validé par Rayen. Claude le lance et récupère le fichier seul : à garder pour réparer le clip raté du jour. TEXTE (guide officiel MiniMax H3 lu le 02/01/2027) : image de départ : ce qu'on voit, début du geste, suite, résultat ou réaction. Début + fin : un seul plan, décrire seulement le chemin entre les deux. Caméra = type + ampleur + vitesse, dans une phrase : « The camera pushes in with small amplitude at slow speed toward… », ou « The camera holds a static shot ». Le guide est écrit pour le modèle ; non confirmé que vidIQ transmette notre texte sans le changer.",
    "jours_sans": [
     0,
     2,
@@ -90,8 +91,8 @@
   {
    "id": "wan22-rapide-hf",
    "nom": "Wan 2.2 14B Fast sur Hugging Face",
-   "modele": "Wan2.2-I2V-A14B (poids officiels) + LoRA lightx2v 4 à 8 pas",
-   "licence_modele": "Apache 2.0. Pas de limite de pays ni de revenu ; les auteurs ne réclament aucun droit sur les vidéos. LoRA lightx2v (Wan2.2-Lightning) : Apache 2.0.",
+   "modele": "Wan2.2-I2V-A14B (poids officiels) + LoRA rapide lightx2v de Wan 2.1 I2V 480p, rang 128, copie Kijai/WanVideo_comfy (code du Space lu le 02/01/2027)",
+   "licence_modele": "Wan 2.2 : Apache 2.0, pas de limite de pays ni de revenu, aucun droit réclamé sur les vidéos. LoRA : la version d'origine de lightx2v (Wan 2.1) est en Apache 2.0 ; la copie de Kijai utilisée par le Space n'affiche pas de licence (à voir par l'agent 10).",
    "commercial": "oui",
    "endroit": "https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster",
    "conditions_endroit": "Conditions Hugging Face (version lue : 15/09/2022) : elles ne parlent ni de l'usage commercial des vidéos, ni des robots, ni des comptes multiples. Usage par un agent prévu : chaque Space publie une page agents.md pour l'appeler avec une clé. Tunisie : accès confirmé le 29/12/2026 depuis le Chrome de Rayen.",
@@ -114,10 +115,14 @@
     "https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B",
     "https://huggingface.co/docs/hub/spaces-zerogpu",
     "https://huggingface.co/terms-of-service",
-    "https://huggingface.co/lightx2v/Wan2.2-Lightning"
+    "https://huggingface.co/lightx2v/Wan2.2-Lightning",
+    "https://www.alibabacloud.com/help/en/model-studio/text-to-video-prompt",
+    "https://huggingface.co/docs/diffusers/main/en/api/pipelines/wan",
+    "https://huggingface.co/lightx2v/Wan2.1-I2V-14B-480P-StepDistill-CfgDistill-Lightx2v",
+    "https://huggingface.co/Kijai/WanVideo_comfy"
    ],
-   "verifie_le": "2026-12-29",
-   "notes": "29/12/2026, 15:10 à 15:25 : 5 clips avec le compte, 4 gardés. Pepper reste le même, oreille pliée comprise : meilleur que Flow là-dessus. Comment faire : page huggingface.co (pas hf.space), copier l'image dans le presse-papiers depuis la page, cliquer l'icône « coller », régler la durée avec le curseur, télécharger tout de suite. Le connecteur Hugging Face de Claude lit le site mais refuse de lancer un Space (« gradio=none »). 29/12/2026 : compte créé, 5 minutes de carte par jour, donc 4 clips de 5 s à 6 pas (calcul, pas encore mesuré avec le compte). Dans la page huggingface.co, l'application est dans un cadre où Claude ne peut pas déposer l'image ; l'adresse directe hf.space accepte l'image mais ne semble pas compter sur le compte (non confirmé). Le connecteur Hugging Face doit régler les deux. Quota mesuré le 29/12/2026 sans compte : il restait 28 s après 2 clips de 3,5 s, et plus rien avant 24 h. Sans compte, compter 2 clips par jour. Essayé le 29/12/2026 depuis le Chrome de Rayen, SANS compte : 2 clips de 3,5 s à 6 pas, environ 50 s d'attente chacun, 480x832. Essai 1 (B_debut, lumière, patte, surprise) : bon, visage et oreille pliée gardés. Essai 2 (E_debut, écharpe) : un voile gris couvre les yeux pendant environ 0,6 s. Leçon : éviter « il baisse les yeux » et « il cligne » en gros plan ; un geste simple et une expression marchent mieux. Vu en ligne (Running on Zero) le 29/12/2026 ; interface pas encore affichée à ce moment. Code lu dans une copie du 25/12. Estimation : 4 clips de 5 s à 6 pas (réglage par défaut), 5 à 4 pas ; en clips de 4 s, 5 à 6 pas ou 7 à 4 pas. Un Short de 30 s découpé en 7 plans de 4 s tient donc tout juste en un jour, sans essai raté. Qualité sur Pepper : pas encore testée. L'image 1080x1920 est très légèrement rognée en haut et en bas. Appel sans clé : la page agents.md dit qu'il échoue. En local, Wan 14B demande au moins 80 Go de mémoire de carte en version complète.",
+   "verifie_le": "2027-01-02",
+   "notes": "ÉCRIRE LE TEXTE ET RÉGLER (02/01/2027, code du Space et guides officiels lus, rien essayé ce jour) : 1) « Negative Prompt » n'a aucun effet : le Space règle « Guidance Scale » à 1, et la documentation Diffusers n'active les interdits qu'au-dessus de 1. Dire tout de façon positive dans le texte. Ne pas monter ce réglage : la réservation de carte du Space n'en tient pas compte. 2) « Randomize seed » est coché au départ et le numéro utilisé s'affiche dans « Seed » après le clip : le noter. Pour corriger un clip presque bon, décocher, garder ce numéro, changer une seule chose du texte (effet sur Pepper en attente d'essai). 3) Formule du guide officiel Wan, image vers vidéo : mouvement + caméra ; l'image donne déjà le personnage, le décor et le style. Dire l'ampleur et la vitesse du geste. Caméra qui ne bouge pas : « fixed camera ». Caméra qui tourne autour : moins de 45 degrés, sinon l'espace se déforme. 4) Image de départ en 720x1248 : aucune coupe. En 1080x1920, le Space enlève 24 px en haut et 24 px en bas. 5) 4,5 s et 4,6 s donnent le même fichier (73 images, 4,56 s, mesuré sur nos clips du 29/12/2026). 6) En attente d'essai : même image, même texte, même numéro à 4 pas et à 6 pas. Les auteurs de la LoRA l'ont faite pour 4 pas ; carte réservée pour 4,6 s : 46 s au lieu de 64 s (calcul). AVANT : 29/12/2026, 15:10 à 15:25 : 5 clips avec le compte, 4 gardés. Pepper reste le même, oreille pliée comprise : meilleur que Flow là-dessus. Comment faire : page huggingface.co (pas hf.space), copier l'image dans le presse-papiers depuis la page, cliquer l'icône « coller », régler la durée avec le curseur, télécharger tout de suite. Le connecteur Hugging Face de Claude lit le site mais refuse de lancer un Space (« gradio=none »). 29/12/2026 : compte créé, 5 minutes de carte par jour, donc 4 clips de 5 s à 6 pas (calcul, pas encore mesuré avec le compte). Dans la page huggingface.co, l'application est dans un cadre où Claude ne peut pas déposer l'image ; l'adresse directe hf.space accepte l'image mais ne semble pas compter sur le compte (non confirmé). Le connecteur Hugging Face doit régler les deux. Quota mesuré le 29/12/2026 sans compte : il restait 28 s après 2 clips de 3,5 s, et plus rien avant 24 h. Sans compte, compter 2 clips par jour. Essayé le 29/12/2026 depuis le Chrome de Rayen, SANS compte : 2 clips de 3,5 s à 6 pas, environ 50 s d'attente chacun, 480x832. Essai 1 (B_debut, lumière, patte, surprise) : bon, visage et oreille pliée gardés. Essai 2 (E_debut, écharpe) : un voile gris couvre les yeux pendant environ 0,6 s. Leçon : éviter « il baisse les yeux » et « il cligne » en gros plan ; un geste simple et une expression marchent mieux. Vu en ligne (Running on Zero) le 29/12/2026 ; interface pas encore affichée à ce moment. Code lu dans une copie du 25/12. Estimation : 4 clips de 5 s à 6 pas (réglage par défaut), 5 à 4 pas ; en clips de 4 s, 5 à 6 pas ou 7 à 4 pas. Un Short de 30 s découpé en 7 plans de 4 s tient donc tout juste en un jour, sans essai raté. Qualité sur Pepper : pas encore testée. L'image 1080x1920 est très légèrement rognée en haut et en bas. Appel sans clé : la page agents.md dit qu'il échoue. En local, Wan 14B demande au moins 80 Go de mémoire de carte en version complète.",
    "groupe": "hf-zerogpu",
    "cout_clip": 60
   },
@@ -179,10 +184,13 @@
     "https://huggingface.co/spaces/multimodalart/wan-2-2-first-last-frame/blob/main/app.py",
     "https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B",
     "https://huggingface.co/docs/hub/spaces-zerogpu",
-    "https://huggingface.co/terms-of-service"
+    "https://huggingface.co/terms-of-service",
+    "https://huggingface.co/spaces/multimodalart/wan-2-2-first-last-frame/blob/main/optimization.py",
+    "https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B-Diffusers",
+    "https://huggingface.co/docs/diffusers/main/en/api/pipelines/wan"
    ],
-   "verifie_le": "2026-12-29",
-   "notes": "Vu « Running on Zero » dans la liste des Spaces le 29/12/2026 ; page non ouverte. Code lu dans une copie du 02/12. La dernière image est OBLIGATOIRE : à réserver aux plans qui en ont une (D et F de 001-1). Ne pas utiliser son onglet qui fabrique la dernière image avec un autre modèle.",
+   "verifie_le": "2027-01-02",
+   "notes": "02/01/2027, Space en ligne, code lu : il annonce une LoRA 8 pas, mais app.py ne la charge pas (elle n'est que dans optimization.py, qu'il n'appelle plus). Il ferait donc 8 pas sans guidage avec le modèle complet, prévu par Wan pour 40 pas et un guidage de 3,5 : risque d'image molle, non confirmé, à juger sur UN clip. Pour début + fin, préférer notre carnet Colab, qui charge la bonne LoRA. Réservation fixe de 120 s, même pour 2 s : inutile de le lancer s'il reste moins de 120 s. Durée au départ 2,1 s : la régler. Interdits sans effet (guidage à 1). Texte : le chemin entre les deux images, pas deux descriptions. AVANT : Vu « Running on Zero » dans la liste des Spaces le 29/12/2026 ; page non ouverte. Code lu dans une copie du 02/12. La dernière image est OBLIGATOIRE : à réserver aux plans qui en ont une (D et F de 001-1). Ne pas utiliser son onglet qui fabrique la dernière image avec un autre modèle.",
    "groupe": "hf-zerogpu",
    "cout_clip": 120
   },
@@ -469,10 +477,11 @@
     "https://developers.cloudflare.com/workers-ai/platform/pricing/",
     "https://developers.cloudflare.com/workers-ai/models/flux-2-klein-4b/",
     "https://developers.cloudflare.com/workers-ai/platform/data-usage/",
-    "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
+    "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B",
+    "https://docs.bfl.ai/guides/prompting_guide_flux2_klein"
    ],
    "verifie_le": "2026-12-30",
-   "notes": "Essayé le 30/12/2026 : 107 images en 768x1344 dans la journée avant la fin du quota, 5 à 10 s chacune, références sous 512x512. Trois personnages ensemble : corps mélangés, refaire une fois sur deux. Intérêt : faire les images ici et garder la carte Colab pour les clips. Gain modeste : les 57 images du 30/12/2026, à 20-25 s l'une, représentent environ 20 min de carte, soit 3 clips de 3 s. Ne remplace pas Colab pour le mouvement : aucun modèle vidéo sur la page des prix. clips_par_jour = 0 exprès, pour que outil_du_jour.py ne le propose jamais pour un clip. POUR L'AGENT 10 : 1) conditions Black Forest Labs : usage commercial des images, s'appliquent-elles chez Cloudflare, contenu pour enfants, mention IA ; 2) contrat Cloudflare : usage commercial sur l'offre gratuite, âge, pays. NON CONFIRMÉ aussi : carte bancaire à l'inscription, accès depuis la Tunisie et depuis la machine de Claude. Des messages du forum Cloudflare parlent de quota refusé alors que le compteur affiche 0 (titres vus, pas lus)."
+   "notes": "Essayé le 30/12/2026 : 107 images en 768x1344 dans la journée avant la fin du quota, 5 à 10 s chacune, références sous 512x512. Trois personnages ensemble : corps mélangés, refaire une fois sur deux. Intérêt : faire les images ici et garder la carte Colab pour les clips. Gain modeste : les 57 images du 30/12/2026, à 20-25 s l'une, représentent environ 20 min de carte, soit 3 clips de 3 s. Ne remplace pas Colab pour le mouvement : aucun modèle vidéo sur la page des prix. clips_par_jour = 0 exprès, pour que outil_du_jour.py ne le propose jamais pour un clip. POUR L'AGENT 10 : 1) conditions Black Forest Labs : usage commercial des images, s'appliquent-elles chez Cloudflare, contenu pour enfants, mention IA ; 2) contrat Cloudflare : usage commercial sur l'offre gratuite, âge, pays. NON CONFIRMÉ aussi : carte bancaire à l'inscription, accès depuis la Tunisie et depuis la machine de Claude. Des messages du forum Cloudflare parlent de quota refusé alors que le compteur affiche 0 (titres vus, pas lus). TEXTE (guide officiel FLUX.2 klein lu le 02/01/2027, vaut aussi pour le carnet Colab) : les premiers mots pèsent le plus, donc sujet et geste d'abord, puis décor, détails, lumière, ambiance. Lumière : source, direction, qualité, couleur. Retouche : dire le changement et l'état voulu, pas « make it better ». Plusieurs références : donner le rôle de chacune (« image 1 », « image 2 »), à essayer contre les corps mélangés."
   },
   {
    "id": "sagemaker-studio-lab",

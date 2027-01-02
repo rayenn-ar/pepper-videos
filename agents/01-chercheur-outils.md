@@ -80,3 +80,4 @@ Une ligne par jour dans `outils/journal.md`, la plus récente en haut : date, ce
 - 29/12/2026 : un message d'erreur de quota est une mesure (« 150s requested vs. 28s left »). Le noter dans la fiche à la place de l'estimation.
 - 29/12/2026 : un quota noté dans une fiche ne sert à rien si personne n'appelle `--note` et `--panne` pendant la fabrication. Le classement se vérifie à l'usage, pas à la lecture.
 - 29/12/2026 : l'oreille pliée de Pepper est un indice de l'histoire. Tout outil doit être jugé d'abord là-dessus : reste-t-elle pliée jusqu'à la fin du clip ?
+- 02/01/2027 : lire le code d'un Space (`app.py`, par le connecteur Hugging Face), pas seulement sa page : les réglages cachés, les cases sans effet et le vrai modèle chargé n'y sont écrits que là.
