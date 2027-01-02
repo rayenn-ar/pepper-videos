@@ -32,3 +32,9 @@ Compte **@peppermysteryhill** (« Pepper's Mystery Hill »), transformé en comp
 
 ## Le calendrier et les approbations (audit, étape 3, 30/12/2026)
 Feuille privée, onglet `Calendrier` : une ligne par vidéo, date, heure de Tunis, état, case « Ey » par plateforme, case « Publiée ». Le 8 tient l'état et la case « Publiée ». Une case « Ey » cochée est une **demande** : le chef la répète à Rayen avec le titre exact, et rien ne sort sans son « ey » écrit dans la conversation. Une histoire ne commence que quand toutes ses parties sont prêtes.
+
+## Rumble et Dailymotion (ouverts le 02/01/2027)
+Ordre de Rayen (02/01/2027) : sur ces deux chaînes, seulement les histoires **nouvelles**, pas encore sorties sur YouTube ni Instagram. On commence donc à Three Little Pigs ; rien de l'histoire 001 ni de Foghorn n'y va.
+- Rumble : https://rumble.com/c/PepperMysteryHill. Envoi par son Chrome. Licence **non exclusive** (l'exclusive peut réclamer la vidéo sur YouTube). Le compte doit d'abord être vérifié par téléphone, par Rayen.
+- Dailymotion : https://www.dailymotion.com/user/peppermysteryhill. Envoi par son Chrome. Publicité : au moins 1 minute par vidéo et 1 000 vues, selon un blog, à confirmer : y mettre l'histoire entière collée.
+- Facebook et TikTok : en attente, Rayen prépare d'autres comptes.
