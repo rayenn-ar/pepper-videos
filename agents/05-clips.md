@@ -12,7 +12,7 @@
 Déclencheur : Rayen ouvre Chrome et dit « clips ». Commencer par `python3 scripts/relais.py --agent 5` ; prendre les images et les prompts de `refs/ID/plan.json`, sans les réécrire. Regarder chaque clip en planche, noter dans `clips.json` le fichier et les secondes à garder (modèle : `clips/001-1/clips.json`), puis `relais.py passer ID clips_prets --agent 5`. Un plan impossible à animer revient au 4 : `passer ID a_faire --agent 5`, avec la raison dans `clips.json`.
 
 - Short : 5 à 6 clips, et un essai raté en plus à prévoir. Vidéo longue : seulement les plans marqués CLIP dans `plan.txt` (2 par chapitre), le reste est une image avec un lent travelling.
-- **Libre et gratuit d'abord** : le moteur 3D, puis la liste « Quel outil » plus bas. Carnet Colab : `colab/LISEZMOI.md`.
+- **Libre et gratuit d'abord** : suivre l'ordre que donne `python3 scripts/outil_du_jour.py N` (section « Quel outil » plus bas). Carnet Colab : `colab/LISEZMOI.md`.
 - **Il travaille avec Rayen** : Colab, Google Flow et Hugging Face passent par son Chrome (le connecteur Hugging Face de Claude ne lance pas de clip). Pour tous les plans de Pepper, Wan d'abord : il garde l'oreille pliée, Flow la redresse. Après 10:00, quand les crédits Flow reviennent ; éviter 15:00 à 18:00.
 - Télécharger chaque clip **dès qu'il est prêt** : un onglet rechargé perd le clip.
 - Avant de le ranger, le mettre à côté de son image de départ : même poil, même couleur, même oreille pliée, même décor. Sinon le refaire, une fois ; après deux échecs, garder l'image du moteur.
@@ -32,14 +32,16 @@ Il en manque un : refaire le plan une fois, puis passer à l'outil suivant. L'ag
 ## Quel outil, et quoi faire quand les crédits sont finis
 Descendre la liste ; dès qu'un outil est épuisé ou en panne, le noter dans `outils/usage.json` et prendre le suivant **sans attendre Rayen**. La fabrication ne s'arrête jamais : le moteur 3D n'a pas de quota.
 
+Ordre corrigé le 02/01/2027 d'après la règle de Rayen du 01/01 au soir (plus bas) et les droits du registre. Le script fait foi.
+
 | Rang | Outil | Sert à | Par jour | Qui clique |
 | --- | --- | --- | --- | --- |
-| 1 | Moteur 3D maison (`moteur/`) | Tous les plans d'une histoire | Sans limite | Claude |
-| 2 | Google Flow | Les 1 à 5 grands moments | 50 crédits | Rayen : Claude prépare l'image et le texte |
-| 3 | Colab, Wan 2.2 | Mouvement souple, image de début et de fin | Environ 6 clips | Rayen lance le carnet |
-| 4 | Wan 2.2 sur Hugging Face | Pareil, si Colab refuse | 5 clips | Rayen |
-| 5 | MiniMax H3 par vidIQ | Réparer un plan raté | 1 clip | Claude |
-| 6 | Dreamina, Krea, PixVerse | Essais, jamais publiés tant que les droits ne sont pas confirmés | 1 à 2 clips | Rayen |
+| 1 | Wan 2.2 sur Hugging Face | Chaque plan où un personnage agit | 5 clips | Le Chrome de Rayen |
+| 2 | Colab, Wan 2.2 | Pareil, et image de début + fin | Environ 6 clips | Le Chrome de Rayen |
+| 3 | MiniMax H3 par vidIQ | Réparer un plan raté | 1 clip | Claude |
+| 4 | Moteur maison (`moteur/`) | Décors, gros plans calmes, raccords, dernier secours | Sans limite | Claude |
+
+Écartés tant que `--droit` dit NON : Google Flow, Dreamina, Krea, PixVerse. Sans le Chrome de Rayen, les rangs 1 et 2 attendent son mot « clips ».
 
 - Les crédits qui expirent le soir même passent d'abord, sur un plan qui a déjà son image et son texte.
 - Jamais d'achat, jamais de crédit payant, jamais un deuxième compte pour avoir plus de quota.

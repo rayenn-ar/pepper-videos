@@ -76,3 +76,14 @@ Texte accepté par l'agent 3 le 29/12/2026, 5 min 20 ; `a_faire`, au tour de l'a
 - Histoires : rien « À revoir », rien « À juger » dans la feuille. Une autre session réécrit les 100 histoires (012 à 016 le 02/01) et tient la fabrication, 102 et 001-5 : ne pas le refaire ici.
 - 001-5 : cette autre session doit la programmer le 02/01 à 9:10 pour le 05/01 ; la feuille n'a pas de « ey » pour elle. Demandé à Rayen.
 - Aucun envoi en privé, pas de zip : aucune histoire ni idée nouvelle.
+
+## Passage du chef, 02/01/2027, 10:12
+- **À vérifier avant le 05/01 à 17:00** : Windsor ne voit aucune vidéo YouTube pour 001-5 à 001-8, et le registre n'a pas leur identifiant, alors que 102-1 à 102-3 (programmées) se voient en privé. Sans doute pas encore envoyées. La session principale tient ces envois : à elle de vérifier dans YouTube Studio, sans envoyer deux fois. Les cases « ey » YouTube de ces quatre lignes sont vides dans le Calendrier.
+- **Hors Calendrier, toujours sans réponse de Rayen** : YouTube MQu_ewM6wQY (1 279 vues), Instagram DhlWhh5MagM, et un nouveau, Instagram DhqQAarMBao, sorti le 01/01 à 17:42. Ne rien y changer.
+- 12 : 50 petites chaînes d'histoires. Après 6 mois, publier plus n'aide pas : garder 4 parties par semaine. Textes pas encore écrits : chaque partie règle une petite chose avant la question suivante. Playlist « Start Here » à préparer. Une piste, petits nombres.
+- 9 : 38 vues YouTube (7 Shorts), 1 473 Instagram (11 reels), sans les vidéos hors Calendrier.
+- 3 : aucune leçon confirmée. Depuis le 31/12, plus de gens partent avant 3 secondes sur Instagram (57 % contre 42 %), cause inconnue. Les trois 102 (02 au 04/01) aideront à trier. Test possible, décision de Rayen : pas de « PART n / N » dans les 3 premières secondes ; jamais en même temps que le test de la première image.
+- 2 : un Short complet rangé dans `Veille`, sans recette (pas regardé). Le regarder dans le Chrome de Rayen au prochain « clips ».
+- 1 : `outil_du_jour.py` suit maintenant la règle du 01/01 au soir : Wan Hugging Face, puis Colab, puis H3, le moteur en dernier. Fiche 5 mise d'accord. Licence d'une LoRA recopiée (Space rapide) : à lire par l'agent 10, jeudi.
+- 11 : rien écrit. Aucune recette, rien « À revoir », et les textes sont prêts jusqu'à fin janvier.
+- Vidéos : rien à faire sans le Chrome de Rayen. Aucun envoi en privé. Zip : dossier `4` seulement.
