@@ -30,7 +30,8 @@ L'**agent père** est le chef d'orchestre (agent 0) : il donne le travail, véri
 | 15 | Compte Instagram | la partie et sa date | le reel, son relevé | supprimer une publication |
 | 16 | Chaîne Rumble | la partie et sa date, le Chrome de Rayen | la vidéo sur Rumble, son relevé | donner l'exclusivité |
 | 17 | Chaîne Dailymotion | la partie et sa date, puis l'histoire entière | la vidéo sur Dailymotion, son relevé | publier une version non vue par Rayen |
-| 18, 19 | TikTok, Facebook | rien pour l'instant | rien | se réveiller sans Rayen |
+| 18 | TikTok, en sommeil | rien | rien | se réveiller sans Rayen |
+| 19 | Facebook, en sommeil | rien | rien | se réveiller sans Rayen |
 | 12 | Marketing et croissance | `Chiffres`, `Veille`, `qualite/lecons.md`, le marché | `croissance/` : le brief, l'étude du jour | écrire une règle (c'est le 3), publier |
 | 9 | Performance | Windsor | feuille, onglet `Chiffres` | en tirer une règle (c'est le 3) |
 
@@ -46,7 +47,7 @@ L'**agent père** est le chef d'orchestre (agent 0) : il donne le travail, véri
 | `a_juger` | 13 Arbitre | une ligne dans `qualite/avis.json` avec la version | l'avis porte sur cette version, sans BLOQUANT |
 | `a_revoir` | 6 ; il rend au 5 un clip fautif, au 4 une image de départ fautive | la correction | l'avis dit quoi corriger ; retour à `a_juger` |
 | `jugee_bonne` | 7 Emballage | `emballage/ID.json` | titre, numéro de partie, description |
-| `emballee` | 8 Publication | la vidéo sur YouTube, en privé | la partie d'avant est partie, une par jour |
+| `emballee` | 8 Publication, qui la donne aux 14 à 17 | la vidéo programmée sur chaque chaîne active | la partie d'avant est partie, une par jour |
 | `privee` | **Rayen regarde, écoute, dit « ey »**, puis 8 | public | le « ey » est noté pour cette vidéo |
 | `publiee` | 9, puis 3 | `Chiffres`, puis une leçon pour 11 et 2 | |
 
@@ -59,7 +60,7 @@ Le **chef d'orchestre** (agent 0, `agents/00-chef.md`) lance les agents l'un apr
 
 - Un seul départ par jour : la tâche « Pepper : chef d'orchestre », à 10:12. À 10:00 les crédits de Google Flow reviennent.
 - Ou quand Rayen dit « ebda » : le chef repart de là où l'orchestre s'est arrêté.
-- Quand Rayen dit « clips » : le 5 avec son Chrome, et le chef enchaîne aussitôt 6, 3 et 7.
+- Quand Rayen dit « clips » : le 5 avec son Chrome, et le chef enchaîne aussitôt 6, 13 et 7.
 
 ## Ce que Rayen fait, et rien d'autre
 1. Ouvrir Chrome et dire « clips » : 15 minutes par jour.
@@ -70,7 +71,7 @@ Le **chef d'orchestre** (agent 0, `agents/00-chef.md`) lance les agents l'un apr
 Garder deux Shorts d'avance avec leurs images prêtes, pas plus. Si Rayen n'a pas ouvert Chrome, le chef ne fabrique pas de clip à sa place : il lui rappelle ce qui attend. Jours 1 à 6 : les parties d'une histoire. Jour 7 : une vidéo longue si elle est prête, sinon la partie suivante.
 
 ## Règles pour tous
-- Rien ne devient public sans le « ey » de Rayen pour cette vidéo précise.
+- Rien ne devient public sans l'accord de Rayen. Depuis le 30/12/2026, 15:12, il l'a donné d'avance pour chaque vidéo **finie et acceptée par l'Arbitre (80/100)**, sur YouTube et Instagram ; le 02/01/2027, sur toutes les chaînes. Il peut dire non à tout moment. Une vidéo avec la nouvelle animation (à partir de 201) lui est montrée d'abord.
 - On ne télécharge, ne découpe et ne republie jamais la vidéo d'une autre chaîne, même avec un site ou un lien. On l'étudie, on note, on écrit la nôtre. Raisons et sources : `conformite/registre.md`.
 - Dépôt public : aucun mot de passe, aucune clé, aucun texte ni titre d'histoire à venir. Une histoire se nomme par son identifiant.
 - Un fait non vérifié est écrit « non confirmé ».

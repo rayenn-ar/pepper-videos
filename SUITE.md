@@ -6,7 +6,7 @@ Lire ensuite : `agents/00-chef.md` (l'agent père), `agents/ORCHESTRE.md` (qui f
 
 ## Règles
 - Deux lignes : histoires en Shorts de 30 à 60 s, et vidéos longues 16:9. En anglais.
-- Rien ne devient public sans le « ey » du propriétaire pour cette vidéo précise.
+- Rien ne devient public sans l'accord du propriétaire (voir « Accords de Rayen »).
 - Pas de vidéos d'autres chaînes, ni téléchargées ni republiées (`conformite/registre.md`). Mots de passe jamais demandés ni tapés.
 - Les textes des histoires restent dans la feuille Claude privée « Pepper: suivi des 600 Shorts » et dans le dossier `yt_shorts` de son Bureau, jamais dans ce dépôt public.
 
@@ -23,10 +23,11 @@ Lire ensuite : `agents/00-chef.md` (l'agent père), `agents/ORCHESTRE.md` (qui f
 
 ## Accords de Rayen
 Le chef ne fait rien de cette liste sans « oui » écrit ici, avec la date et ses mots.
+- **Chaque vidéo finie et acceptée** sort sur YouTube et Instagram : oui, le 30/12/2026 à 15:12. Sur **toutes les chaînes**, dans le même ordre : oui, le 02/01/2027. Cela remplace le « ey » par vidéo, sauf à partir de 201, où il regarde d'abord.
+- Rumble, licence non exclusive et conditions du 01/09/2026, pour 102-1 à 102-3 : oui, « ayh », le 02/01/2027 à 11:47.
 - Envoyer une vidéo jugée bonne sur YouTube **en privé** : oui, « ey », le 29/12/2026.
 - Allumer « Pepper : chef d'orchestre » tous les jours à 10:12 et éteindre les quatre anciennes tâches : oui, « ey », le 29/12/2026. Fait le jour même ; premier passage le 30/12/2026.
 - Lancer les clips dans son Chrome (Colab) sans qu'il dise « clips » : oui, le 29/12/2026 à 22:53.
-- Rendre une vidéo publique : jamais en général, seulement un « ey » par vidéo (`relais.py ey`).
 
 ## Vidéo longue L-001
 Texte accepté par l'agent 3 le 29/12/2026, 5 min 20 ; `a_faire`, au tour de l'agent 4. Un chapitre monté en essai, avec les images du moteur. Fabrication dans `yt_shorts/1 - Histoires longues`.

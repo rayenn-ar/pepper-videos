@@ -13,8 +13,9 @@
 Ajouter à la fin de l'onglet `Chiffres par jour` de la feuille privée une ligne par vidéo publique et par plateforme. **Ne jamais modifier ni effacer une ligne d'avant** : c'est l'historique que Windsor (30 jours) ne garde pas.
 1. YouTube, Windsor, `date_preset` `last_30d` : `video`, `published_at`, `privacy_status`, `video_view_count`, `video_like_count` ; puis `subscriber_count` et `average_view_percentage`.
 2. Instagram : pareil, seulement quand `get_connectors` montre `instagram`.
-3. Une seule ligne par vidéo et par jour. Un chiffre absent reste vide avec « pas de donnée » dans la note, jamais 0.
-4. Une vidéo publique sans « ey » dans `statut.json`, ou deux fois le même titre : le dire au chef. Ne rien changer sur YouTube.
+3. Rumble et Dailymotion : les vues que 16 et 17 ont notées le vendredi (pas d'outil pour les lire chaque jour).
+4. Une seule ligne par vidéo, par plateforme et par jour. Un chiffre absent reste vide avec « pas de donnée » dans la note, jamais 0.
+5. Une vidéo publique sans « ey » dans `statut.json`, ou deux fois le même titre : le dire au chef. Ne rien changer sur YouTube.
 
 ## Le vendredi
 1. `python3 scripts/relais.py --agent 9` donne les vidéos `publiee`. Aucune : le dire en une phrase et s'arrêter.

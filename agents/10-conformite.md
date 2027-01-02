@@ -18,3 +18,6 @@ Le jeudi, appelé par le chef à la place de l'agent 1. Et avant le premier envo
 4. **Voix, musique, police** : licence notée une fois, relue si on change.
 
 Une page officielle, jamais un blog. 10 appels web au plus. Ce qui n'est pas prouvé reste « non confirmé ». Il n'est pas avocat : un doute sérieux se dit à Rayen.
+
+## À vérifier au prochain passage (02/01/2027)
+Règles de Rumble et de Dailymotion sur les vidéos pour enfants et les vidéos faites avec une IA. Rien de contraire trouvé jusqu'ici, mais leurs pages officielles n'ont pas été lues en entier.

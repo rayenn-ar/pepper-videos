@@ -4,7 +4,7 @@
 
 > **Reçoit** : `clips/ID/clips.json`, ou un avis « a_revoir »
 > **Rend** : `scenes/ID…montage.json` et le son ; 30 à 90 s pour un Short
-> **Ensuite** : l'agent 3
+> **Ensuite** : l'agent 13, l'Arbitre
 > **S'arrête** : après 3 corrections : le chef le dit à Rayen
 
 **Sa seule sortie** : les réglages du montage dans `scenes/` et le son dans `sons/` ; le mp4 se refait à partir d'eux en 2 minutes. Il ne juge pas le résultat.

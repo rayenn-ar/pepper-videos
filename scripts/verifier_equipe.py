@@ -5,7 +5,7 @@ import re, os, sys, glob, json
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 P, F = [], sorted(glob.glob('agents/[0-9]*.md'))
 N = {int(os.path.basename(p)[:2]): open(p, encoding='utf8').read() for p in F}
-for k in range(14):
+for k in range(20):
     if k not in N:
         P.append(f'agent {k} : pas de fiche')
 O = open('agents/ORCHESTRE.md', encoding='utf8').read()
@@ -35,7 +35,7 @@ for e, (n, _, suite, _, _) in relais.ETATS.items():
 for s in glob.glob('scripts/*.*'):
     if os.path.basename(s) not in open('scripts/LISEZMOI.md', encoding='utf8').read() and not s.endswith('.md'):
         P.append(f'{s} : absent de scripts/LISEZMOI.md')
-for j in ('statut.json', 'qualite/avis.json', 'outils/outils.json', 'outils/usage.json', 'orchestre/equipe.json'):
+for j in ('statut.json', 'sorties.json', 'qualite/avis.json', 'outils/outils.json', 'outils/usage.json', 'orchestre/equipe.json'):
     try:
         json.load(open(j, encoding='utf8'))
     except Exception as x:

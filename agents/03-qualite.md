@@ -2,7 +2,7 @@
 
 > **Reçoit** : une histoire « À juger », ou les chiffres le samedi (les vidéos vont à l'agent 13 depuis le 31/12/2026)
 > **Rend** : un avis écrit : la colonne `Avis qualité` ou `qualite/avis.json`
-> **Ensuite** : bon : 4 (histoire) ou 7 (vidéo). À revoir : 11 (histoire) ou 6 (vidéo)
+> **Ensuite** : bonne : 4. À revoir : 11
 > **S'arrête** : quand rien n'est à juger ; il ne corrige jamais
 > **Compétence à lire** : `agents/competences/pilotage.md`, `agents/competences/marketing.md`
 

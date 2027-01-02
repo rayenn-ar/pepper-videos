@@ -5,7 +5,7 @@ relais.py version ID                : l'empreinte de la vidéo telle qu'elle est
 relais.py passer ID ETAT --agent N  : l'agent N passe la vidéo à l'état suivant. Refuse si ce n'est pas son tour ou si la pièce manque.
 relais.py ey ID "ses mots"          : note le oui de Rayen pour cette vidéo précise. Sans lui, rien ne devient public.
 relais.py nouveau ID [ETAT]         : ajoute une vidéo (001-3, 101-1, L-002).
-relais.py equipe                    : les 12 agents, leur dernier travail rendu et ce qui les bloque (pour le chef, agent 0).
+relais.py equipe                    : les 19 agents, leur dernier travail rendu et ce qui les bloque (pour le chef, agent 0).
 relais.py rendu N "ce qu'il a livré" [--bloque "pourquoi"] : le chef note ce qu'un agent a rendu.
 Une histoire vit dans la feuille privée (À juger, À revoir, À faire, Refusé). Une vidéo vit ici, dans statut.json, à partir du moment où son histoire est « À faire ».
 Tout agent de fabrication commence par ce script et finit par « passer »."""
@@ -26,7 +26,7 @@ ETATS = {
     'privee':            (8, "attendre le « ey » de Rayen, puis rendre public", ['publiee', 'a_revoir'], 'À valider', 'regarder, écouter, dire « ey »'),
     'publiee':           (9, "lire les chiffres le vendredi", [], 'Publié', ''),
 }
-NOMS = {1: 'Outils', 2: 'Éclaireur', 3: 'Qualité', 4: 'Images', 5: 'Clips', 6: 'Montage', 7: 'Emballage', 8: 'Publication', 9: 'Performance', 10: 'Conformité', 11: 'Auteur', 12: 'Marketing'}
+NOMS = {1: 'Outils', 2: 'Éclaireur', 3: 'Qualité', 4: 'Images', 5: 'Clips', 6: 'Montage', 7: 'Emballage', 8: 'Publication', 9: 'Performance', 10: 'Conformité', 11: 'Auteur', 12: 'Marketing', 13: 'Arbitre', 14: 'YouTube', 15: 'Instagram', 16: 'Rumble', 17: 'Dailymotion', 18: 'TikTok (en sommeil)', 19: 'Facebook (en sommeil)'}
 
 
 def lire(p, d=None):

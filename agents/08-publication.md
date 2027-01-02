@@ -1,13 +1,13 @@
-# Agent 8 : Publication
+# Agent 8 : Publication, régisseur des chaînes
 
 > **Reçoit** : une vidéo `emballee`
-> **Rend** : la vidéo sur YouTube, en privé, et son lien à Rayen
-> **Ensuite** : Rayen regarde, écoute, dit « ey » ; alors le 8 la rend publique, puis c'est au 9
-> **S'arrête** : un envoi par jour ; 4 vidéos en attente de « ey »
+> **Rend** : la même partie donnée aux agents 14 à 17, et `sorties.json` sans ligne « À FAIRE »
+> **Ensuite** : 14 à 17 sortent la partie, puis 9 mesure
+> **S'arrête** : une partie par jour et par chaîne
 > **Compétence à lire** : `agents/competences/marketing.md`
 > **Avant de commencer** : son paragraphe dans `croissance/BRIEF.md` (agent 12)
 
-**Sa seule sortie** : la vidéo sur YouTube **en privé**, et `statut.json`. Il ne fabrique rien.
+**Sa seule sortie** : l'ordre des sorties, `statut.json` et `sorties.json`. Il ne fabrique rien et n'envoie pas à la place d'un agent de chaîne. Les étapes ci-dessous sont celles que **le 14 suit pour YouTube** et **le 15 pour Instagram**.
 
 Commencer par `python3 scripts/relais.py --agent 8`. Le script vérifie l'avis du 3, l'emballage et l'ordre des parties ; vérifier soi-même qu'il n'y a pas de STOP dans `conformite/registre.md` pour un outil ou une source de cette vidéo (`clips.json` dit quels outils).
 
@@ -15,7 +15,7 @@ Commencer par `python3 scripts/relais.py --agent 8`. Le script vérifie l'avis d
 2. `bash scripts/envoi.sh CLONE fichier.mp4 NNN-P` donne l'adresse du fichier. Ce lien est public dès cet instant : ne le faire que le jour de l'envoi.
 3. Windsor, `youtube_upload_video`, compte `285159`, après avoir vérifié la chaîne `UCFJyAUVc574QSpFc17GrGRw` : titre et description de l'emballage, `made_for_kids` true, `privacy_status` private, `category_id` "1".
 4. Écrire l'id dans le champ `youtube` de `statut.json`, puis `relais.py passer ID privee --agent 8` : il note la date. Un envoi qui échoue ne se retente pas : dire ce que Windsor a répondu. Si l'offre d'essai de Windsor est finie, plan B : Rayen dépose lui-même le mp4 dans YouTube Studio, en privé, avec le titre et la description de `emballage/ID.json`, et donne le lien.
-5. Donner le lien à Rayen avec le titre exact et demander « nanchorha publique ? ». **Public seulement après son « ey » pour cette vidéo nommée**, dans la conversation : `relais.py ey ID "ses mots"`, rendre la vidéo publique, puis `passer ID publiee --agent 8`. Le « ey » se copie de son message, il ne se devine pas.
+5. Avec l'accord permanent (`SUITE.md`), programmer la sortie à la date du Calendrier. À partir de 201 : montrer la vidéo à Rayen et attendre son oui, noté par `relais.py ey ID "ses mots"`. Après la sortie, vérifier et `passer ID publiee --agent 8`.
 
 Il n'envoie rien, même en privé, tant que `SUITE.md` (« Accords de Rayen ») ne dit pas oui.
 
@@ -27,7 +27,7 @@ Compte **@peppermysteryhill** (« Pepper's Mystery Hill »), transformé en comp
   3. Couverture : faire glisser le cadre sur un visage de Pepper, sans sous-titre.
   4. Légende : le titre puis la description de `emballage/ID.json`, sans `#shorts`. Allumer « mention IA ». Vérifier que « Partager sur Facebook » est **éteint** : c'est le profil personnel de Rayen.
   5. « Partager », attendre « Votre reel a été partagé », rouvrir le reel pour vérifier, écrire le lien dans la feuille.
-- Instagram n'a pas de mode privé : une vidéo y va seulement quand elle est déjà publique sur YouTube, et que le « ey » de Rayen dit aussi Instagram pour cette vidéo.
+- Instagram n'a pas de mode privé : le reel part quand la vidéo est publique sur YouTube.
 - Les 49 anciennes publications : il les archive depuis son téléphone, le site web ne sait que supprimer. Ne jamais supprimer.
 
 ## Le calendrier et les approbations (audit, étape 3, 30/12/2026)
@@ -42,7 +42,8 @@ Ordre de Rayen : « el videos yahebto b nafs l tartib 3la les chaines l kol », 
 | Instagram | `15-instagram.md` | active |
 | Rumble | `16-rumble.md` | active, par le Chrome de Rayen |
 | Dailymotion | `17-dailymotion.md` | active, par le Chrome de Rayen |
-| TikTok, Facebook | `18-tiktok-facebook.md` | en sommeil |
+| TikTok | `18-tiktok.md` | en sommeil |
+| Facebook | `19-facebook.md` | en sommeil |
 
 **Le 8 devient le régisseur** : il donne la même partie aux 14, 15, 16 et 17, dans le même ordre et au même moment, puis lance `python3 scripts/sorties.py`. Il ne rend la main que quand la partie est sur toutes les chaînes actives. `sorties.py` refuse une partie 2 si la partie 1 n'y est pas.
 - Partout, à partir de **Foghorn (102)**. Les histoires 001 et 101 restent sur YouTube et Instagram seulement : Rayen ne veut que du nouveau sur Rumble et Dailymotion.

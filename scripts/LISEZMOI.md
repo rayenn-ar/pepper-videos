@@ -22,3 +22,4 @@
 
 **Ancienne méthode, rendu 3D complet : ne plus s'en servir** (le skill `pepper-shorts` les cite encore) : `rendu.sh`, `assembler.sh`, `apercu.sh`, `controle.py`, `depot.sh`, `plan_laine.py`, `plan_phare.py`.
 | `mixeur.py` | 6 | Vrais bruits enregistrés posés sur leur pic, voix éclaircie, tout baisse sous la voix |
+- `sorties.py` : où chaque partie est sortie (YouTube, Instagram, Rumble, Dailymotion). Refuse une partie si celle d'avant n'y est pas.
