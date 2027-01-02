@@ -101,3 +101,8 @@ Recette essayée, 2 clips réussis sur 2 : image de départ = personnage Gemini 
 ## Coller l'image dans Wan (corrigé le 01/01/2027, 18:00)
 Retirer l'ancienne image, `cp(url)`, icône « coller », attendre 2 s, **un seul** clic dans la zone, puis attendre 15 à 20 s : l'envoi est lent, l'image finit par s'afficher. Ne pas recliquer. Le fichier téléchargé arrive 5 à 10 s après le clic.
 Gemini gratuit : 3 images d'affilée le 01/01, puis limite (heure de retour écrite dans la page). Openverse sans compte : limite par jour ; une recherche par bruit, pas de relance.
+
+## Réglages de Wan vérifiés dans le code du Space (agent 1, 02/01/2027)
+- Tout dire en positif : la case « Negative Prompt » est sans effet (guidage à 1).
+- Noter le Seed affiché après chaque clip dans `clips.json`. Clip presque bon : décocher « Randomize seed », garder le numéro, changer **une seule** chose. En attente d'essai.
+- Début + fin : Colab d'abord ; le Space début + fin risque une image molle (non confirmé).
