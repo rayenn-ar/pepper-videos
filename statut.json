@@ -76,12 +76,11 @@
   },
   "102-1": {
    "trace": [
-    "2027-01-01 : registre remis a jour a la main (il etait arrete au 29/12), accord permanent de Rayen du 30/12 15:12"
+    "2027-01-01 : registre remis a jour a la main (il etait arrete au 29/12), accord permanent de Rayen du 30/12 15:12",
+    "2027-01-02 : publique sur YouTube, Rumble, Dailymotion (17:00) et Instagram (17:05)"
    ],
-   "etat": "privee",
-   "youtube": "4o8IpNx-gKU",
-   "programmee": true,
-   "pause": "programmee par Rayen et la session principale, publique le 02/01 17:00 ; rien a faire"
+   "etat": "publiee",
+   "youtube": "4o8IpNx-gKU"
   },
   "102-2": {
    "trace": [
