@@ -31,3 +31,8 @@ Commencer par `python3 scripts/relais.py --agent 4`, finir par `relais.py passer
 ## Personnages (Rayen, 30/12/2026)
 **Pepper n'est pas obligatoire.** L'histoire choisit ses personnages, pas l'inverse. Pour chaque nouvelle histoire, se demander d'abord : qui la raconte le mieux ? Un vieux pêcheur, une gazelle, un robot, une petite fille : tout est permis si c'est notre dessin. Fiche avant la première image : allure, couleurs, un détail unique, caractère, voix. Garder Pepper seulement s'il sert l'histoire, ou dans les 100 histoires écrites pour lui. Jamais un personnage connu d'un studio.
 Dans le plan Colab : `"pepper": false` pour toute image sans lui, sinon sa description se mélange au nouveau personnage.
+
+## Leçons de l'essai 3 (02/01/2027)
+- **Un objet qui revient (porte, maison) garde le même dessin dans tous les plans** : joindre son image à chaque demande Gemini.
+- Taille vraie : la porte est plus haute que le loup. Un loup plus grand que la porte frappe le toit.
+- Ce que le personnage touche se voit en entier, et rien ne sort du cadre (queue, mains).

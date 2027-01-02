@@ -21,3 +21,9 @@ Envoi par ce dépôt : 99 Mo au plus par fichier. `monter.py` limite le débit d
 
 ## Depuis le 01/01/2027 : le montage refuse les bruits fabriqués
 À partir de 103, 104 et 201, `monte.py` s'arrête s'il n'y a pas de `bruits.json` (vrais bruits posés à la main sur leur image). `son.py` ne sert plus qu'aux anciennes vidéos.
+
+## Leçons de l'essai 3 (02/01/2027)
+- **Jamais de saut dans l'histoire** : si la maison est entière au plan n et absente au plan n+1, il manque un plan. Vérifier la suite des plans sans le son.
+- Couper un clip dès que le geste utile est fini.
+- Un fond d'ambiance (vent léger) court sous toute la vidéo : aucun silence numérique.
+- Un bruit de choc seulement quand l'image montre le contact.

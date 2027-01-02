@@ -108,3 +108,10 @@ Gemini gratuit : 3 images d'affilée le 01/01, puis limite (heure de retour écr
 - Tout dire en positif : la case « Negative Prompt » est sans effet (guidage à 1).
 - Noter le Seed affiché après chaque clip dans `clips.json`. Clip presque bon : décocher « Randomize seed », garder le numéro, changer **une seule** chose. En attente d'essai.
 - Début + fin : Colab d'abord ; le Space début + fin risque une image molle (non confirmé).
+
+## Leçons de l'essai 3 (Arbitre : 51/100, 02/01/2027)
+- **Bouche** : Wan fait parler tout le monde. Si la voix est celle du narrateur, écrire « lips pressed together, mouth stays closed the whole time ». Un personnage qui parle : son clip ne couvre que sa réplique.
+- **Un seul geste par clip**, celui que dit la voix. Une liste de gestes a donné un loup à quatre pattes et qui applaudit. Écrire « stays standing upright on two legs ».
+- **Yeux fermés au départ : l'IA invente la couleur.** L'écrire (« dark brown eyes »).
+- **Contact** : le poing part devant le bois, à une main de distance ; jamais devant le toit.
+- Regarder le clip entier en planche avant de le ranger : mains, yeux, regard, objets inventés, dernière seconde.
